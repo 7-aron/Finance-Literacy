@@ -6,9 +6,10 @@ Writes:
   site/data/archive/YYYY-MM-DD.json a permanent copy of latest.json
 
 Run:  python scripts/fetch.py
-Every source is independent: a failure is logged and skipped. Exits non-zero
-(so the Action reports it) if there were no headlines or no market series
-refreshed at all; previously written files are then left as they were.
+Every source is independent: a failure is logged and skipped, and everything
+that did work is still written. Exits non-zero (so the Action emails you) if
+there were no headlines or any market series could not be refreshed; a single
+news feed failing is only a warning. Failed parts keep their previous data.
 """
 import json
 import logging
@@ -80,7 +81,7 @@ def main():
     series = stored.get("series", {})
     market_status = markets.update(series, start, today)
     market_status["bank_rate"] = update_bank_rate(series, start, today)
-    refreshed = [k for k, v in market_status.items() if v.startswith("ok")]
+    failed = [k for k, v in market_status.items() if not v.startswith("ok")]
     if series:
         write_json(DATA / "markets.json", {"updated_at": stamp(now), "series": series})
 
@@ -100,10 +101,9 @@ def main():
     else:
         log.error("No headlines from any feed; kept previous latest.json")
 
-    if not refreshed:
-        log.error("No market series refreshed; markets.json unchanged")
-    log.info("Markets refreshed: %s", ", ".join(refreshed) or "none")
-    return 0 if headlines and refreshed else 1
+    if failed:
+        log.error("Market series not refreshed (previous data kept): %s", ", ".join(failed))
+    return 0 if headlines and not failed else 1
 
 
 if __name__ == "__main__":

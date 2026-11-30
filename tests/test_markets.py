@@ -65,7 +65,7 @@ def test_fetch_still_writes_files_with_a_source_unplugged(monkeypatch, tmp_path)
     monkeypatch.setattr(news, "fetch_headlines", lambda now: (
         [{"title": "t", "link": "https://x", "source": "FT", "time": stamp, "summary": ""}], {}))
 
-    assert fetch.main() == 0
+    assert fetch.main() == 1  # reported as a failure so the Action emails, but files still written
     saved = json.loads((tmp_path / "markets.json").read_text())["series"]
     assert set(saved) == {"ftse100", "gbpusd", "brent", "bank_rate"}  # sp500 skipped, rest written
     latest = json.loads((tmp_path / "latest.json").read_text())
