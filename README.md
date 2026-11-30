@@ -28,12 +28,21 @@ Writes `site/data/latest.json`, `site/data/markets.json` and a dated copy in
 
 ## Data sources
 
+Verified from GitHub Actions on 2026-11-30 (`check_sources.py`, 14/20 OK).
+
 | Data | Source |
 |---|---|
-| Headlines (UK) | BBC Business, Guardian Business, City AM (RSS) |
-| Headlines (global) | FT, Bloomberg, CNBC (RSS; FT and Bloomberg open in your signed-in browser) |
-| FTSE 100, S&P 500, GBP/USD, Brent | yfinance (`^FTSE`, `^GSPC`, `GBPUSD=X`, `BZ=F`), Stooq fallback |
+| Headlines (UK) | BBC Business, City AM (RSS) |
+| Headlines (global) | FT Markets, FT Companies, Bloomberg Markets, Bloomberg Economics (RSS; articles open in your signed-in browser) |
+| Headlines (reserve) | CNBC Finance, FT Home |
+| FTSE 100, S&P 500, GBP/USD, Brent | yfinance (`^FTSE`, `^GSPC`, `GBPUSD=X`, `BZ=F`) |
 | Bank Rate | Bank of England Database (`IUDBEDR`) |
+
+Dropped: Guardian Business (403 from GitHub runners) and Stooq (CSV downloads
+now return an HTML page). Market fallback to be chosen in session 3; the FRED
+API with a free key covers S&P 500 (`SP500`), GBP/USD (`DEXUSUK`) and Brent
+(`DCOILBRENTEU`) but not the FTSE 100. If every market source fails, the app
+keeps showing the last good data.
 
 `python scripts/check_sources.py` checks that every source still returns data.
 It can also be run on GitHub: **Actions → Source check → Run workflow**.
