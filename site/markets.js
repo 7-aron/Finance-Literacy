@@ -192,6 +192,9 @@ function chartCard(cfg, entry) {
     ),
     el("div", { class: "chart-box" }, canvas),
     el("p", { class: "chart-about" }, cfg.about),
+    // Link to the lesson once it is written (conceptsData comes from learn.js).
+    cfg.lesson && conceptsData?.concepts[cfg.lesson]
+      ? lessonLink(cfg.lesson, conceptsData.concepts[cfg.lesson].title) : null,
   );
   return { card, draw: () => drawChart(canvas, cfg, entry, shaped) };
 }
@@ -229,6 +232,7 @@ async function renderMarkets() {
   try {
     await loadChartJs();
     marketsData = marketsData || await loadMarkets();
+    await loadConcepts().catch(() => null); // lesson links are optional
     Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
     if (location.hash === "#markets") drawMarkets();
   } catch (error) {

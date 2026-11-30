@@ -104,7 +104,6 @@ function renderToday(data) {
 // ---------- placeholder screens ----------
 
 const PLACEHOLDERS = {
-  learn: ["Learn", "Lessons on the concepts behind the news, in four tracks, are on the way."],
   archive: ["Archive", "Every past day's feed, browsable by date, is on the way. The data is already being saved."],
 };
 
@@ -125,8 +124,10 @@ function renderError(error, title = "Couldn't load today's data") {
 
 const SCREENS = ["today", "markets", "learn", "archive"];
 
+// The hash is "#screen" or "#screen/param", e.g. "#learn/ebitda".
 async function route() {
-  const name = SCREENS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "today";
+  const [hashName, param] = location.hash.slice(1).split("/");
+  const name = SCREENS.includes(hashName) ? hashName : "today";
   for (const link of document.querySelectorAll(".tabs a")) {
     if (link.dataset.tab === name) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
@@ -134,6 +135,7 @@ async function route() {
   window.scrollTo(0, 0);
 
   if (name === "markets") return renderMarkets(); // markets.js
+  if (name === "learn") return renderLearn(param); // learn.js
   if (name !== "today") return renderPlaceholder(name);
   try {
     latest = latest || await loadLatest();

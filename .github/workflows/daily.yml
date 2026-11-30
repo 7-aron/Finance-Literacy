@@ -1,7 +1,8 @@
-# Daily data job: fetch news + markets, commit the JSON, publish site/ to GitHub Pages.
+# Daily data job: fetch news + markets, commit the JSON, build the lessons
+# (concepts/*.md -> site/data/concepts.json, not committed), publish site/ to GitHub Pages.
 # 06:30 UTC = 06:30 UK time in winter, 07:30 in summer. GitHub may start it a little late.
 #
-# If fetch.py reports a problem, everything that worked is still committed and published,
+# If fetch.py or build_concepts.py reports a problem, everything that worked is still committed and published,
 # then the run is marked failed and an issue labelled "daily-run-failed" is opened (or
 # commented on), which emails you. The issue closes itself after the next good run.
 name: Daily
@@ -15,9 +16,9 @@ on:
         description: "Test the failure alert (data is still fetched and published)"
         type: boolean
         default: false
-  push:  # publish app changes straight away; data is only fetched on schedule/manual runs
+  push:  # publish app and lesson changes straight away; data is only fetched on schedule/manual runs
     branches: [main]
-    paths: ["site/**", "!site/data/**"]
+    paths: ["site/**", "!site/data/**", "concepts/**", "scripts/build_concepts.py"]
 
 concurrency:
   group: daily
@@ -32,15 +33,14 @@ jobs:
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
     outputs:
       fetch: ${{ steps.fetch.outcome }}
+      concepts: ${{ steps.concepts.outcome }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
-        if: github.event_name != 'push'
         with:
           python-version: "3.13"
           cache: pip
-      - if: github.event_name != 'push'
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
       - name: Fetch data
         id: fetch
         if: github.event_name != 'push'
@@ -59,6 +59,10 @@ jobs:
             git pull -q --rebase origin main
             git push -q origin HEAD:main
           fi
+      - name: Build lessons
+        id: concepts
+        continue-on-error: true  # a broken lesson is left out; the rest still publish
+        run: python scripts/build_concepts.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
@@ -88,6 +92,7 @@ jobs:
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       UPDATE: ${{ needs.update.result }}
       FETCH: ${{ needs.update.outputs.fetch }}
+      CONCEPTS: ${{ needs.update.outputs.concepts }}
       DEPLOY: ${{ needs.deploy.result }}
       FORCE: ${{ inputs.force_failure }}
       EVENT: ${{ github.event_name }}
@@ -96,7 +101,7 @@ jobs:
       - name: Alert on failure, close alert on recovery
         run: |
           open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
-          if [ "$UPDATE" = success ] && [ "$DEPLOY" = success ] && [ "$FETCH" != failure ] && [ "$FORCE" != true ]; then
+          if [ "$UPDATE" = success ] && [ "$DEPLOY" = success ] && [ "$FETCH" != failure ] && [ "$CONCEPTS" != failure ] && [ "$FORCE" != true ]; then
             echo "All good"
             # Only a run that fetched data can show the job has recovered.
             if [ -n "$open" ] && [ "$EVENT" != push ]; then gh issue close "$open" --comment "Recovered: $RUN_URL"; fi
@@ -104,6 +109,7 @@ jobs:
           fi
           body="Daily run on $(date -u +%F) had a problem.
           - fetch.py: ${FETCH:-not run} (failure = a source failed; anything that worked was still saved)
+          - build_concepts.py: ${CONCEPTS:-not run} (failure = a lesson file has a problem; see the log)
           - commit/upload job: $UPDATE
           - Pages deploy: $DEPLOY
           - test alert: ${FORCE:-false}

@@ -57,6 +57,34 @@ winter, 07:30 in summer). It runs `fetch.py`, commits the new data and publishes
 - **If runs stop:** GitHub can pause scheduled workflows after 60 days without
   repo activity. Re-enable it under Actions → Daily.
 
+## Writing lessons
+
+Lessons are Markdown files in `concepts/`, one per concept, listed in order in
+`concepts/tracks.json` (4 tracks, 20 concepts). Each file starts with:
+
+```
+---
+id: lbo                      # must match the file name (lbo.md) and tracks.json
+title: Leveraged buyouts (LBOs)
+track: deals
+keywords: [leveraged buyout, LBO, take-private, buyout firm]
+related: [private-equity, leveraged-finance, ebitda]
+status: draft                # delete once it's in your own words
+---
+```
+
+Then a one-paragraph definition and three sections: `## How it works`,
+`## Worked example` (real numbers; tables are fine) and `## In the news`.
+Related concepts are added automatically from `related:`.
+
+Keywords tag headlines (session 8): use specific phrases ("Bank Rate",
+"interest rate"), never loose single words ("rate").
+
+You can write or edit a lesson in GitHub's web editor, even on your phone:
+pushing it rebuilds the lessons and publishes them within a minute or two.
+To check locally: `python scripts/build_concepts.py`. A file with a problem is
+left out, reported, and raises the usual `daily-run-failed` alert.
+
 ## Layout
 
 ```

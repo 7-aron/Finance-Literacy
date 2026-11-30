@@ -1,0 +1,46 @@
+[
+  {
+    "id": "foundations",
+    "title": "Foundations",
+    "concepts": [
+      {"id": "financial-statements", "title": "The three financial statements"},
+      {"id": "ebitda", "title": "EBITDA"},
+      {"id": "ev-vs-equity-value", "title": "Enterprise value vs equity value"},
+      {"id": "interest-rates", "title": "Interest rates and Bank Rate"},
+      {"id": "bond-yields", "title": "Bond yields"}
+    ]
+  },
+  {
+    "id": "valuation",
+    "title": "Valuation",
+    "concepts": [
+      {"id": "trading-multiples", "title": "Trading multiples (EV/EBITDA, P/E)"},
+      {"id": "dcf", "title": "Discounted cash flow (DCF)"},
+      {"id": "wacc", "title": "WACC"}
+    ]
+  },
+  {
+    "id": "deals",
+    "title": "Deals",
+    "concepts": [
+      {"id": "ma-process", "title": "The M&A process"},
+      {"id": "takeover-premiums", "title": "Takeover premiums"},
+      {"id": "private-equity", "title": "Private equity funds"},
+      {"id": "lbo", "title": "Leveraged buyouts (LBOs)"},
+      {"id": "leveraged-finance", "title": "Leveraged finance"},
+      {"id": "ipos", "title": "IPOs and ECM"},
+      {"id": "bond-issuance", "title": "Bond issuance and DCM"}
+    ]
+  },
+  {
+    "id": "banks-markets",
+    "title": "Banks and markets",
+    "concepts": [
+      {"id": "investment-banks", "title": "How investment banks make money"},
+      {"id": "retail-banks", "title": "How retail banks make money"},
+      {"id": "central-banks", "title": "Central banks and QE"},
+      {"id": "inflation", "title": "Inflation"},
+      {"id": "currencies", "title": "Currencies"}
+    ]
+  }
+]
