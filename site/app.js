@@ -56,10 +56,39 @@ function show(...children) {
 
 // ---------- data ----------
 
-async function loadLatest() {
-  const response = await fetch("data/latest.json", { cache: "no-cache" });
+async function loadJson(path) {
+  const response = await fetch(path, { cache: "no-cache" });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.json();
+}
+
+const loadLatest = () => loadJson("data/latest.json");
+
+// The archive index (dates, current tags, "seen in the news" counts) is built at
+// publish time by scripts/build_index.py. It is optional: screens work without it.
+let archiveIndex = null;
+async function loadIndex() {
+  try {
+    archiveIndex = archiveIndex || await loadJson("data/index.json");
+  } catch {
+    archiveIndex = null;
+  }
+  return archiveIndex;
+}
+
+// Tags for one headline: re-computed from the current lessons when the index has
+// that day, otherwise the tags saved with the headline. Only written lessons show.
+function tagsFor(date, i, headline) {
+  const day = archiveIndex?.days.find((d) => d.date === date);
+  const ids = day ? (day.tags[String(i)] || []) : (headline.tags || []);
+  const lessons = typeof conceptsData === "undefined" ? null : conceptsData; // learn.js may be missing
+  return ids.filter((id) => lessons?.concepts[id]);
+}
+
+// Lesson titles for tags. Optional: Today still shows headlines if learn.js isn't loaded
+// (e.g. a cached older index.html straight after an update).
+function loadLessonsIfAvailable() {
+  return typeof loadConcepts === "function" ? loadConcepts().catch(() => null) : null;
 }
 
 // ---------- Today ----------
@@ -77,40 +106,55 @@ function tile(id, snap) {
   );
 }
 
-function headlineItem(h) {
+function clockTime(isoTime) {
+  return new Date(isoTime).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" });
+}
+
+// The tag chips sit outside the headline's link: tapping a tag opens the lesson,
+// tapping the headline opens the article.
+function headlineItem(h, tagIds, archived) {
+  const when = archived ? clockTime(h.time) : timeAgo(h.time);
   return el("li", {},
-    el("a", { href: h.link, target: "_blank", rel: "noopener" },
+    el("a", { class: "headline", href: h.link, target: "_blank", rel: "noopener" },
       el("span", { class: "title" }, h.title),
-      el("span", { class: "meta" }, el("span", { class: "source" }, h.source), ` · ${timeAgo(h.time)}`),
+      el("span", { class: "meta" }, el("span", { class: "source" }, h.source), ` · ${when}`),
     ),
+    tagIds.length
+      ? el("div", { class: "tags" }, ...tagIds.map((id) =>
+          el("a", { class: "chip small", href: `#learn/${id}` }, conceptsData.concepts[id].title)))
+      : null,
   );
 }
 
-function renderToday(data) {
+// One day's feed: used by Today and by archived days.
+function renderDay(data, { archived = false } = {}) {
   const tiles = TILES.filter((id) => data.markets?.[id]).map((id) => tile(id, data.markets[id]));
   const closeDate = data.markets?.[TILES[0]]?.date;
-  const stale = data.date !== todayInLondon();
+  const stale = !archived && data.date !== todayInLondon();
+  const items = data.headlines.map((h, i) => headlineItem(h, tagsFor(data.date, i, h), archived));
 
   show(
+    archived ? el("a", { class: "back", href: "#archive" }, "‹ Archive") : null,
     el("h1", {}, longDate(data.date)),
     el("p", { class: "subtle" }, closeDate ? `Market closes from ${shortDate(closeDate)}` : ""),
     stale ? el("p", { class: "note" }, `Showing the latest data, from ${shortDate(data.date)}. Today's update hasn't arrived yet.`) : null,
     tiles.length ? el("div", { class: "tiles" }, ...tiles) : null,
     el("h2", {}, `Headlines · ${data.headlines.length}`),
-    el("ul", { class: "headlines" }, ...data.headlines.map(headlineItem)),
+    el("ul", { class: "headlines" }, ...items),
   );
 }
 
-// ---------- placeholder screens ----------
-
-const PLACEHOLDERS = {
-  archive: ["Archive", "Every past day's feed, browsable by date, is on the way. The data is already being saved."],
-};
-
-function renderPlaceholder(name) {
-  const [title, text] = PLACEHOLDERS[name];
-  show(el("div", { class: "empty" }, el("h1", {}, title), el("p", {}, text)));
+async function renderToday() {
+  try {
+    latest = latest || await loadLatest();
+  } catch (error) {
+    return renderError(error);
+  }
+  await Promise.all([loadIndex(), loadLessonsIfAvailable()]); // both optional
+  if (stillOn("today", undefined)) renderDay(latest);
 }
+
+// ---------- errors ----------
 
 function renderError(error, title = "Couldn't load today's data") {
   show(el("div", { class: "empty" },
@@ -125,28 +169,36 @@ function renderError(error, title = "Couldn't load today's data") {
 const SCREENS = ["today", "markets", "learn", "archive"];
 
 // The hash is "#screen" or "#screen/param", e.g. "#learn/ebitda".
-async function route() {
+function currentScreen() {
   const [hashName, param] = location.hash.slice(1).split("/");
-  const name = SCREENS.includes(hashName) ? hashName : "today";
+  return { name: SCREENS.includes(hashName) ? hashName : "today", param };
+}
+
+// After loading data, a screen draws only if the user hasn't moved on meanwhile.
+function stillOn(name, param) {
+  const now = currentScreen();
+  return now.name === name && now.param === param;
+}
+
+async function route() {
+  const { name, param } = currentScreen();
   for (const link of document.querySelectorAll(".tabs a")) {
     if (link.dataset.tab === name) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
   window.scrollTo(0, 0);
 
+  const screens = {
+    today: () => renderToday(),
+    markets: () => renderMarkets(), // markets.js
+    learn: () => renderLearn(param), // learn.js
+    archive: () => renderArchive(param), // archive.js
+  };
   try {
-    if (name === "markets") return renderMarkets(); // markets.js
-    if (name === "learn") return renderLearn(param); // learn.js
-    if (name !== "today") return renderPlaceholder(name);
+    await screens[name]();
   } catch (error) {
     // Usually a stale cached file from before an update (e.g. a script not loaded yet).
-    return renderUpdated(error);
-  }
-  try {
-    latest = latest || await loadLatest();
-    renderToday(latest);
-  } catch (error) {
-    renderError(error);
+    renderUpdated(error);
   }
 }
 

@@ -1,5 +1,5 @@
-# Daily data job: fetch news + markets, commit the JSON, build the lessons
-# (concepts/*.md -> site/data/concepts.json, not committed), publish site/ to GitHub Pages.
+# Daily data job: fetch news + markets, commit the JSON, build the lessons and the
+# archive index (concepts.json and index.json, not committed), publish site/ to GitHub Pages.
 # 06:30 UTC = 06:30 UK time in winter, 07:30 in summer. GitHub may start it a little late.
 #
 # If fetch.py or build_concepts.py reports a problem, everything that worked is still committed and published,
@@ -18,7 +18,8 @@ on:
         default: false
   push:  # publish app and lesson changes straight away; data is only fetched on schedule/manual runs
     branches: [main]
-    paths: ["site/**", "!site/data/**", "concepts/**", "scripts/build_concepts.py"]
+    paths: ["site/**", "!site/data/**", "concepts/**", "scripts/build_concepts.py",
+            "scripts/build_index.py", "scripts/tagger.py"]
 
 concurrency:
   group: daily
@@ -34,6 +35,7 @@ jobs:
     outputs:
       fetch: ${{ steps.fetch.outcome }}
       concepts: ${{ steps.concepts.outcome }}
+      index: ${{ steps.index.outcome }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -63,6 +65,10 @@ jobs:
         id: concepts
         continue-on-error: true  # a broken lesson is left out; the rest still publish
         run: python scripts/build_concepts.py
+      - name: Build archive index and tags
+        id: index
+        continue-on-error: true  # an unreadable archive file is skipped; the rest still publish
+        run: python scripts/build_index.py
       - name: Stamp file versions
         # index.html links app files as file.js?v=__VERSION__; using the commit id makes
         # each release load matching files instead of a mix of cached old and new ones.
@@ -97,6 +103,7 @@ jobs:
       UPDATE: ${{ needs.update.result }}
       FETCH: ${{ needs.update.outputs.fetch }}
       CONCEPTS: ${{ needs.update.outputs.concepts }}
+      INDEX: ${{ needs.update.outputs.index }}
       DEPLOY: ${{ needs.deploy.result }}
       FORCE: ${{ inputs.force_failure }}
       EVENT: ${{ github.event_name }}
@@ -105,7 +112,7 @@ jobs:
       - name: Alert on failure, close alert on recovery
         run: |
           open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
-          if [ "$UPDATE" = success ] && [ "$DEPLOY" = success ] && [ "$FETCH" != failure ] && [ "$CONCEPTS" != failure ] && [ "$FORCE" != true ]; then
+          if [ "$UPDATE" = success ] && [ "$DEPLOY" = success ] && [ "$FETCH" != failure ] && [ "$CONCEPTS" != failure ] && [ "$INDEX" != failure ] && [ "$FORCE" != true ]; then
             echo "All good"
             # Only a run that fetched data can show the job has recovered.
             if [ -n "$open" ] && [ "$EVENT" != push ]; then gh issue close "$open" --comment "Recovered: $RUN_URL"; fi
@@ -114,6 +121,7 @@ jobs:
           body="Daily run on $(date -u +%F) had a problem.
           - fetch.py: ${FETCH:-not run} (failure = a source failed; anything that worked was still saved)
           - build_concepts.py: ${CONCEPTS:-not run} (failure = a lesson file has a problem; see the log)
+          - build_index.py: ${INDEX:-not run} (failure = an archive file couldn't be read)
           - commit/upload job: $UPDATE
           - Pages deploy: $DEPLOY
           - test alert: ${FORCE:-false}

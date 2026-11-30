@@ -17,6 +17,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import tagger
 from sources import markets, news, rates
 
 DATA = Path(__file__).resolve().parent.parent / "site" / "data"
@@ -70,6 +71,18 @@ def snapshot(entry):
     return snap
 
 
+def add_tags(headlines):
+    """Tag each headline with concept ids. Never fatal: untagged headlines still save."""
+    try:
+        patterns = tagger.load_patterns()
+    except Exception as exc:
+        log.warning("Tagging skipped: %s", exc)
+        patterns = {}
+    for headline in headlines:
+        headline["tags"] = tagger.tag_headline(headline, patterns)
+    log.info("Tagged %d of %d headlines", sum(bool(h["tags"]) for h in headlines), len(headlines))
+
+
 def main():
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     now = datetime.now(timezone.utc)
@@ -87,6 +100,7 @@ def main():
 
     # News.
     headlines, news_status = news.fetch_headlines(now)
+    add_tags(headlines)
     if headlines:
         day = {
             "date": today.isoformat(),

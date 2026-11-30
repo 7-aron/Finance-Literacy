@@ -18,6 +18,28 @@ function lessonLink(id, title) {
   return el("a", { class: "lesson-link", href: `#learn/${id}` }, `Lesson: ${title}`);
 }
 
+// "Seen in the news" comes from data/index.json (archiveIndex, loaded by app.js).
+function seenCount(id) {
+  return archiveIndex?.seen?.[id]?.count || 0;
+}
+
+function seenSection(id) {
+  const seen = archiveIndex?.seen?.[id];
+  if (!seen) return [];
+  if (!seen.count) {
+    return [el("h2", {}, "In the headlines"),
+      el("p", { class: "subtle" }, "Not in the headlines yet. Tags appear on Today when it is.")];
+  }
+  const items = seen.recent.map((h) => el("li", {},
+    el("a", { class: "headline", href: h.link, target: "_blank", rel: "noopener" },
+      el("span", { class: "title" }, h.title),
+      el("span", { class: "meta" }, el("span", { class: "source" }, h.source), ` · ${shortDate(h.date)}`))));
+  return [
+    el("h2", {}, `In the headlines · ${seen.count}`),
+    el("ul", { class: "headlines" }, ...items),
+  ];
+}
+
 // ---------- track list ----------
 
 function trackSection(track, number) {
@@ -31,6 +53,7 @@ function trackSection(track, number) {
     return el("li", {},
       el("a", { class: "row", href: `#learn/${c.id}` },
         el("span", { class: "title" }, c.title),
+        seenCount(c.id) ? el("span", { class: "tag seen", title: "Headlines that mentioned it" }, `Seen ${seenCount(c.id)}×`) : null,
         lesson.draft ? el("span", { class: "tag draft" }, "Draft") : null,
         el("span", { class: "chevron", "aria-hidden": "true" }, "›"),
       ));
@@ -97,15 +120,17 @@ function renderLesson(id) {
     body,
     related.length ? el("h2", {}, "Related") : null,
     related.length ? el("div", { class: "chips" }, ...related) : null,
+    ...seenSection(id),
   );
 }
 
 async function renderLearn(id) {
   try {
-    await loadConcepts();
+    await Promise.all([loadConcepts(), loadIndex()]); // the index is optional
   } catch (error) {
     return renderError(error, "Couldn't load the lessons");
   }
+  if (!stillOn("learn", id)) return;
   if (id) renderLesson(decodeURIComponent(id));
   else renderTracks();
 }

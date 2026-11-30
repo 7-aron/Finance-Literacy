@@ -77,8 +77,11 @@ Then a one-paragraph definition and three sections: `## How it works`,
 `## Worked example` (real numbers; tables are fine) and `## In the news`.
 Related concepts are added automatically from `related:`.
 
-Keywords tag headlines (session 8): use specific phrases ("Bank Rate",
-"interest rate"), never loose single words ("rate").
+Keywords tag headlines: use specific phrases ("Bank Rate", "interest rate"),
+never loose single words ("rate"). Matching is whole-phrase and ignores case
+(`scripts/tagger.py`, pinned down by `tests/test_tagger.py`). Each publish
+re-tags the whole archive with the current keywords (`scripts/build_index.py`),
+so a new lesson's "seen in the news" count includes past headlines straight away.
 
 You can write or edit a lesson in GitHub's web editor, even on your phone:
 pushing it rebuilds the lessons and publishes them within a minute or two.

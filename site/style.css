@@ -183,3 +183,10 @@ h2 .count { float: right; font-weight: 600; letter-spacing: 0; }
   border: 0; border-radius: 12px; background: var(--accent); color: var(--bg);
   font: inherit; font-weight: 650;
 }
+
+/* Tags on headlines, seen counts, archive */
+.headlines li { padding: 0; }
+.headlines .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; margin-top: -6px; }
+.chip.small { min-height: 32px; padding: 4px 12px; font-size: 0.8rem; }
+.tag.seen { color: var(--text); }
+.lessons .detail { color: var(--muted); font-size: 0.88rem; }
