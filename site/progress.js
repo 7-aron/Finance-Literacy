@@ -6,7 +6,7 @@
 //
 //   { "schema": 1,
 //     "cards":   { "lbo-1": { "box": 3, "due": "2026-12-14", "seen": 4, "wrong": 1 } },
-//     "reviews": { "2026-12-07": { "done": 9, "right": 7 } },
+//     "reviews": { "2026-12-07": { "done": 9, "right": 7, "bonus": 1 } },  (bonus optional)
 //     "notes":   { "a91f3c": { "date": "2026-12-07", "title": "…", "tags": ["lbo"], "text": "…" } },
 //     "lastBackup": "2026-12-01" }
 //
@@ -52,8 +52,9 @@ const Progress = (() => {
       }
     }
     for (const [day, r] of Object.entries(isObject(data.reviews) ? data.reviews : {})) {
-      if (!DATE.test(day) || !isObject(r) || !isCount(r.done) || !isCount(r.right) || r.right > r.done) {
-        problems.push(`review day '${day}' needs done and right counts (right ≤ done)`);
+      if (!DATE.test(day) || !isObject(r) || !isCount(r.done) || !isCount(r.right) || r.right > r.done
+          || (r.bonus !== undefined && (!isCount(r.bonus) || r.bonus > r.done))) {
+        problems.push(`review day '${day}' needs done and right counts (right ≤ done; bonus ≤ done)`);
       }
     }
     for (const [key, n] of Object.entries(isObject(data.notes) ? data.notes : {})) {
@@ -145,6 +146,26 @@ const Progress = (() => {
     return added;
   }
 
+  // One answered question: store its new card (from Scheduler.answer) and count
+  // it in today's review. Bonus answers are counted separately too, so the daily
+  // cap and the once-a-day bonus can tell them apart.
+  function recordAnswer(id, card, today, { correct, bonus = false }) {
+    change((data) => {
+      data.cards[id] = { ...card };
+      const day = data.reviews[today] || { done: 0, right: 0 };
+      day.done += 1;
+      if (correct) day.right += 1;
+      if (bonus) day.bonus = (day.bonus || 0) + 1;
+      data.reviews[today] = day;
+    });
+  }
+
+  // Today's review so far: { done, right, bonus }.
+  function reviewDay(today) {
+    const day = load().reviews[today] || {};
+    return { done: day.done || 0, right: day.right || 0, bonus: day.bonus || 0 };
+  }
+
   // ---------- summary, backup, restore ----------
 
   function summarise(data) {
@@ -234,7 +255,7 @@ const Progress = (() => {
 
   return {
     SCHEMA, validate, upgrade,
-    enrol, cards: () => load().cards,
+    enrol, cards: () => load().cards, recordAnswer, reviewDay,
     summary: () => summarise(load()), daysSinceBackup,
     backupJson, markBackedUp, readBackup, restore, canUndoImport, undoImport, clearAll,
     problem: () => (load(), readOnlyReason),

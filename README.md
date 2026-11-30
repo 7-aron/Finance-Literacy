@@ -46,6 +46,11 @@ headlines mention a concept you've studied, one of its questions is added as a
 bonus (at most 3, with the day's first review); a wrong bonus answer never moves
 a question down.
 
+The **Review** tab asks today's questions one at a time; Today shows
+"Review: N due" when there are any. Choice options are shuffled each time; for
+recall questions you think of your answer, reveal it, and mark yourself. Every
+answer is saved straight away, so you can stop and carry on later.
+
 On an iPhone the installed app's storage is separate from Safari's: always
 export and import from inside the installed app.
 

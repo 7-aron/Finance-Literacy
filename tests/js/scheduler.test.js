@@ -122,7 +122,7 @@ test("one bonus per tagged concept, at most 3, once a day", () => {
   const qbc = { ...QBC, a: ["a-1"], b: ["b-1"], c: ["c-1"] };
   const tagged = ["lbo", "lbo", "ebitda", "a", "b", "c"];
   assert.deepEqual(S.newsBonus(cards, { taggedConcepts: tagged, questionsByConcept: qbc }), ["lbo-1", "ebitda-1", "a-1"]);
-  assert.deepEqual(S.newsBonus(cards, { taggedConcepts: tagged, questionsByConcept: qbc, reviewedToday: true }), []);
+  assert.deepEqual(S.newsBonus(cards, { taggedConcepts: tagged, questionsByConcept: qbc, bonusDoneToday: true }), []);
 });
 
 test("a right bonus answer moves the card up", () => {

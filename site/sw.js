@@ -23,6 +23,7 @@ const PRECACHE = [
   `scheduler.js?v=${VERSION}`,
   `progress.js?v=${VERSION}`,
   `backup.js?v=${VERSION}`,
+  `review.js?v=${VERSION}`,
   `markets.js?v=${VERSION}`,
   "vendor/chart-4.6.1.umd.min.js",
   "manifest.webmanifest",

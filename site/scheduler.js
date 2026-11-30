@@ -59,10 +59,10 @@ const Scheduler = (() => {
 
   // Rule 3: for each studied concept in today's headlines, one of its questions
   // even if not due (the one closest to being forgotten that isn't already in
-  // the queue). Offered only with the day's first review; at most MAX_BONUS.
-  function newsBonus(cards, { taggedConcepts = [], questionsByConcept = {}, queue = [], reviewedToday = false,
+  // the queue). Only if no bonus was answered today yet; at most MAX_BONUS.
+  function newsBonus(cards, { taggedConcepts = [], questionsByConcept = {}, queue = [], bonusDoneToday = false,
     max = MAX_BONUS } = {}) {
-    if (reviewedToday) return [];
+    if (bonusDoneToday) return [];
     const taken = new Set(queue);
     const bonus = [];
     for (const concept of new Set(taggedConcepts)) {

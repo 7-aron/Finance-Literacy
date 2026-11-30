@@ -142,10 +142,43 @@ function renderDay(data, { archived = false } = {}) {
     el("h1", {}, longDate(data.date)),
     el("p", { class: "subtle" }, closeDate ? `Market closes from ${shortDate(closeDate)}` : ""),
     note ? el("p", { class: "note" }, note) : null,
+    archived ? null : reviewDueCard(),
     tiles.length ? el("div", { class: "tiles" }, ...tiles) : null,
     el("h2", {}, `Headlines · ${data.headlines.length}`),
     el("ul", { class: "headlines" }, ...items),
   );
+}
+
+// "Review: N due" at the top of Today; nothing when there's nothing to do.
+// Optional: needs review.js and the lessons, which a stale cached page may lack.
+function reviewDueCard() {
+  let waiting;
+  try {
+    if (typeof reviewCount !== "function" || typeof conceptsData === "undefined" || !conceptsData) return null;
+    waiting = reviewCount();
+  } catch {
+    return null;
+  }
+  const { count, bonus } = waiting;
+  if (!count) return null;
+  const due = count - bonus;
+  const title = due ? `Review: ${due} due` : `Review: ${bonus} from today's news`;
+  const detail = due && bonus ? `+ ${bonus} from today's news · one question at a time ›` : "A few minutes, one question at a time ›";
+  return el("a", { class: "review-card", href: "#review" },
+    el("span", { class: "title" }, title),
+    el("span", { class: "detail" }, detail));
+}
+
+// The due count on the Review tab.
+function updateReviewBadge() {
+  const badge = document.querySelector('.tabs [data-tab="review"] .badge');
+  if (!badge) return;
+  let count = 0;
+  try {
+    if (typeof reviewCount === "function" && typeof conceptsData !== "undefined" && conceptsData) count = reviewCount().count;
+  } catch { /* leave it empty */ }
+  badge.textContent = count ? String(count) : "";
+  badge.hidden = !count;
 }
 
 async function renderToday() {
@@ -156,6 +189,7 @@ async function renderToday() {
   }
   await Promise.all([loadIndex(), loadLessonsIfAvailable()]); // both optional
   if (stillOn("today", undefined)) renderDay(latest);
+  updateReviewBadge();
 }
 
 // ---------- errors ----------
@@ -170,7 +204,7 @@ function renderError(error, title = "Couldn't load today's data") {
 
 // ---------- routing ----------
 
-const SCREENS = ["today", "markets", "learn", "archive", "backup"]; // backup has no tab (yet)
+const SCREENS = ["today", "markets", "learn", "review", "archive", "backup"]; // backup has no tab (yet)
 
 // The hash is "#screen" or "#screen/param", e.g. "#learn/ebitda".
 function currentScreen() {
@@ -191,6 +225,7 @@ async function route() {
     else link.removeAttribute("aria-current");
   }
   window.scrollTo(0, 0);
+  renderedDay = todayInLondon();
 
   const screens = {
     today: () => renderToday(),
@@ -198,9 +233,11 @@ async function route() {
     learn: () => renderLearn(param), // learn.js
     archive: () => renderArchive(param), // archive.js
     backup: () => renderBackup(), // backup.js
+    review: () => renderReview(), // review.js
   };
   try {
     await screens[name]();
+    updateReviewBadge();
   } catch (error) {
     // Usually a stale cached file from before an update (e.g. a script not loaded yet).
     renderUpdated(error);
@@ -219,6 +256,16 @@ function renderUpdated(error) {
 }
 
 window.addEventListener("hashchange", route);
+
+// A phone can keep the app suspended overnight. Coming back on a new day, drop
+// the day-old data held in memory and redraw (fetching today's headlines).
+let renderedDay = null;
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible" || !renderedDay || renderedDay === todayInLondon()) return;
+  latest = null;
+  archiveIndex = null;
+  route();
+});
 route();
 
 // Offline support (sw.js). Registration failing just means no offline mode.

@@ -116,6 +116,26 @@ test("data from a newer app version is not overwritten by an older one", () => {
   assert.equal(storage.items["finance-progress"], newer);
 });
 
+test("recordAnswer stores the card and counts the day, bonus separately", () => {
+  Progress._useStorage(fakeStorage());
+  Progress.enrol(["lbo-1", "lbo-2"], S.newCard("2026-12-01"));
+  const day = "2026-12-02";
+  Progress.recordAnswer("lbo-1", S.answer(Progress.cards()["lbo-1"], true, day), day, { correct: true });
+  Progress.recordAnswer("lbo-2", S.answer(Progress.cards()["lbo-2"], false, day), day, { correct: false });
+  Progress.recordAnswer("lbo-1", S.answer(Progress.cards()["lbo-1"], true, day, { bonus: true }), day, { correct: true, bonus: true });
+  assert.deepEqual(Progress.reviewDay(day), { done: 3, right: 2, bonus: 1 });
+  assert.deepEqual(Progress.reviewDay("2026-12-03"), { done: 0, right: 0, bonus: 0 });
+  assert.deepEqual(Progress.cards()["lbo-1"], { box: 3, due: "2026-12-09", seen: 2, wrong: 0 });
+  assert.deepEqual(Progress.cards()["lbo-2"], { box: 1, due: "2026-12-03", seen: 1, wrong: 1 });
+});
+
+test("a backup whose review day has more bonus than done is rejected", () => {
+  Progress._useStorage(fakeStorage());
+  const bad = { app: "finance-learning", schema: 1, cards: {}, notes: {}, lastBackup: null,
+    reviews: { "2026-12-02": { done: 1, right: 1, bonus: 2 } } };
+  assert.throws(() => Progress.readBackup(JSON.stringify(bad)), /bonus ≤ done/);
+});
+
 test("days since backup", () => {
   Progress._useStorage(fakeStorage());
   assert.equal(Progress.daysSinceBackup("2026-12-20"), null);
