@@ -131,13 +131,17 @@ function renderDay(data, { archived = false } = {}) {
   const tiles = TILES.filter((id) => data.markets?.[id]).map((id) => tile(id, data.markets[id]));
   const closeDate = data.markets?.[TILES[0]]?.date;
   const stale = !archived && data.date !== todayInLondon();
+  const offline = !archived && !navigator.onLine;
   const items = data.headlines.map((h, i) => headlineItem(h, tagsFor(data.date, i, h), archived));
+  const note = offline
+    ? `You're offline: showing the data saved on ${shortDate(data.date)}. Articles need a connection.`
+    : stale ? `Showing the latest data, from ${shortDate(data.date)}. Today's update hasn't arrived yet.` : null;
 
   show(
     archived ? el("a", { class: "back", href: "#archive" }, "‹ Archive") : null,
     el("h1", {}, longDate(data.date)),
     el("p", { class: "subtle" }, closeDate ? `Market closes from ${shortDate(closeDate)}` : ""),
-    stale ? el("p", { class: "note" }, `Showing the latest data, from ${shortDate(data.date)}. Today's update hasn't arrived yet.`) : null,
+    note ? el("p", { class: "note" }, note) : null,
     tiles.length ? el("div", { class: "tiles" }, ...tiles) : null,
     el("h2", {}, `Headlines · ${data.headlines.length}`),
     el("ul", { class: "headlines" }, ...items),
@@ -215,3 +219,9 @@ function renderUpdated(error) {
 
 window.addEventListener("hashchange", route);
 route();
+
+// Offline support (sw.js). Registration failing just means no offline mode.
+if ("serviceWorker" in navigator) {
+  // updateViaCache "none": always ask the server for sw.js, so a new release is found at once.
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => null);
+}

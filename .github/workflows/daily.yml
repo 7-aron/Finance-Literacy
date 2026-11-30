@@ -72,7 +72,8 @@ jobs:
       - name: Stamp file versions
         # index.html links app files as file.js?v=__VERSION__; using the commit id makes
         # each release load matching files instead of a mix of cached old and new ones.
-        run: sed -i "s/__VERSION__/${GITHUB_SHA::8}/g" site/index.html
+        # sw.js gets the same id, so each release installs a fresh offline cache.
+        run: sed -i "s/__VERSION__/${GITHUB_SHA::8}/g" site/index.html site/sw.js
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

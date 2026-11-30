@@ -17,6 +17,19 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+## Install on your phone
+
+Open https://7-aron.github.io/Finance-Literacy/ once while online, then:
+
+- **iPhone (Safari):** Share → Add to Home Screen.
+- **Android (Chrome):** menu (⋮) → Add to Home screen / Install app.
+
+It opens full screen from its own icon. The first visit saves the app and the
+latest data (`site/sw.js`), so it opens in airplane mode with the last headlines,
+charts, lessons and any archive days you've opened. When online it always
+fetches the newest data and app version first, falling back to the saved copy
+if the network fails or takes more than 4 seconds. Articles need a connection.
+
 ## Daily data
 
 ```bash
