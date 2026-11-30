@@ -4,7 +4,7 @@
 // date labels, so no date-adapter library is needed.
 "use strict";
 
-const CHART_JS = "vendor/chart-4.6.1.umd.min.js";
+const CHART_JS = "vendor/chart-4.6.1.umd.min.js"; // version is in the file name
 const DAY = 86400000;
 const RANGES = { "1M": 30, "6M": 182, "1Y": 365 };
 

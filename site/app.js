@@ -134,15 +134,31 @@ async function route() {
   }
   window.scrollTo(0, 0);
 
-  if (name === "markets") return renderMarkets(); // markets.js
-  if (name === "learn") return renderLearn(param); // learn.js
-  if (name !== "today") return renderPlaceholder(name);
+  try {
+    if (name === "markets") return renderMarkets(); // markets.js
+    if (name === "learn") return renderLearn(param); // learn.js
+    if (name !== "today") return renderPlaceholder(name);
+  } catch (error) {
+    // Usually a stale cached file from before an update (e.g. a script not loaded yet).
+    return renderUpdated(error);
+  }
   try {
     latest = latest || await loadLatest();
     renderToday(latest);
   } catch (error) {
     renderError(error);
   }
+}
+
+function renderUpdated(error) {
+  const button = el("button", { type: "button", class: "reload" }, "Reload");
+  button.addEventListener("click", () => location.reload());
+  show(el("div", { class: "empty" },
+    el("h1", {}, "The app was just updated"),
+    el("p", {}, "Reload to get the new version."),
+    button,
+    el("p", { class: "subtle" }, String(error.message || error)),
+  ));
 }
 
 window.addEventListener("hashchange", route);

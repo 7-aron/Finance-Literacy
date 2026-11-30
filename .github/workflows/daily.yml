@@ -63,6 +63,10 @@ jobs:
         id: concepts
         continue-on-error: true  # a broken lesson is left out; the rest still publish
         run: python scripts/build_concepts.py
+      - name: Stamp file versions
+        # index.html links app files as file.js?v=__VERSION__; using the commit id makes
+        # each release load matching files instead of a mix of cached old and new ones.
+        run: sed -i "s/__VERSION__/${GITHUB_SHA::8}/g" site/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

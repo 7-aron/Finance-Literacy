@@ -177,3 +177,9 @@ h2 .count { float: right; font-weight: 600; letter-spacing: 0; }
 .chip.unwritten { color: var(--muted); font-weight: 450; }
 .lesson-link { display: inline-flex; align-items: center; min-height: 40px; margin-top: 4px; color: var(--accent); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
 .lesson-link::after { content: " ›"; white-space: pre; }
+
+.reload {
+  min-height: 44px; padding: 0 24px; margin: 8px 0;
+  border: 0; border-radius: 12px; background: var(--accent); color: var(--bg);
+  font: inherit; font-weight: 650;
+}
