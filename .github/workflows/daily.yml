@@ -1,0 +1,116 @@
+# Daily data job: fetch news + markets, commit the JSON, publish site/ to GitHub Pages.
+# 06:30 UTC = 06:30 UK time in winter, 07:30 in summer. GitHub may start it a little late.
+#
+# If fetch.py reports a problem, everything that worked is still committed and published,
+# then the run is marked failed and an issue labelled "daily-run-failed" is opened (or
+# commented on), which emails you. The issue closes itself after the next good run.
+name: Daily
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+    inputs:
+      force_failure:
+        description: "Test the failure alert (data is still fetched and published)"
+        type: boolean
+        default: false
+  push:  # publish app changes straight away; data is only fetched on schedule/manual runs
+    branches: [main]
+    paths: ["site/**", "!site/data/**"]
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+    outputs:
+      fetch: ${{ steps.fetch.outcome }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        if: github.event_name != 'push'
+        with:
+          python-version: "3.13"
+          cache: pip
+      - if: github.event_name != 'push'
+        run: pip install -r requirements.txt
+      - name: Fetch data
+        id: fetch
+        if: github.event_name != 'push'
+        continue-on-error: true  # still commit and publish whatever worked
+        run: python scripts/fetch.py
+      - name: Commit data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          else
+            git commit -q -m "Daily data $(date -u +%F)"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  report:
+    needs: [update, deploy]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      UPDATE: ${{ needs.update.result }}
+      FETCH: ${{ needs.update.outputs.fetch }}
+      DEPLOY: ${{ needs.deploy.result }}
+      FORCE: ${{ inputs.force_failure }}
+      LABEL: daily-run-failed
+    steps:
+      - name: Alert on failure, close alert on recovery
+        run: |
+          open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
+          if [ "$UPDATE" = success ] && [ "$DEPLOY" = success ] && [ "$FETCH" != failure ] && [ "$FORCE" != true ]; then
+            echo "All good"
+            if [ -n "$open" ]; then gh issue close "$open" --comment "Recovered: $RUN_URL"; fi
+            exit 0
+          fi
+          body="Daily run on $(date -u +%F) had a problem.
+          - fetch.py: ${FETCH:-not run} (failure = a source failed; anything that worked was still saved)
+          - commit/upload job: $UPDATE
+          - Pages deploy: $DEPLOY
+          - test alert: ${FORCE:-false}
+
+          Logs: $RUN_URL"
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "$body"
+          else
+            gh label create "$LABEL" --color d73a4a --force
+            gh issue create --title "Daily data run failed" --label "$LABEL" --body "$body"
+          fi
+          exit 1

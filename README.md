@@ -43,7 +43,19 @@ now return an HTML page). Market fallback: the FRED API (free key, saved as the 
 secret) covers S&P 500 (`SP500`), GBP/USD (`DEXUSUK`) and Brent (`DCOILBRENTEU`) but not the FTSE 100. If every market source fails, the app
 keeps showing the last good data.
 
-The whole job can be test-run on GitHub without committing anything: **Actions → Dev run → Run workflow**.
+## Daily job
+
+`.github/workflows/daily.yml` runs at 06:30 UTC every day (06:30 UK time in
+winter, 07:30 in summer). It runs `fetch.py`, commits the new data and publishes
+`site/` to GitHub Pages. Changes to the app in `site/` are published on push.
+
+- **Run it now:** Actions → Daily → Run workflow.
+- **Test the alert:** the same, with "Test the failure alert" ticked.
+- **When something fails:** whatever worked is still saved and published, the
+  run is marked failed, and an issue labelled `daily-run-failed` is opened (or
+  commented on), which emails you. It closes itself after the next good run.
+- **If runs stop:** GitHub can pause scheduled workflows after 60 days without
+  repo activity. Re-enable it under Actions → Daily.
 
 ## Layout
 
