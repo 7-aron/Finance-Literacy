@@ -1,0 +1,17 @@
+# Session 1 throwaway: run scripts/check_sources.py on GitHub's runners
+# (the same network the daily job will use). Run from the Actions tab.
+name: Source check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python scripts/check_sources.py
