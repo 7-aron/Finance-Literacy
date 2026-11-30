@@ -1,20 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
 <title>Finance Learning</title>
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 17px/1.5 system-ui, sans-serif; max-width: 36rem; margin: 2rem auto; padding: 0 16px; }
-  a { display: block; padding: .5rem 0; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Placeholder until session 5 builds the app. -->
-<h1>Finance Learning</h1>
-<p>The app arrives in session 5. The daily data is already live:</p>
-<a href="data/latest.json">Today's headlines (latest.json)</a>
-<a href="data/markets.json">Market history (markets.json)</a>
+<main id="view" aria-live="polite"></main>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#today" data-tab="today">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>
+    <span>Today</span>
+  </a>
+  <a href="#markets" data-tab="markets">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 5-7 4 4"/><path d="M3 21h18"/></svg>
+    <span>Markets</span>
+  </a>
+  <a href="#learn" data-tab="learn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg>
+    <span>Learn</span>
+  </a>
+  <a href="#archive" data-tab="archive">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+    <span>Archive</span>
+  </a>
+</nav>
+
+<script src="app.js"></script>
 </body>
 </html>
