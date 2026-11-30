@@ -1,0 +1,123 @@
+// Tests for site/progress.js. Run:  node --test "tests/js/*.test.js"
+// Uses Node's built-in test runner: no npm packages.
+"use strict";
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const Progress = require("../../site/progress.js");
+
+function fakeStorage(initial = {}) {
+  const items = { ...initial };
+  return {
+    items,
+    getItem: (k) => (k in items ? items[k] : null),
+    setItem: (k, v) => { items[k] = String(v); },
+    removeItem: (k) => { delete items[k]; },
+  };
+}
+
+function withData() {
+  const storage = fakeStorage();
+  Progress._useStorage(storage);
+  Progress.enrol(["lbo-1", "lbo-2", "ebitda-1"], "2026-12-01");
+  // Simulate later sessions' writes via a valid saved object.
+  const data = JSON.parse(storage.items["finance-progress"]);
+  data.cards["lbo-1"] = { box: 3, due: "2026-12-14", seen: 4, wrong: 1 };
+  data.reviews["2026-12-07"] = { done: 9, right: 7 };
+  data.notes.a91f3c = { date: "2026-12-07", title: "KKR buys X", tags: ["lbo"], text: "Cash flows pay the debt." };
+  storage.setItem("finance-progress", JSON.stringify(data));
+  return storage;
+}
+
+test("new progress is empty and valid", () => {
+  Progress._useStorage(fakeStorage());
+  assert.deepEqual(Progress.summary(), {
+    cards: 0, mastered: 0, reviewDays: 0, reviewsDone: 0,
+    firstReview: null, lastReview: null, notes: 0, lastBackup: null,
+  });
+});
+
+test("enrol adds box-1 cards due the next day, once", () => {
+  Progress._useStorage(fakeStorage());
+  assert.equal(Progress.enrol(["lbo-1", "lbo-2"], "2026-12-31"), 2);
+  assert.deepEqual(Progress.cards()["lbo-1"], { box: 1, due: "2027-01-01", seen: 0, wrong: 0 });
+  assert.equal(Progress.enrol(["lbo-1", "lbo-3"], "2027-01-05"), 1); // lbo-1 untouched
+  assert.equal(Progress.cards()["lbo-1"].due, "2027-01-01");
+});
+
+test("export, clear, import gets everything back (the session 11 done-when)", () => {
+  withData();
+  const before = Progress.summary();
+  const file = Progress.backupJson("2026-12-08", new Date("2026-12-08T09:00:00Z"));
+  Progress.markBackedUp("2026-12-08");
+
+  Progress.clearAll();
+  assert.equal(Progress.summary().cards, 0);
+
+  const backup = Progress.readBackup(file);
+  assert.equal(backup.exportedAt, "2026-12-08T09:00:00.000Z");
+  assert.deepEqual(backup.summary, { ...before, lastBackup: "2026-12-08" });
+  Progress.restore(backup.data);
+  assert.deepEqual(Progress.summary(), { ...before, lastBackup: "2026-12-08" });
+  assert.deepEqual(Progress.cards()["lbo-1"], { box: 3, due: "2026-12-14", seen: 4, wrong: 1 });
+});
+
+test("undo import puts back what was there before", () => {
+  withData();
+  const empty = Progress.readBackup(JSON.stringify({ app: "finance-learning", schema: 1, cards: {}, reviews: {}, notes: {}, lastBackup: null }));
+  Progress.restore(empty.data);
+  assert.equal(Progress.summary().cards, 0);
+  assert.ok(Progress.canUndoImport());
+  Progress.undoImport();
+  assert.equal(Progress.summary().cards, 3);
+  assert.ok(!Progress.canUndoImport());
+});
+
+test("bad backup files are rejected before anything changes", () => {
+  const storage = withData();
+  const saved = storage.items["finance-progress"];
+  const good = JSON.parse(Progress.backupJson("2026-12-08"));
+  const cases = [
+    ["not json at all", "isn't valid JSON"],
+    [JSON.stringify({ schema: 1, cards: {}, reviews: {}, notes: {} }), "isn't a Finance Learning backup"],
+    [JSON.stringify({ ...good, cards: { "lbo-1": { box: 9, due: "x", seen: 0, wrong: 0 } } }), "card 'lbo-1' needs box 1-5"],
+    [JSON.stringify({ ...good, reviews: { "2026-12-07": { done: 2, right: 5 } } }), "right ≤ done"],
+    [JSON.stringify({ ...good, notes: { a: { date: "2026-12-07", title: "t", text: "x", tags: "lbo" } } }), "note 'a'"],
+    [JSON.stringify({ ...good, schema: 99 }), "newer version of the app"],
+  ];
+  for (const [text, message] of cases) {
+    assert.throws(() => Progress.readBackup(text), (e) => e.message.includes(message), message);
+  }
+  assert.equal(storage.items["finance-progress"], saved); // nothing changed
+});
+
+test("old formats are upgraded on import", () => {
+  const migrations = { 0: (d) => ({ ...d, notes: d.notes || {}, schema: 1 }) };
+  const upgraded = Progress.upgrade({ schema: 0, cards: {}, reviews: {}, lastBackup: null }, migrations);
+  assert.equal(upgraded.schema, 1);
+  assert.deepEqual(upgraded.notes, {});
+  assert.throws(() => Progress.upgrade({ schema: 0 }, {}), /no upgrade from format 0/);
+});
+
+test("unreadable saved data is kept aside and never overwritten", () => {
+  const storage = fakeStorage({ "finance-progress": "{broken" });
+  Progress._useStorage(storage);
+  assert.match(Progress.problem(), /couldn't be read/);
+  assert.equal(storage.items["finance-progress-unreadable"], "{broken");
+  assert.throws(() => Progress.enrol(["lbo-1"], "2026-12-01"), /left untouched/);
+  assert.equal(storage.items["finance-progress"], "{broken");
+});
+
+test("data from a newer app version is not overwritten by an older one", () => {
+  const newer = JSON.stringify({ schema: 2, cards: {}, reviews: {}, notes: {}, lastBackup: null, extra: 1 });
+  const storage = fakeStorage({ "finance-progress": newer });
+  Progress._useStorage(storage);
+  assert.throws(() => Progress.enrol(["lbo-1"], "2026-12-01"), /newer version/);
+  assert.equal(storage.items["finance-progress"], newer);
+});
+
+test("days since backup", () => {
+  Progress._useStorage(fakeStorage());
+  assert.equal(Progress.daysSinceBackup("2026-12-20"), null);
+  Progress.markBackedUp("2026-12-01");
+  assert.equal(Progress.daysSinceBackup("2026-12-16"), 15);
+});

@@ -21,7 +21,8 @@ and GitHub Pages serves `site/`. The phone only loads static files.
 
 ## Layout
 - `scripts/fetch.py` entry point · `scripts/tagger.py` · `scripts/build_concepts.py` (+ `questions.py`) · `scripts/build_index.py`
-- `site/`: `index.html`, `app.js` (Today, routing, helpers), `markets.js`, `learn.js`, `archive.js`, `style.css`
+- `site/`: `index.html`, `app.js` (Today, routing, helpers), `markets.js`, `learn.js`, `archive.js`, `backup.js`, `style.css`, `sw.js`
+- `site/progress.js` is the ONLY code that reads or writes personal progress (localStorage); everything else calls `Progress.*`
 - Generated at publish, not committed: `site/data/concepts.json`, `site/data/index.json`
 - `scripts/sources/{news,markets,rates}.py`
 - `concepts/*.md` lessons with front matter (id, title, track, keywords, related)
@@ -29,4 +30,4 @@ and GitHub Pages serves `site/`. The phone only loads static files.
 
 ## Commands
 - `python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`
-- `python scripts/fetch.py` · `python -m pytest`
+- `python scripts/fetch.py` · `python -m pytest` · `node --test "tests/js/*.test.js"` (Node's built-in runner, no npm)

@@ -170,7 +170,7 @@ function renderError(error, title = "Couldn't load today's data") {
 
 // ---------- routing ----------
 
-const SCREENS = ["today", "markets", "learn", "archive"];
+const SCREENS = ["today", "markets", "learn", "archive", "backup"]; // backup has no tab (yet)
 
 // The hash is "#screen" or "#screen/param", e.g. "#learn/ebitda".
 function currentScreen() {
@@ -197,6 +197,7 @@ async function route() {
     markets: () => renderMarkets(), // markets.js
     learn: () => renderLearn(param), // learn.js
     archive: () => renderArchive(param), // archive.js
+    backup: () => renderBackup(), // backup.js
   };
   try {
     await screens[name]();

@@ -30,6 +30,17 @@ charts, lessons and any archive days you've opened. When online it always
 fetches the newest data and app version first, falling back to the saved copy
 if the network fails or takes more than 4 seconds. Articles need a connection.
 
+## Your progress and backups
+
+Quiz progress, review history and notes are stored only on your phone, in the
+app's own storage (`site/progress.js`). Back up from **Learn → Back up or
+restore your progress**: Export saves `finance-progress-YYYY-MM-DD.json` (on an
+iPhone, choose Save to Files → iCloud Drive). Import checks the file and shows
+what it contains before replacing anything, and can be undone straight after.
+
+On an iPhone the installed app's storage is separate from Safari's: always
+export and import from inside the installed app.
+
 ## Daily data
 
 ```bash

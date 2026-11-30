@@ -71,6 +71,7 @@ function renderTracks() {
     el("h1", {}, "Learn"),
     el("p", { class: "subtle" }, `${written} of ${all.length} lessons written · each track builds on the one before`),
     ...conceptsData.tracks.flatMap((t, i) => trackSection(t, i + 1)),
+    el("a", { class: "lesson-link", href: "#backup" }, "Back up or restore your progress"),
   );
 }
 
@@ -122,6 +123,10 @@ function renderLesson(id) {
     related.length ? el("div", { class: "chips" }, ...related) : null,
     ...seenSection(id),
   );
+  // Rule 1: this lesson's questions join the quiz the first time it is opened.
+  if (lesson.questions?.length && typeof Progress !== "undefined") {
+    try { Progress.enrol(lesson.questions.map((q) => q.id), todayInLondon()); } catch { /* saved data unreadable: see Backup */ }
+  }
 }
 
 async function renderLearn(id) {

@@ -20,6 +20,8 @@ const PRECACHE = [
   `app.js?v=${VERSION}`,
   `learn.js?v=${VERSION}`,
   `archive.js?v=${VERSION}`,
+  `progress.js?v=${VERSION}`,
+  `backup.js?v=${VERSION}`,
   `markets.js?v=${VERSION}`,
   "vendor/chart-4.6.1.umd.min.js",
   "manifest.webmanifest",
