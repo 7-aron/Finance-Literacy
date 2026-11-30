@@ -1,5 +1,5 @@
-# Session 1 throwaway: run scripts/check_sources.py on GitHub's runners
-# (the same network the daily job will use). Run from the Actions tab.
+# Manual dev run on GitHub's network: tests, fetch.py (output checked, not committed),
+# then the throwaway source check. Run from the Actions tab. Replaced by daily.yml in session 4.
 name: Source check
 on:
   workflow_dispatch:
@@ -14,4 +14,22 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python scripts/fetch.py
+      - name: Check latest.json
+        run: |
+          python - <<'EOF'
+          import json
+          d = json.load(open("site/data/latest.json"))
+          h = d["headlines"]
+          print(f"date={d['date']} headlines={len(h)}")
+          for k, v in d["sources"].items():
+              print(f"  {v:<12} {k}")
+          for x in h:
+              print(f"  {x['time']}  [{x['source']}] {x['title'][:80]}")
+          assert 15 <= len(h) <= 20, len(h)
+          assert all(x["title"] and x["link"].startswith("http") for x in h)
+          print("OK: valid JSON with", len(h), "headlines")
+          EOF
       - run: python scripts/check_sources.py
+        continue-on-error: true
