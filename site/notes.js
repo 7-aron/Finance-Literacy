@@ -136,13 +136,13 @@ function renderNotes(tag) {
     ...((tag || null) === id ? { "aria-current": "true" } : {}) }, label);
 
   if (!Object.keys(all).length) {
-    return show(el("a", { class: "back", href: "#learn" }, "‹ Learn"), el("h1", {}, "Notes"),
+    return show(el("a", { class: "back", href: "#more" }, "‹ More"), el("h1", {}, "Notes"),
       el("div", { class: "empty" }, el("p", {},
         "No notes yet. Tap “+ Note” under any headline on Today or in Archive to write why it matters.")));
   }
   drawList();
   show(
-    el("a", { class: "back", href: "#learn" }, "‹ Learn"),
+    el("a", { class: "back", href: "#more" }, "‹ More"),
     el("h1", {}, "Notes"),
     count,
     search,

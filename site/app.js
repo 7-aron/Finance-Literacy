@@ -144,6 +144,7 @@ function renderDay(data, { archived = false } = {}) {
     el("h1", {}, longDate(data.date)),
     el("p", { class: "subtle" }, closeDate ? `Market closes from ${shortDate(closeDate)}` : ""),
     note ? el("p", { class: "note" }, note) : null,
+    archived ? null : backupBanner(),
     archived ? null : reviewDueCard(),
     tiles.length ? el("div", { class: "tiles" }, ...tiles) : null,
     el("h2", {}, `Headlines · ${data.headlines.length}`),
@@ -169,6 +170,17 @@ function reviewDueCard() {
   return el("a", { class: "review-card", href: "#review" },
     el("span", { class: "title" }, title),
     el("span", { class: "detail" }, detail));
+}
+
+// A quiet banner when the last backup is more than 14 days old (stats.js decides).
+function backupBanner() {
+  if (typeof Stats === "undefined" || typeof Progress === "undefined") return null;
+  const reminder = Stats.backupReminder(Progress.snapshot(), todayInLondon());
+  if (!reminder) return null;
+  const text = reminder.never
+    ? `You haven't backed up your progress yet (${reminder.days} days of it).`
+    : `Last backup ${reminder.days} days ago.`;
+  return el("a", { class: "note backup-banner", href: "#backup" }, `${text} Back up now ›`);
 }
 
 // The due count on the Review tab.
@@ -212,7 +224,9 @@ function renderError(error, title = "Couldn't load today's data") {
 
 // ---------- routing ----------
 
-const SCREENS = ["today", "markets", "learn", "review", "archive", "backup", "notes"]; // backup, notes: no tab yet
+const SCREENS = ["today", "markets", "learn", "review", "more", "archive", "notes", "progress", "backup"];
+// Screens reached from More keep the More tab highlighted.
+const TAB_OF = { archive: "more", notes: "more", progress: "more", backup: "more" };
 
 // The hash is "#screen" or "#screen/param", e.g. "#learn/ebitda".
 function currentScreen() {
@@ -228,8 +242,9 @@ function stillOn(name, param) {
 
 async function route() {
   const { name, param } = currentScreen();
+  const tab = TAB_OF[name] || name;
   for (const link of document.querySelectorAll(".tabs a")) {
-    if (link.dataset.tab === name) link.setAttribute("aria-current", "page");
+    if (link.dataset.tab === tab) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
   window.scrollTo(0, 0);
@@ -243,6 +258,8 @@ async function route() {
     backup: () => renderBackup(), // backup.js
     review: () => renderReview(), // review.js
     notes: () => renderNotesScreen(param), // notes.js
+    more: () => renderMore(), // more.js
+    progress: () => renderProgress(), // more.js
   };
   try {
     await screens[name]();

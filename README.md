@@ -33,10 +33,10 @@ if the network fails or takes more than 4 seconds. Articles need a connection.
 ## Your progress and backups
 
 Quiz progress, review history and notes are stored only on your phone, in the
-app's own storage (`site/progress.js`). Back up from **Learn → Back up or
-restore your progress**: Export saves `finance-progress-YYYY-MM-DD.json` (on an
+app's own storage (`site/progress.js`). Back up from **More → Backup**: Export saves `finance-progress-YYYY-MM-DD.json` (on an
 iPhone, choose Save to Files → iCloud Drive). Import checks the file and shows
 what it contains before replacing anything, and can be undone straight after.
+Today shows a reminder when the last backup is more than 14 days old.
 
 Quiz scheduling (`site/scheduler.js`) uses five boxes. A right answer moves a
 question up one box, a wrong one back to box 1; it then comes back after
@@ -53,9 +53,14 @@ answer is saved straight away, so you can stop and carry on later.
 
 **Notes:** tap "+ Note" under any headline (Today or Archive) to write why it
 matters. A note is stored against the article's link, so it shows again on that
-headline in Archive, in **Learn → Your notes on headlines** (newest first,
+headline in Archive, in **More → Notes** (newest first,
 searchable, filterable by concept) and under "Your notes" on the matching
 lessons. Notes are included in backups.
+
+**Tabs:** Today, Markets, Learn, Review and More. More holds Archive, Notes,
+Progress (streak, reviews per week, questions by box, concepts mastered) and
+Backup. On Learn, each concept you've studied shows its box: the box of its
+weakest question, or "Mastered" when all of them are in box 5.
 
 On an iPhone the installed app's storage is separate from Safari's: always
 export and import from inside the installed app.

@@ -44,6 +44,9 @@ function seenSection(id) {
 
 function trackSection(track, number) {
   const written = track.concepts.filter((c) => c.written).length;
+  // Box badge per concept you've studied (stats.js; optional on a stale page).
+  const levels = typeof Stats !== "undefined" && typeof Progress !== "undefined" && typeof Scheduler !== "undefined"
+    ? Stats.conceptLevels(Progress.cards(), Scheduler.questionsByConcept(conceptsData.concepts)) : {};
   const items = track.concepts.map((c) => {
     if (!c.written) {
       return el("li", { class: "unwritten" },
@@ -54,6 +57,7 @@ function trackSection(track, number) {
       el("a", { class: "row", href: `#learn/${c.id}` },
         el("span", { class: "title" }, c.title),
         seenCount(c.id) ? el("span", { class: "tag seen", title: "Headlines that mentioned it" }, `Seen ${seenCount(c.id)}×`) : null,
+        levels[c.id] && typeof boxBadge === "function" ? boxBadge(levels[c.id]) : null,
         lesson.draft ? el("span", { class: "tag draft" }, "Draft") : null,
         el("span", { class: "chevron", "aria-hidden": "true" }, "›"),
       ));
@@ -71,8 +75,6 @@ function renderTracks() {
     el("h1", {}, "Learn"),
     el("p", { class: "subtle" }, `${written} of ${all.length} lessons written · each track builds on the one before`),
     ...conceptsData.tracks.flatMap((t, i) => trackSection(t, i + 1)),
-    el("a", { class: "lesson-link", href: "#notes" }, "Your notes on headlines"),
-    el("a", { class: "lesson-link", href: "#backup" }, "Back up or restore your progress"),
   );
 }
 

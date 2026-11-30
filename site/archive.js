@@ -25,6 +25,7 @@ function renderDayList(index) {
   }
   const n = index.days.length;
   show(
+    el("a", { class: "back", href: "#more" }, "‹ More"),
     el("h1", {}, "Archive"),
     el("p", { class: "subtle" }, n ? `${n} day${n === 1 ? "" : "s"} saved, newest first` : "No days saved yet."),
     ...[...months].flatMap(([month, days]) => [

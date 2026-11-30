@@ -1,6 +1,6 @@
 // Backup screen (#backup): export, import and delete your progress.
 // All reading and writing goes through Progress (progress.js). Session 15 moves
-// this screen into the More tab.
+// this screen into the More tab (done: it is reached from More).
 "use strict";
 
 let backupMessage = null; // { kind: "ok" | "error", text, undo? } shown after an action
@@ -126,7 +126,7 @@ function renderBackup() {
     : "You're in a browser tab. If you've installed the app, back up and restore from inside the installed app: it keeps its own separate progress.");
 
   show(
-    el("a", { class: "back", href: "#learn" }, "‹ Learn"),
+    el("a", { class: "back", href: "#more" }, "‹ More"),
     el("h1", {}, "Backup"),
     el("p", { class: "subtle" }, "Your quiz progress and notes live only on this phone. Export a backup regularly; import one to restore it here or on a new phone."),
     problem ? el("p", { class: "note error" }, problem) : null,

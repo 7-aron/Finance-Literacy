@@ -25,6 +25,8 @@ const PRECACHE = [
   `backup.js?v=${VERSION}`,
   `review.js?v=${VERSION}`,
   `notes.js?v=${VERSION}`,
+  `stats.js?v=${VERSION}`,
+  `more.js?v=${VERSION}`,
   `markets.js?v=${VERSION}`,
   "vendor/chart-4.6.1.umd.min.js",
   "manifest.webmanifest",

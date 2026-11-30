@@ -21,9 +21,10 @@ and GitHub Pages serves `site/`. The phone only loads static files.
 
 ## Layout
 - `scripts/fetch.py` entry point · `scripts/tagger.py` · `scripts/build_concepts.py` (+ `questions.py`) · `scripts/build_index.py`
-- `site/`: `index.html`, `app.js` (Today, routing, helpers), `markets.js`, `learn.js`, `archive.js`, `backup.js`, `review.js`, `notes.js`, `style.css`, `sw.js`
+- `site/`: `index.html`, `app.js` (Today, routing, helpers), `markets.js`, `learn.js`, `archive.js`, `backup.js`, `review.js`, `notes.js`, `more.js` (More + Progress), `style.css`, `sw.js`
 - `site/progress.js` is the ONLY code that reads or writes personal progress (localStorage); everything else calls `Progress.*`
 - `site/scheduler.js`: quiz rules only (Leitner boxes, daily queue, news bonus), pure functions with no storage
+- `site/stats.js`: progress statistics and the backup reminder, pure functions over `Progress.snapshot()`
 - Generated at publish, not committed: `site/data/concepts.json`, `site/data/index.json`
 - `scripts/sources/{news,markets,rates}.py`
 - `concepts/*.md` lessons with front matter (id, title, track, keywords, related)

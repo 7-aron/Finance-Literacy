@@ -273,3 +273,22 @@ h1.question { font-size: 1.3rem; line-height: 1.35; margin: 2px 0 18px; }
 .search { margin: 10px 0 4px; }
 .chips.filter { margin: 8px 0 12px; }
 .chips.filter .chip[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+/* More, Progress, backup reminder */
+.backup-banner { display: block; margin-top: 12px; color: var(--text); text-decoration: none; border-color: var(--down); }
+.lessons .detail.warn { color: var(--down); font-weight: 600; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+.stat { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 10px; min-width: 0; }
+.stat-value { font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.stat-label { font-size: 0.8rem; font-weight: 600; }
+.stat-sub { font-size: 0.75rem; color: var(--muted); }
+.bars { list-style: none; margin: 0; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.bars li { display: grid; grid-template-columns: 7.5rem 1fr 2.2rem; align-items: center; gap: 8px; min-height: 28px; font-size: 0.85rem; }
+.bar-label { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-track { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+.bar { display: block; height: 100%; border-radius: 5px; background: var(--accent); }
+.bar-value { text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
+.tag.box { color: var(--text); }
+.tag.box-1 { color: var(--down); border-color: currentColor; }
+.tag.box-5 { color: var(--up); border-color: currentColor; }
+.lessons.menu { margin-top: 16px; }

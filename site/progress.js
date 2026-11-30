@@ -304,6 +304,7 @@ const Progress = (() => {
     SCHEMA, validate, upgrade,
     enrol, cards: () => load().cards, recordAnswer, reviewDay,
     noteKey, saveNote, deleteNote, notes,
+    snapshot: () => structuredClone(load()), // a read-only copy, for stats.js
     summary: () => summarise(load()), daysSinceBackup,
     backupJson, markBackedUp, readBackup, restore, canUndoImport, undoImport, clearAll,
     problem: () => (load(), readOnlyReason),
