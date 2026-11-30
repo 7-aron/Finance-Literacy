@@ -95,16 +95,18 @@ def test_text_before_first_item_is_caught():
     assert "line 5: text before the first '- ' question" in " ".join(questions.parse(text, "lbo", 3)[2])
 
 
-def test_real_lessons_have_15_valid_questions(tmp_path, monkeypatch):
+def test_real_lessons_and_questions_are_all_valid(tmp_path, monkeypatch):
+    # Rules, not counts: this keeps passing as you add lessons and questions.
     monkeypatch.setattr(bc, "OUT", tmp_path / "concepts.json")
-    assert bc.main() == 0
+    assert bc.main() == 0  # every lesson and question builds without a problem
     out = json.loads((tmp_path / "concepts.json").read_text())
     qs = [q for c in out["concepts"].values() for q in c["questions"]]
-    assert len(qs) == 15
-    assert len({q["id"] for q in qs}) == 15
+    assert len(qs) >= 15  # the first five lessons' questions are still there
+    assert len({q["id"] for q in qs}) == len(qs)  # ids unique across all lessons
     for lesson in out["concepts"].values():
-        assert len(lesson["questions"]) == 3
         assert "Questions" not in lesson["html"]  # answers never appear in the lesson text
+        for q in lesson["questions"]:
+            assert q["id"].startswith(lesson["id"] + "-")
 
 
 def test_broken_question_fails_the_build_but_keeps_the_lesson(tmp_path, monkeypatch):

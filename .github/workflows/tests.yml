@@ -1,0 +1,44 @@
+# Runs both test suites on every push and pull request, so a mistake in a lesson,
+# a question or the code shows up as a red run (and GitHub emails whoever pushed).
+# Run it by hand: Actions → Tests → Run workflow.
+name: Tests
+
+on:
+  push:
+    paths-ignore: ["site/data/**"]  # the daily data commits don't need testing
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Lessons and questions build cleanly
+        run: python scripts/build_concepts.py
+      - name: pytest
+        run: python -m pytest -q
+
+  javascript:
+    name: JavaScript (node --test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: node --test
+        run: node --test "tests/js/*.test.js"

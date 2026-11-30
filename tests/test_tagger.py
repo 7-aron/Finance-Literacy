@@ -1,13 +1,21 @@
-"""Pins down how headlines are tagged with concepts, using the real lesson keywords."""
+"""Pins down how headlines are tagged with concepts, using the real lesson keywords.
+
+These cases were written for the five Foundations lessons, so they only look at
+those tags: lessons you write later may add other tags to the same headlines
+(e.g. Currencies on "Iran's currency falls") without breaking these tests.
+"""
 import pytest
 
 import tagger
 
 PATTERNS = tagger.load_patterns()
+FOUNDATIONS = ["financial-statements", "ebitda", "ev-vs-equity-value", "interest-rates", "bond-yields"]
 
 
 def tags(title, summary=""):
-    return tagger.tag_headline({"title": title, "summary": summary}, PATTERNS)
+    """Foundations tags for a headline, in track order (no cap, so new lessons can't crowd them out)."""
+    found = tagger.tag(f"{title}\n{summary}", PATTERNS, limit=len(PATTERNS))
+    return [t for t in found if t in FOUNDATIONS]
 
 
 # Real headlines from the feeds on 2026-11-30. None is about a written
@@ -68,7 +76,7 @@ def test_phrases_match_across_line_breaks_and_extra_spaces():
 def test_summary_is_searched_and_tags_are_capped():
     assert tags("Markets wrap", "Gilt yields rose after the MPC held Bank Rate") == ["interest-rates", "bond-yields"]
     many = "balance sheet, EBITDA, enterprise value, Bank Rate and gilt yields"
-    assert len(tags(many)) == tagger.MAX_TAGS
+    assert len(tagger.tag_headline({"title": many}, PATTERNS)) == tagger.MAX_TAGS  # the real cap
 
 
 def test_keyword_regex_escapes_symbols():

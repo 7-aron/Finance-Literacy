@@ -160,6 +160,14 @@ pushing it rebuilds the lessons and publishes them within a minute or two.
 To check locally: `python scripts/build_concepts.py`. A file with a problem is
 left out, reported, and raises the usual `daily-run-failed` alert.
 
+## Tests
+
+`python -m pytest` and `node --test "tests/js/*.test.js"` (Node's built-in test
+runner, no npm). Both run on GitHub on every push (**Actions → Tests**); a red
+run means a lesson, question or code change broke something, and GitHub emails
+whoever pushed it. The tests check rules rather than counts, so adding lessons
+and questions keeps them green.
+
 ## Layout
 
 ```
