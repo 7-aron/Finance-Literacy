@@ -31,7 +31,7 @@ Writes `site/data/latest.json`, `site/data/markets.json` and a dated copy in
 | Data | Source |
 |---|---|
 | Headlines (UK) | BBC Business, Guardian Business, City AM (RSS) |
-| Headlines (global) | CNBC, FT (RSS) |
+| Headlines (global) | FT, Bloomberg, CNBC (RSS; FT and Bloomberg open in your signed-in browser) |
 | FTSE 100, S&P 500, GBP/USD, Brent | yfinance (`^FTSE`, `^GSPC`, `GBPUSD=X`, `BZ=F`), Stooq fallback |
 | Bank Rate | Bank of England Database (`IUDBEDR`) |
 

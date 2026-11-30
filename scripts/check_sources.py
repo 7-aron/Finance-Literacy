@@ -22,6 +22,9 @@ FEEDS = {
     "CNBC Finance": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
     "FT Home": "https://www.ft.com/rss/home",
     "FT Markets": "https://www.ft.com/markets?format=rss",
+    "FT Companies": "https://www.ft.com/companies?format=rss",
+    "Bloomberg Markets": "https://feeds.bloomberg.com/markets/news.rss",
+    "Bloomberg Economics": "https://feeds.bloomberg.com/economics/news.rss",
 }
 
 TICKERS = {"FTSE 100": "^FTSE", "S&P 500": "^GSPC", "GBP/USD": "GBPUSD=X", "Brent": "BZ=F"}
