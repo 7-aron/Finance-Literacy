@@ -20,7 +20,7 @@ and GitHub Pages serves `site/`. The phone only loads static files.
 - One build-order session = one goal. Stop when its "done when" is met.
 
 ## Layout
-- `scripts/fetch.py` entry point · `scripts/tagger.py` · `scripts/build_concepts.py` · `scripts/build_index.py`
+- `scripts/fetch.py` entry point · `scripts/tagger.py` · `scripts/build_concepts.py` (+ `questions.py`) · `scripts/build_index.py`
 - `site/`: `index.html`, `app.js` (Today, routing, helpers), `markets.js`, `learn.js`, `archive.js`, `style.css`
 - Generated at publish, not committed: `site/data/concepts.json`, `site/data/index.json`
 - `scripts/sources/{news,markets,rates}.py`

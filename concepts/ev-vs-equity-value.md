@@ -35,3 +35,24 @@ A bidder offers £7.50 a share, a 25% premium. That is £750m for the equity. Ad
 ## In the news
 
 Watch for "valued at £Xbn including debt" (EV) versus "a market value of £Ybn" (equity). The gap tells you how indebted the target is. Comparing two takeover prices only makes sense if both use the same measure.
+
+## Questions
+
+- id: ev-vs-equity-value-1
+  type: choice
+  q: Share price £6.00, 100 million shares, £150m of debt and £40m of cash. What is the enterprise value?
+  options: [£710m, £600m, £750m, £790m]
+  answer: 0
+  why: Equity value £600m, plus debt £150m, minus cash £40m = £710m.
+
+- id: ev-vs-equity-value-2
+  type: choice
+  q: A company borrows £50m and keeps it all as cash. What happens to its enterprise value?
+  options: [It rises by £50m, It falls by £50m, Nothing, It doubles]
+  answer: 2
+  why: Debt and cash both rise by £50m, so net debt and EV are unchanged.
+
+- id: ev-vs-equity-value-3
+  type: recall
+  q: A headline says "£860m deal, including debt". Which value is that, and why do deal headlines use it?
+  answer: Enterprise value. The buyer pays for the shares and also takes on the company's net debt, so the total it commits is equity value plus net debt.

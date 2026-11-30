@@ -17,6 +17,10 @@ Lesson file format (concepts/<id>.md):
     ## How it works
     ## Worked example
     ## In the news
+    ## Questions             # optional, last; format in scripts/questions.py
+
+A badly formed question is reported and left out (its lesson is still built),
+and the run exits non-zero so the Action flags it.
 """
 import json
 import logging
@@ -24,6 +28,8 @@ import sys
 from pathlib import Path
 
 import markdown
+
+import questions as qparse
 
 ROOT = Path(__file__).resolve().parent.parent
 CONCEPTS = ROOT / "concepts"
@@ -96,15 +102,25 @@ def build():
 
     for path in sorted(CONCEPTS.glob("*.md")):
         try:
-            meta, body = split_front_matter(path.read_text(encoding="utf-8"))
+            text = path.read_text(encoding="utf-8")
+            meta, body = split_front_matter(text)
+            heading = next((i for i, line in enumerate(text.splitlines(), 1)
+                            if line.strip() == qparse.HEADING), 1)
+            body, quiz, quiz_problems = qparse.parse(body, meta.get("id") or path.stem, heading)
             problems = check(meta, body, path, track_of)
         except (OSError, ValueError) as exc:
-            problems = [str(exc)]
+            problems, quiz, quiz_problems = [str(exc)], [], []
         if problems:
             failed.append(path.name)
             for problem in problems:
                 log.error("%s: %s", path.name, problem)
             continue
+        if quiz_problems:
+            failed.append(f"{path.name} (questions)")
+            for problem in quiz_problems:
+                log.error("%s: %s", path.name, problem)
+        if len(quiz) != 3:
+            log.warning("%s: has %d valid questions; each lesson should have 3", path.name, len(quiz))
         lessons[meta["id"]] = {
             "id": meta["id"],
             "title": meta["title"],
@@ -113,6 +129,7 @@ def build():
             "related": meta["related"],
             "draft": meta.get("status") == "draft",
             "html": markdown.markdown(body, extensions=["tables", "sane_lists"]),
+            "questions": quiz,
         }
 
     out = {"tracks": [
@@ -129,9 +146,10 @@ def main():
     out, failed = build()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    log.info("Built %d lessons into %s", len(out["concepts"]), OUT)
+    total = sum(len(c["questions"]) for c in out["concepts"].values())
+    log.info("Built %d lessons and %d questions into %s", len(out["concepts"]), total, OUT)
     if failed:
-        log.error("Left out because of problems: %s", ", ".join(failed))
+        log.error("Problems (see above; broken lessons or questions were left out): %s", ", ".join(failed))
     return 1 if failed else 0
 
 

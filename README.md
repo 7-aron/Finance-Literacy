@@ -90,6 +90,30 @@ Then a one-paragraph definition and three sections: `## How it works`,
 `## Worked example` (real numbers; tables are fine) and `## In the news`.
 Related concepts are added automatically from `related:`.
 
+Each lesson ends with a `## Questions` section of 3 quiz questions (V2):
+
+```
+## Questions
+
+- id: lbo-1                  # "<lesson id>-..."; never change it once used
+  type: choice               # marked automatically
+  q: In an LBO, what mainly pays down the acquisition debt?
+  options: [The target's own cash flows, New equity from the PE firm, Bank fees]
+  answer: 0                  # option number, counting from 0
+  why: The debt sits on the target's balance sheet and is repaid from its cash flows.
+
+- id: lbo-2
+  type: recall               # you mark yourself; why is optional
+  q: Name two ways a PE firm makes a return on an LBO.
+  answer: Paying down debt, growing EBITDA, selling at a higher multiple.
+```
+
+Put an option in quotes if it contains a comma: `["£500", "£2,500"]`. Quiz
+progress is stored against each question's `id`, so renaming one restarts it.
+A badly formed question is left out and the build reports the file, line and
+problem (and raises the `daily-run-failed` alert); the lesson itself still
+publishes. Questions never appear in the lesson text.
+
 Keywords tag headlines: use specific phrases ("Bank Rate", "interest rate"),
 never loose single words ("rate"). Matching is whole-phrase and ignores case
 (`scripts/tagger.py`, pinned down by `tests/test_tagger.py`). Each publish

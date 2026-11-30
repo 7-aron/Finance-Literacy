@@ -31,3 +31,24 @@ What a quarter-point (0.25 percentage point) rise means in practice:
 ## In the news
 
 "Bank of England holds rates at 4%", "markets price in two cuts next year", "MPC split 5–4". Banks' shares often rise with rates, since they earn more on deposits (see *How retail banks make money*). Housebuilders and heavily indebted companies tend to fall. A higher UK rate relative to the US tends to lift the pound.
+
+## Questions
+
+- id: interest-rates-1
+  type: choice
+  q: Who sets Bank Rate?
+  options: [The Chancellor, The big high-street banks, Parliament, The Bank of England's Monetary Policy Committee]
+  answer: 3
+  why: The MPC, nine people, votes eight times a year, aiming to keep inflation at 2%.
+
+- id: interest-rates-2
+  type: choice
+  q: A £200,000 interest-only tracker mortgage is priced at Bank Rate + 1%. Bank Rate rises by 0.25 percentage points. How much more interest is paid a year?
+  options: ["£50", "£250", "£500", "£2,500"]
+  answer: 2
+  why: 0.25% of £200,000 is £500 a year.
+
+- id: interest-rates-3
+  type: recall
+  q: Why do fixed-rate mortgage deals often change before the MPC moves Bank Rate?
+  answer: They are priced off market (swap) rates, which move on expectations of where Bank Rate is heading, not on today's rate.

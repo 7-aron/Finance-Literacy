@@ -34,3 +34,25 @@ The catch: Harbour spends £35m a year on capex. EBITDA minus capex is £65m, a 
 ## In the news
 
 "Underlying EBITDA rose 8%" appears in most results announcements. Deal stories quote it too: "the bid values the company at 9 times EBITDA" or "leverage of 5.5 times EBITDA". When a company's lenders set covenants (limits it must not break), they are usually written in terms of net debt to EBITDA, so a falling EBITDA can push a company towards a breach even if it has cash.
+
+## Questions
+
+- id: ebitda-1
+  type: choice
+  q: Operating profit is £70m and depreciation and amortisation is £30m. What is EBITDA?
+  options: [£40m, £70m, £100m, £130m]
+  answer: 2
+  why: EBITDA is operating profit (EBIT) plus depreciation and amortisation, £70m + £30m = £100m.
+
+- id: ebitda-2
+  type: choice
+  q: Why is EBITDA compared with enterprise value rather than equity value?
+  options: [It is always the larger figure, It is earned before interest so it belongs to lenders and shareholders together, It comes straight from the cash flow statement, Equity value can't be measured]
+  answer: 1
+  why: EBITDA is before interest, so it is available to everyone who funds the business, and EV is the value of debt and equity together. Net income is matched with equity value instead (P/E).
+
+- id: ebitda-3
+  type: recall
+  q: What is the main criticism of EBITDA?
+  answer: It adds back depreciation, but equipment really does wear out and must be replaced with capex. So it flatters capital-heavy businesses.
+  why: EBITDA minus capex is a better guide to the cash a business throws off.

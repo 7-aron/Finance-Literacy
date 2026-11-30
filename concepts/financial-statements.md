@@ -52,3 +52,25 @@ Notice that profit (£45m) and cash generated after investment (£70m − £35m 
 ## In the news
 
 Results season brings headlines like "profits beat forecasts" or "shares fall as cash flow disappoints". Profit figures come from the income statement, debt worries from the balance sheet, and dividend cuts often from a weak cash flow statement. "Adjusted" or "underlying" profit means the company has stripped out items it calls one-off; compare it with the statutory figure before trusting it.
+
+## Questions
+
+- id: financial-statements-1
+  type: choice
+  q: Which line links the income statement to the cash flow statement?
+  options: [Revenue, Net income, Capex, Cash at the end of the year]
+  answer: 1
+  why: The cash flow statement starts from net income, then adds back non-cash costs and adjusts for working capital.
+
+- id: financial-statements-2
+  type: choice
+  q: Harbour Foods makes £45m of net income and pays £20m of dividends. By how much do its retained earnings rise?
+  options: [£65m, £45m, £25m, £20m]
+  answer: 2
+  why: Retained earnings grow by the profit kept in the business, £45m − £20m = £25m. Dividends paid out don't stay.
+
+- id: financial-statements-3
+  type: recall
+  q: How can a profitable company still run short of cash?
+  answer: Profit includes non-cash items and ignores cash tied up in stock and unpaid invoices, and cash spent on capex or repaying debt. Profit can be positive while cash falls.
+  why: That's why analysts compare profit with free cash flow.
