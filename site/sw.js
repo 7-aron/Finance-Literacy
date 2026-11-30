@@ -20,6 +20,7 @@ const PRECACHE = [
   `app.js?v=${VERSION}`,
   `learn.js?v=${VERSION}`,
   `archive.js?v=${VERSION}`,
+  `scheduler.js?v=${VERSION}`,
   `progress.js?v=${VERSION}`,
   `backup.js?v=${VERSION}`,
   `markets.js?v=${VERSION}`,

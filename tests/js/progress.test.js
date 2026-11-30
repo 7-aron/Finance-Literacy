@@ -4,6 +4,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const Progress = require("../../site/progress.js");
+const S = require("../../site/scheduler.js");
 
 function fakeStorage(initial = {}) {
   const items = { ...initial };
@@ -18,7 +19,7 @@ function fakeStorage(initial = {}) {
 function withData() {
   const storage = fakeStorage();
   Progress._useStorage(storage);
-  Progress.enrol(["lbo-1", "lbo-2", "ebitda-1"], "2026-12-01");
+  Progress.enrol(["lbo-1", "lbo-2", "ebitda-1"], S.newCard("2026-12-01"));
   // Simulate later sessions' writes via a valid saved object.
   const data = JSON.parse(storage.items["finance-progress"]);
   data.cards["lbo-1"] = { box: 3, due: "2026-12-14", seen: 4, wrong: 1 };
@@ -38,9 +39,9 @@ test("new progress is empty and valid", () => {
 
 test("enrol adds box-1 cards due the next day, once", () => {
   Progress._useStorage(fakeStorage());
-  assert.equal(Progress.enrol(["lbo-1", "lbo-2"], "2026-12-31"), 2);
+  assert.equal(Progress.enrol(["lbo-1", "lbo-2"], S.newCard("2026-12-31")), 2);
   assert.deepEqual(Progress.cards()["lbo-1"], { box: 1, due: "2027-01-01", seen: 0, wrong: 0 });
-  assert.equal(Progress.enrol(["lbo-1", "lbo-3"], "2027-01-05"), 1); // lbo-1 untouched
+  assert.equal(Progress.enrol(["lbo-1", "lbo-3"], S.newCard("2027-01-05")), 1); // lbo-1 untouched
   assert.equal(Progress.cards()["lbo-1"].due, "2027-01-01");
 });
 
@@ -103,7 +104,7 @@ test("unreadable saved data is kept aside and never overwritten", () => {
   Progress._useStorage(storage);
   assert.match(Progress.problem(), /couldn't be read/);
   assert.equal(storage.items["finance-progress-unreadable"], "{broken");
-  assert.throws(() => Progress.enrol(["lbo-1"], "2026-12-01"), /left untouched/);
+  assert.throws(() => Progress.enrol(["lbo-1"], S.newCard("2026-12-01")), /left untouched/);
   assert.equal(storage.items["finance-progress"], "{broken");
 });
 
@@ -111,7 +112,7 @@ test("data from a newer app version is not overwritten by an older one", () => {
   const newer = JSON.stringify({ schema: 2, cards: {}, reviews: {}, notes: {}, lastBackup: null, extra: 1 });
   const storage = fakeStorage({ "finance-progress": newer });
   Progress._useStorage(storage);
-  assert.throws(() => Progress.enrol(["lbo-1"], "2026-12-01"), /newer version/);
+  assert.throws(() => Progress.enrol(["lbo-1"], S.newCard("2026-12-01")), /newer version/);
   assert.equal(storage.items["finance-progress"], newer);
 });
 

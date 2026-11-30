@@ -124,8 +124,10 @@ function renderLesson(id) {
     ...seenSection(id),
   );
   // Rule 1: this lesson's questions join the quiz the first time it is opened.
-  if (lesson.questions?.length && typeof Progress !== "undefined") {
-    try { Progress.enrol(lesson.questions.map((q) => q.id), todayInLondon()); } catch { /* saved data unreadable: see Backup */ }
+  if (lesson.questions?.length && typeof Progress !== "undefined" && typeof Scheduler !== "undefined") {
+    try {
+      Progress.enrol(lesson.questions.map((q) => q.id), Scheduler.newCard(todayInLondon()));
+    } catch { /* saved data unreadable: see Backup */ }
   }
 }
 

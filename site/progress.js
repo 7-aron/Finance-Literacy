@@ -32,12 +32,6 @@ const Progress = (() => {
   const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
   const isCount = (v) => Number.isInteger(v) && v >= 0;
 
-  function addDays(isoDate, days) {
-    const d = new Date(isoDate + "T12:00:00Z");
-    d.setUTCDate(d.getUTCDate() + days);
-    return d.toISOString().slice(0, 10);
-  }
-
   // ---------- checking and upgrading ----------
 
   // Every problem with a progress object, as readable sentences (empty if valid).
@@ -135,14 +129,15 @@ const Progress = (() => {
 
   // ---------- cards ----------
 
-  // Rule 1: a lesson's questions enter box 1 the first time you open it (due the next day).
-  // Cards you already have are left alone. Returns how many were added.
-  function enrol(questionIds, today) {
+  // Rule 1: add a lesson's questions the first time you open it, each starting as
+  // `newCard` (made by Scheduler.newCard). Cards you already have are left alone.
+  // Returns how many were added.
+  function enrol(questionIds, newCard) {
     let added = 0;
     const data = load();
     for (const id of questionIds) {
       if (!data.cards[id]) {
-        data.cards[id] = { box: 1, due: addDays(today, 1), seen: 0, wrong: 0 };
+        data.cards[id] = { ...newCard };
         added += 1;
       }
     }
@@ -238,7 +233,7 @@ const Progress = (() => {
   }
 
   return {
-    SCHEMA, addDays, validate, upgrade,
+    SCHEMA, validate, upgrade,
     enrol, cards: () => load().cards,
     summary: () => summarise(load()), daysSinceBackup,
     backupJson, markBackedUp, readBackup, restore, canUndoImport, undoImport, clearAll,

@@ -38,6 +38,14 @@ restore your progress**: Export saves `finance-progress-YYYY-MM-DD.json` (on an
 iPhone, choose Save to Files → iCloud Drive). Import checks the file and shows
 what it contains before replacing anything, and can be undone straight after.
 
+Quiz scheduling (`site/scheduler.js`) uses five boxes. A right answer moves a
+question up one box, a wrong one back to box 1; it then comes back after
+1, 3, 7, 14 or 30 days (box 1 to 5), counted from the day you answer. Each day's
+review is everything due, oldest first, up to 10 (the rest wait). If today's
+headlines mention a concept you've studied, one of its questions is added as a
+bonus (at most 3, with the day's first review); a wrong bonus answer never moves
+a question down.
+
 On an iPhone the installed app's storage is separate from Safari's: always
 export and import from inside the installed app.
 
