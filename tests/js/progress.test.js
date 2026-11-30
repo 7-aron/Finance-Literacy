@@ -136,6 +136,34 @@ test("a backup whose review day has more bonus than done is rejected", () => {
   assert.throws(() => Progress.readBackup(JSON.stringify(bad)), /bonus ≤ done/);
 });
 
+test("note keys are short, stable and ignore tracking codes", () => {
+  const key = Progress.noteKey("https://www.ft.com/content/834ac613");
+  assert.match(key, /^[0-9a-f]{8}$/);
+  assert.equal(Progress.noteKey("https://WWW.FT.com/content/834ac613?syn-25a6b1a6=1#x"), key);
+  assert.equal(Progress.noteKey("https://www.ft.com/content/834ac613/"), key);
+  assert.notEqual(Progress.noteKey("https://www.ft.com/content/834ac614"), key);
+  assert.equal(Progress.noteKey("not a url"), Progress.noteKey("not a url"));
+});
+
+test("saving, editing and deleting a note", () => {
+  Progress._useStorage(fakeStorage());
+  const headline = { title: "KKR buys Harbour Foods", link: "https://x.com/a?utm=1", source: "FT" };
+  const key = Progress.saveNote(headline, { text: "  Debt paid from cash flows.  ", tags: ["lbo"], date: "2026-12-07", today: "2026-12-07" });
+  assert.deepEqual(Progress.notes()[key], {
+    date: "2026-12-07", title: "KKR buys Harbour Foods", tags: ["lbo"], text: "Debt paid from cash flows.",
+    link: "https://x.com/a?utm=1", source: "FT", written: "2026-12-07",
+  });
+  Progress.saveNote(headline, { text: "Edited.", tags: ["lbo"], date: "2026-12-07", today: "2026-12-09" });
+  assert.equal(Object.keys(Progress.notes()).length, 1);
+  assert.equal(Progress.notes()[key].written, "2026-12-09");
+  assert.equal(Progress.summary().notes, 1);
+  Progress.saveNote(headline, { text: "   ", tags: [], date: "2026-12-07", today: "2026-12-09" }); // empty = delete
+  assert.deepEqual(Progress.notes(), {});
+  Progress.saveNote(headline, { text: "Again.", tags: [], date: "2026-12-07", today: "2026-12-09" });
+  Progress.deleteNote(key);
+  assert.deepEqual(Progress.notes(), {});
+});
+
 test("days since backup", () => {
   Progress._useStorage(fakeStorage());
   assert.equal(Progress.daysSinceBackup("2026-12-20"), null);

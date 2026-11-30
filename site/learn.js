@@ -71,6 +71,7 @@ function renderTracks() {
     el("h1", {}, "Learn"),
     el("p", { class: "subtle" }, `${written} of ${all.length} lessons written · each track builds on the one before`),
     ...conceptsData.tracks.flatMap((t, i) => trackSection(t, i + 1)),
+    el("a", { class: "lesson-link", href: "#notes" }, "Your notes on headlines"),
     el("a", { class: "lesson-link", href: "#backup" }, "Back up or restore your progress"),
   );
 }
@@ -122,6 +123,7 @@ function renderLesson(id) {
     related.length ? el("h2", {}, "Related") : null,
     related.length ? el("div", { class: "chips" }, ...related) : null,
     ...seenSection(id),
+    ...(typeof yourNotesSection === "function" ? yourNotesSection(id) : []),
   );
   // Rule 1: this lesson's questions join the quiz the first time it is opened.
   if (lesson.questions?.length && typeof Progress !== "undefined" && typeof Scheduler !== "undefined") {

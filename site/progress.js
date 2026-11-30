@@ -7,7 +7,9 @@
 //   { "schema": 1,
 //     "cards":   { "lbo-1": { "box": 3, "due": "2026-12-14", "seen": 4, "wrong": 1 } },
 //     "reviews": { "2026-12-07": { "done": 9, "right": 7, "bonus": 1 } },  (bonus optional)
-//     "notes":   { "a91f3c": { "date": "2026-12-07", "title": "…", "tags": ["lbo"], "text": "…" } },
+//     "notes":   { "a91f3c0e": { "date": "2026-12-07", "title": "…", "tags": ["lbo"], "text": "…",
+//                               "link": "https://…", "source": "FT", "written": "2026-12-07" } },
+//       (notes are keyed by noteKey(link); date = the headline's day; link, source, written optional)
 //     "lastBackup": "2026-12-01" }
 //
 // Nothing leaves the phone unless you export it. No DOM code here, so the
@@ -59,7 +61,8 @@ const Progress = (() => {
     }
     for (const [key, n] of Object.entries(isObject(data.notes) ? data.notes : {})) {
       if (!isObject(n) || !DATE.test(n.date ?? "") || typeof n.title !== "string" || typeof n.text !== "string"
-          || !Array.isArray(n.tags) || !n.tags.every((t) => typeof t === "string")) {
+          || !Array.isArray(n.tags) || !n.tags.every((t) => typeof t === "string")
+          || (n.written !== undefined && !DATE.test(n.written)) || (n.link !== undefined && typeof n.link !== "string")) {
         problems.push(`note '${key}' needs a date, title, text and a list of tags`);
       }
     }
@@ -166,6 +169,50 @@ const Progress = (() => {
     return { done: day.done || 0, right: day.right || 0, bonus: day.bonus || 0 };
   }
 
+  // ---------- notes ----------
+
+  // A short, stable key for an article: a hash of its site and path. The query
+  // and fragment are ignored, so tracking codes don't detach a note.
+  function noteKey(link) {
+    let text = String(link || "");
+    try {
+      const url = new URL(text);
+      text = url.host.toLowerCase() + url.pathname.replace(/\/+$/, "");
+    } catch { /* not a URL: hash it as it is */ }
+    let hash = 0x811c9dc5; // FNV-1a, 32 bit
+    for (let i = 0; i < text.length; i++) {
+      hash ^= text.charCodeAt(i);
+      hash = Math.imul(hash, 0x01000193) >>> 0;
+    }
+    return hash.toString(16).padStart(8, "0");
+  }
+
+  // Save (or, with empty text, delete) the note on one headline. Returns its key.
+  function saveNote(headline, { text, tags, date, today }) {
+    const key = noteKey(headline.link);
+    const clean = String(text || "").trim();
+    change((data) => {
+      if (!clean) {
+        delete data.notes[key];
+        return;
+      }
+      data.notes[key] = {
+        date, title: headline.title, tags: [...tags], text: clean,
+        link: headline.link, source: headline.source || "", written: today,
+      };
+    });
+    return key;
+  }
+
+  function deleteNote(key) {
+    change((data) => { delete data.notes[key]; });
+  }
+
+  // { key: note } for every note.
+  function notes() {
+    return load().notes;
+  }
+
   // ---------- summary, backup, restore ----------
 
   function summarise(data) {
@@ -256,6 +303,7 @@ const Progress = (() => {
   return {
     SCHEMA, validate, upgrade,
     enrol, cards: () => load().cards, recordAnswer, reviewDay,
+    noteKey, saveNote, deleteNote, notes,
     summary: () => summarise(load()), daysSinceBackup,
     backupJson, markBackedUp, readBackup, restore, canUndoImport, undoImport, clearAll,
     problem: () => (load(), readOnlyReason),

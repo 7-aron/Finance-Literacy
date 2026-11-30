@@ -112,7 +112,7 @@ function clockTime(isoTime) {
 
 // The tag chips sit outside the headline's link: tapping a tag opens the lesson,
 // tapping the headline opens the article.
-function headlineItem(h, tagIds, archived) {
+function headlineItem(h, tagIds, archived, date) {
   const when = archived ? clockTime(h.time) : timeAgo(h.time);
   return el("li", {},
     el("a", { class: "headline", href: h.link, target: "_blank", rel: "noopener" },
@@ -123,6 +123,8 @@ function headlineItem(h, tagIds, archived) {
       ? el("div", { class: "tags" }, ...tagIds.map((id) =>
           el("a", { class: "chip small", href: `#learn/${id}` }, conceptsData.concepts[id].title)))
       : null,
+    // notes.js: the Note button, or a marker when you've written one (optional on a stale page)
+    typeof noteArea === "function" && typeof Progress !== "undefined" ? noteArea(h, tagIds, date) : null,
   );
 }
 
@@ -132,7 +134,7 @@ function renderDay(data, { archived = false } = {}) {
   const closeDate = data.markets?.[TILES[0]]?.date;
   const stale = !archived && data.date !== todayInLondon();
   const offline = !archived && !navigator.onLine;
-  const items = data.headlines.map((h, i) => headlineItem(h, tagsFor(data.date, i, h), archived));
+  const items = data.headlines.map((h, i) => headlineItem(h, tagsFor(data.date, i, h), archived, data.date));
   const note = offline
     ? `You're offline: showing the data saved on ${shortDate(data.date)}. Articles need a connection.`
     : stale ? `Showing the latest data, from ${shortDate(data.date)}. Today's update hasn't arrived yet.` : null;
@@ -181,6 +183,12 @@ function updateReviewBadge() {
   badge.hidden = !count;
 }
 
+// Notes need lesson titles for their tag chips.
+async function renderNotesScreen(tag) {
+  await loadLessonsIfAvailable();
+  if (stillOn("notes", tag)) renderNotes(tag ? decodeURIComponent(tag) : null);
+}
+
 async function renderToday() {
   try {
     latest = latest || await loadLatest();
@@ -204,7 +212,7 @@ function renderError(error, title = "Couldn't load today's data") {
 
 // ---------- routing ----------
 
-const SCREENS = ["today", "markets", "learn", "review", "archive", "backup"]; // backup has no tab (yet)
+const SCREENS = ["today", "markets", "learn", "review", "archive", "backup", "notes"]; // backup, notes: no tab yet
 
 // The hash is "#screen" or "#screen/param", e.g. "#learn/ebitda".
 function currentScreen() {
@@ -234,6 +242,7 @@ async function route() {
     archive: () => renderArchive(param), // archive.js
     backup: () => renderBackup(), // backup.js
     review: () => renderReview(), // review.js
+    notes: () => renderNotesScreen(param), // notes.js
   };
   try {
     await screens[name]();

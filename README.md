@@ -51,6 +51,12 @@ The **Review** tab asks today's questions one at a time; Today shows
 recall questions you think of your answer, reveal it, and mark yourself. Every
 answer is saved straight away, so you can stop and carry on later.
 
+**Notes:** tap "+ Note" under any headline (Today or Archive) to write why it
+matters. A note is stored against the article's link, so it shows again on that
+headline in Archive, in **Learn → Your notes on headlines** (newest first,
+searchable, filterable by concept) and under "Your notes" on the matching
+lessons. Notes are included in backups.
+
 On an iPhone the installed app's storage is separate from Safari's: always
 export and import from inside the installed app.
 
