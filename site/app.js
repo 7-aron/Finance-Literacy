@@ -104,7 +104,6 @@ function renderToday(data) {
 // ---------- placeholder screens ----------
 
 const PLACEHOLDERS = {
-  markets: ["Markets", "Charts for the FTSE 100, S&P 500, GBP/USD, Brent and Bank Rate are coming next."],
   learn: ["Learn", "Lessons on the concepts behind the news, in four tracks, are on the way."],
   archive: ["Archive", "Every past day's feed, browsable by date, is on the way. The data is already being saved."],
 };
@@ -114,9 +113,9 @@ function renderPlaceholder(name) {
   show(el("div", { class: "empty" }, el("h1", {}, title), el("p", {}, text)));
 }
 
-function renderError(error) {
+function renderError(error, title = "Couldn't load today's data") {
   show(el("div", { class: "empty" },
-    el("h1", {}, "Couldn't load today's data"),
+    el("h1", {}, title),
     el("p", {}, "Check your connection, then reopen the app."),
     el("p", { class: "subtle" }, String(error.message || error)),
   ));
@@ -134,6 +133,7 @@ async function route() {
   }
   window.scrollTo(0, 0);
 
+  if (name === "markets") return renderMarkets(); // markets.js
   if (name !== "today") return renderPlaceholder(name);
   try {
     latest = latest || await loadLatest();

@@ -107,3 +107,31 @@ h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color
 @media (max-width: 360px) {
   .tile .value { font-size: 1rem; }
 }
+
+/* Markets */
+.segmented {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+  margin: 18px 0 4px; padding: 4px;
+  background: var(--line); border-radius: 12px;
+}
+.segmented button {
+  min-height: 40px; border: 0; border-radius: 9px;
+  background: transparent; color: var(--muted);
+  font: inherit; font-size: 0.95rem; font-weight: 650;
+  -webkit-tap-highlight-color: transparent; cursor: pointer;
+}
+.segmented button[aria-pressed="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgb(0 0 0 / 0.12); }
+.segmented button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.chart-card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px 14px 12px; margin-top: 12px;
+}
+.chart-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.chart-head h3 { margin: 0; font-size: 1.05rem; }
+.chart-unit { font-size: 0.8rem; color: var(--muted); }
+.chart-figures { text-align: right; }
+.chart-value { font-size: 1.15rem; font-weight: 650; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chart-change { font-size: 0.82rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.chart-box { position: relative; height: 180px; margin-top: 10px; }
+.chart-about { margin: 10px 0 0; font-size: 0.88rem; color: var(--muted); line-height: 1.4; }
