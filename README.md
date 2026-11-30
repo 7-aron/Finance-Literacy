@@ -6,7 +6,7 @@ concept behind it.
 
 - **£0 to run**: a GitHub Action fetches data daily; GitHub Pages serves static files.
 - **Works on iPhone and Android**: install the Pages URL to your home screen (PWA).
-- **Keeps every day**: each day's feed is archived in `site/data/archive/`.
+- **Keeps every day**: each day's feed is archived in `site/data/archive/`. `markets.json` holds a year of daily closes per series.
 - **Headlines and links only**: articles open at their source.
 
 ## Setup
@@ -24,11 +24,11 @@ python scripts/fetch.py
 ```
 
 Writes `site/data/latest.json`, `site/data/markets.json` and a dated copy in
-`site/data/archive/`.
+`site/data/archive/`. `markets.json` holds a year of daily closes per series.
 
 ## Data sources
 
-Verified from GitHub Actions on 2026-11-30 (`check_sources.py`, 14/20 OK).
+Verified from GitHub Actions on 2026-11-30 (first source check, 14/20 OK).
 
 | Data | Source |
 |---|---|
@@ -39,13 +39,11 @@ Verified from GitHub Actions on 2026-11-30 (`check_sources.py`, 14/20 OK).
 | Bank Rate | Bank of England Database (`IUDBEDR`) |
 
 Dropped: Guardian Business (403 from GitHub runners) and Stooq (CSV downloads
-now return an HTML page). Market fallback to be chosen in session 3; the FRED
-API with a free key covers S&P 500 (`SP500`), GBP/USD (`DEXUSUK`) and Brent
-(`DCOILBRENTEU`) but not the FTSE 100. If every market source fails, the app
+now return an HTML page). Market fallback: the FRED API (free key, saved as the `FRED_API_KEY` repo
+secret) covers S&P 500 (`SP500`), GBP/USD (`DEXUSUK`) and Brent (`DCOILBRENTEU`) but not the FTSE 100. If every market source fails, the app
 keeps showing the last good data.
 
-`python scripts/check_sources.py` checks that every source still returns data.
-It can also be run on GitHub: **Actions → Source check → Run workflow**.
+The whole job can be test-run on GitHub without committing anything: **Actions → Dev run → Run workflow**.
 
 ## Layout
 
