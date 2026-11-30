@@ -90,6 +90,7 @@ jobs:
       FETCH: ${{ needs.update.outputs.fetch }}
       DEPLOY: ${{ needs.deploy.result }}
       FORCE: ${{ inputs.force_failure }}
+      EVENT: ${{ github.event_name }}
       LABEL: daily-run-failed
     steps:
       - name: Alert on failure, close alert on recovery
@@ -97,7 +98,8 @@ jobs:
           open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
           if [ "$UPDATE" = success ] && [ "$DEPLOY" = success ] && [ "$FETCH" != failure ] && [ "$FORCE" != true ]; then
             echo "All good"
-            if [ -n "$open" ]; then gh issue close "$open" --comment "Recovered: $RUN_URL"; fi
+            # Only a run that fetched data can show the job has recovered.
+            if [ -n "$open" ] && [ "$EVENT" != push ]; then gh issue close "$open" --comment "Recovered: $RUN_URL"; fi
             exit 0
           fi
           body="Daily run on $(date -u +%F) had a problem.
