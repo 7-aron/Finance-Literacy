@@ -1,43 +1,43 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T14:51:05Z",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T03:17:11Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-11-27",
-   "value": 10698.8,
-   "change": 89.5,
+   "date": "2026-12-01",
+   "value": 10785.4,
+   "change": 90.2,
    "change_pct": 0.84
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-11-27",
-   "value": 7297.49,
-   "change": 114.71,
-   "change_pct": 1.6
+   "date": "2026-11-30",
+   "value": 7344.73,
+   "change": 47.24,
+   "change_pct": 0.65
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-11-27",
-   "value": 1.3107,
-   "change": -0.0006,
-   "change_pct": -0.05
+   "date": "2026-12-01",
+   "value": 1.3041,
+   "change": -0.0055,
+   "change_pct": -0.42
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-11-27",
-   "value": 95.44,
-   "change": 0.83,
-   "change_pct": 0.88
+   "date": "2026-11-30",
+   "value": 95.66,
+   "change": 0.22,
+   "change_pct": 0.23
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,169 +45,173 @@
  },
  "headlines": [
   {
-   "title": "US tech stocks rise at end of bruising month",
-   "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-11-30T14:38:18Z",
-   "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-   "tags": []
-  },
-  {
-   "title": "Argentina’s YPF Moves Ahead With $24 Billion LNG Plant",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/argentina-s-ypf-moves-ahead-with-24-billion-lng-plant",
+   "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
    "source": "Bloomberg",
-   "time": "2026-11-30T14:24:59Z",
-   "summary": "Argentina’s state energy company said it will push ahead with plans to build a $24 billion liquefied natural gas project, one of the biggest single energy investments ever in Latin America.",
+   "time": "2026-12-02T03:01:18Z",
+   "summary": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.",
    "tags": []
   },
   {
-   "title": "Goldman Says Hedge Funds Return to Buying US Stocks After Month",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/goldman-says-hedge-funds-return-to-buying-us-stocks-after-month",
+   "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
    "source": "Bloomberg",
-   "time": "2026-11-30T14:23:08Z",
-   "summary": "Hedge funds returned as buyers of US equities last week for the first time in a month, taking advantage of a sharp rebound that pushed the S&P 500 to its best weekly gain since April 2025.",
-   "tags": []
+   "time": "2026-12-02T02:56:27Z",
+   "summary": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
+   "tags": [
+    "bond-yields"
+   ]
   },
   {
-   "title": "Anthropic delays next model launch to improve safety and security",
-   "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-11-30T14:09:41Z",
-   "summary": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
-   "tags": []
-  },
-  {
-   "title": "Eni to build world’s largest floating LNG project in race to diversify supplies",
-   "link": "https://www.ft.com/content/637689ab-bce8-4f9f-ad26-bc004561f77a?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-11-30T14:06:07Z",
-   "summary": "Argentina LNG could generate about $10bn a year in export revenues over two decades",
-   "tags": []
-  },
-  {
-   "title": "Qantas: See Demand Remain Really Resilient",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/qantas-see-demand-remain-really-resilient-video",
+   "title": "Warren Buffet's Japan Investment Legacy",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
    "source": "Bloomberg",
-   "time": "2026-11-30T14:05:27Z",
-   "summary": "Qantas Airways CEO Vanessa Hudson gives an update on 'Project Sunrise', outlook for 2027 and how demand is remains resilient despite the pressure consumers are facing. She speaks with Bloomberg's Guy Johnson. (Source: Bloomberg)",
+   "time": "2026-12-02T02:54:49Z",
+   "summary": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "Botswana Demands Budget Belt-Tightening Ahead of Ratings Visit",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/botswana-demands-budget-belt-tightening-ahead-of-ratings-visit",
+   "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
    "source": "Bloomberg",
-   "time": "2026-11-30T13:59:20Z",
-   "summary": "Botswana’s Finance Ministry sought 18% cuts in planned government spending ahead of rating agency visits, as the southern African nation fights to preserve its investment-grade credit assessment.",
+   "time": "2026-12-02T02:45:01Z",
+   "summary": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
    "tags": []
   },
   {
-   "title": "Storm clouds gather amid year of change for Europe",
-   "link": "https://www.cityam.com/storm-clouds-gather-year-of-change-europe/",
-   "source": "City AM",
-   "time": "2026-11-30T13:56:41Z",
-   "summary": "A flurry of troubling economic data as well as the first in a series of major election results has focused investor minds on a stormy outlook for Europe in 2027. On Friday, France formally entered recession after data from Europe’s third-largest economy show it shrank by 0.2 per…",
-   "tags": []
-  },
-  {
-   "title": "Cheniere Greenlights LNG Expansion in US as War Tightens Supply",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/cheniere-greenlights-lng-expansion-in-us-as-war-tightens-supply",
+   "title": "How Hong Kong's Family Offices Are Changing",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video",
    "source": "Bloomberg",
-   "time": "2026-11-30T13:42:12Z",
-   "summary": "Cheniere Energy Inc. is moving forward with plans to build another production line at its liquefied natural gas export plant in Louisiana, the latest push to expand US output as the war in the Middle East continues to disrupt supplies.",
+   "time": "2026-12-02T02:44:24Z",
+   "summary": "Some Hong Kong family offices are looking more like hedge funds and private equity firms, hiring Wall Street talent and raising outside capital as the city overtakes Switzerland as the top offshore wealth hub. (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "Iran’s currency falls to record low",
-   "link": "https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96?syn-25a6b1a6=1",
+   "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+   "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-11-30T13:19:59Z",
-   "summary": "Rial weakens past 3mn to the dollar as US blockade pushes economic pain to historic levels",
+   "time": "2026-12-02T02:17:14Z",
+   "summary": "America’s most influential business leaders reflect on the investor’s legacy",
    "tags": []
   },
   {
-   "title": "Inside KPMG’s relentless year of global job cuts",
-   "link": "https://www.cityam.com/inside-kpmgs-relentless-year-of-global-job-cuts/",
-   "source": "City AM",
-   "time": "2026-11-30T12:59:00Z",
-   "summary": "From strategic overhauls in the UK to scandal-driven fallout in Australia, KPMG’s global downsizing shows no signs of slowing after the latest cuts, this time in Jamaica. The Big Four giant is cutting more than 70 audit and central support roles in its Jamaican arm. Raymond…",
-   "tags": []
-  },
-  {
-   "title": "Burnham warns of ‘huge risks’ as AI advances faster than expected",
-   "link": "https://www.cityam.com/burnham-warns-of-huge-risks-as-ai-advances-faster-than-expected/",
-   "source": "City AM",
-   "time": "2026-11-30T12:56:31Z",
-   "summary": "Andy Burnham will warn on Monday that AI is advancing faster than anticipated and that elected governments, rather than tech giants, must shape its future. The Prime Minister will use an appearance before a parliamentary committee to reiterate his ambitions to put AI regulation…",
-   "tags": []
-  },
-  {
-   "title": "Nations Championship chiefs to slap South Africa coach with misconduct charge",
-   "link": "https://www.cityam.com/nations-championship-chiefs-to-slap-south-africa-coach-with-misconduct-charge/",
-   "source": "City AM",
-   "time": "2026-11-30T12:52:30Z",
-   "summary": "South Africa will be hit with another coaching misconduct hearing following their loss to France in the inaugural Nations Championship final, City AM understands. Mzwandile Stick, assistant to the already banned head coach Rassie Erasmus, is set to face a fresh misconduct charge…",
-   "tags": []
-  },
-  {
-   "title": "Shares in Bovis Homes owner plunge as housebuilder races to raise cash",
-   "link": "https://www.ft.com/content/665f3045-1136-404e-84db-d09370345cce?syn-25a6b1a6=1",
+   "title": "Warren Buffett in his own words",
+   "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-11-30T12:44:42Z",
-   "summary": "Embattled company plans to raise funds to reduce debt and fund operations as UK house market stagnates",
+   "time": "2026-12-02T01:58:41Z",
+   "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
    "tags": []
   },
   {
-   "title": "Government urged to fix state pension ‘gamble’ leaving bereaved families out of pocket",
-   "link": "https://www.cityam.com/state-pension-deferral-gamble-bereaved-families/",
+   "title": "Asian stocks pick up as AI demand resumes",
+   "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+   "source": "FT",
+   "time": "2026-12-02T01:18:39Z",
+   "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+   "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o",
+   "source": "BBC",
+   "time": "2026-12-02T01:10:22Z",
+   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+   "tags": []
+  },
+  {
+   "title": "Could hackers take control of your car?",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o",
+   "source": "BBC",
+   "time": "2026-12-02T00:49:42Z",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "tags": []
+  },
+  {
+   "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-02T00:40:11Z",
+   "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+   "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-02T00:13:22Z",
+   "summary": "Singular force in the US economy and markets became a hero to followers around the world",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
+   "source": "BBC",
+   "time": "2026-12-02T00:09:36Z",
+   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+   "tags": []
+  },
+  {
+   "title": "Analysts weigh bumper AJ Bell customer growth against valuation risks",
+   "link": "https://www.cityam.com/analysts-weigh-bumper-aj-bell-customer-growth-against-valuation-risks/",
    "source": "City AM",
-   "time": "2026-11-30T12:35:40Z",
-   "summary": "The government has been urged to amend a state pension rule which risks leaving bereaved families unable to access their family members’ capital. Ahead of the close of a Department for Work and Pensions (DWP) consultation on 1 December, former pensions minister and LCP partner…",
+   "time": "2026-12-02T00:01:00Z",
+   "summary": "Investors will be looking for signs that AJ Bell can extend its bumper run of growth when it reports its full-year results on Thursday after the FTSE 250 group ramped up its investment on marketing over the past year. While its previous year-end trading update revealed record…",
+   "tags": [
+    "financial-statements"
+   ]
+  },
+  {
+   "title": "Neetionwide: UK’s top high street banks offer work experience to unemployed youth",
+   "link": "https://www.cityam.com/neetionwide-uks-top-high-street-banks-offer-work-experience-to-unemployed-youth/",
+   "source": "City AM",
+   "time": "2026-12-01T22:30:00Z",
+   "summary": "Thousands of teenagers are to be offered work experience at some of the UK’s biggest banks as Chancellor John Healey wrestles with the country’s growing youth unemployment crisis. Lloyds Bank, HSBC and Nationwide building society have each pledged a combined 6,500 work…",
    "tags": []
   },
   {
-   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
    "source": "BBC",
-   "time": "2026-11-30T12:22:00Z",
-   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "time": "2026-12-01T22:23:25Z",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
    "tags": []
   },
   {
-   "title": "Some Scots in higher council tax bands to get £100 energy payment",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
    "source": "BBC",
-   "time": "2026-11-30T11:56:56Z",
-   "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "time": "2026-12-01T21:10:26Z",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
    "tags": []
   },
   {
-   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
-   "source": "BBC",
-   "time": "2026-11-30T10:17:10Z",
-   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "title": "Stubhub questions UK future as Burnham pushes ‘populist’ ticket tout ban",
+   "link": "https://www.cityam.com/stubhub-questions-uk-future-as-burnham-pushes-populist-ticket-tout-ban/",
+   "source": "City AM",
+   "time": "2026-12-01T18:53:57Z",
+   "summary": "Stubhub International is weighing up the future of its UK business after Andy Burnham announced plans to fast-track a ban on ticket resale for profit, its chief executive has told City AM. Bob Kupbens accused the government of pursuing a “populist” agenda at the expense of…",
    "tags": []
   },
   {
-   "title": "Should I fix my energy bill? Four things to consider as prices soar",
-   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "source": "BBC",
-   "time": "2026-11-30T10:13:20Z",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "title": "Back Bay and Bibe to be crowned King",
+   "link": "https://www.cityam.com/back-bay-and-bibe-to-be-crowned-king/",
+   "source": "City AM",
+   "time": "2026-12-01T17:48:57Z",
+   "summary": "LAST year saw Jonbon and Il Etait Temps trade blows in the Grade One Tingle Creek (2.20pm) and the pair are on collision course again at Sandown this Saturday. Il Etait Temps emerged with the spoils 12 months ago, beating Jonbon by nine lengths, but with Nicky Henderson’s…",
    "tags": []
   },
   {
-   "title": "Are you paying too much tax? Here's how to check",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko",
-   "source": "BBC",
-   "time": "2026-11-30T09:33:20Z",
-   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "title": "Mont held in the highest Regard for Aintree’s Becher",
+   "link": "https://www.cityam.com/mont-held-in-the-highest-regard-for-aintrees-becher/",
+   "source": "City AM",
+   "time": "2026-12-01T17:48:54Z",
+   "summary": "SATURDAY sees the return of action over the Grand National fences at Aintree, with the William Hill Half A Mill Becher Chase (12.55pm) and William Hill Grand Sefton (2.40pm) taking centre stage. They are the two races I’m focusing on ante-post, starting with the longer contest,…",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 52",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 55",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
@@ -215,9 +219,9 @@
    "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
   },
   "markets": {
-   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
    "sp500": "ok: 254 points from yfinance ^GSPC",
-   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
    "brent": "ok: 254 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"
   }

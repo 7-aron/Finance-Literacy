@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T03:17:11Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-01",
+   "value": 10785.4,
+   "change": 90.2,
+   "change_pct": 0.84
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-11-30",
+   "value": 7344.73,
+   "change": 47.24,
+   "change_pct": 0.65
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-01",
+   "value": 1.3041,
+   "change": -0.0055,
+   "change_pct": -0.42
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-11-30",
+   "value": 95.66,
+   "change": 0.22,
+   "change_pct": 0.23
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-11-30",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
+   "source": "Bloomberg",
+   "time": "2026-12-02T03:01:18Z",
+   "summary": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.",
+   "tags": []
+  },
+  {
+   "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
+   "source": "Bloomberg",
+   "time": "2026-12-02T02:56:27Z",
+   "summary": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
+   "tags": [
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "Warren Buffet's Japan Investment Legacy",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
+   "source": "Bloomberg",
+   "time": "2026-12-02T02:54:49Z",
+   "summary": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
+   "source": "Bloomberg",
+   "time": "2026-12-02T02:45:01Z",
+   "summary": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
+   "tags": []
+  },
+  {
+   "title": "How Hong Kong's Family Offices Are Changing",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video",
+   "source": "Bloomberg",
+   "time": "2026-12-02T02:44:24Z",
+   "summary": "Some Hong Kong family offices are looking more like hedge funds and private equity firms, hiring Wall Street talent and raising outside capital as the city overtakes Switzerland as the top offshore wealth hub. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+   "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-02T02:17:14Z",
+   "summary": "America’s most influential business leaders reflect on the investor’s legacy",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett in his own words",
+   "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-02T01:58:41Z",
+   "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
+   "tags": []
+  },
+  {
+   "title": "Asian stocks pick up as AI demand resumes",
+   "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+   "source": "FT",
+   "time": "2026-12-02T01:18:39Z",
+   "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+   "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o",
+   "source": "BBC",
+   "time": "2026-12-02T01:10:22Z",
+   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+   "tags": []
+  },
+  {
+   "title": "Could hackers take control of your car?",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o",
+   "source": "BBC",
+   "time": "2026-12-02T00:49:42Z",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "tags": []
+  },
+  {
+   "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+   "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-02T00:40:11Z",
+   "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+   "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-02T00:13:22Z",
+   "summary": "Singular force in the US economy and markets became a hero to followers around the world",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
+   "source": "BBC",
+   "time": "2026-12-02T00:09:36Z",
+   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+   "tags": []
+  },
+  {
+   "title": "Analysts weigh bumper AJ Bell customer growth against valuation risks",
+   "link": "https://www.cityam.com/analysts-weigh-bumper-aj-bell-customer-growth-against-valuation-risks/",
+   "source": "City AM",
+   "time": "2026-12-02T00:01:00Z",
+   "summary": "Investors will be looking for signs that AJ Bell can extend its bumper run of growth when it reports its full-year results on Thursday after the FTSE 250 group ramped up its investment on marketing over the past year. While its previous year-end trading update revealed record…",
+   "tags": [
+    "financial-statements"
+   ]
+  },
+  {
+   "title": "Neetionwide: UK’s top high street banks offer work experience to unemployed youth",
+   "link": "https://www.cityam.com/neetionwide-uks-top-high-street-banks-offer-work-experience-to-unemployed-youth/",
+   "source": "City AM",
+   "time": "2026-12-01T22:30:00Z",
+   "summary": "Thousands of teenagers are to be offered work experience at some of the UK’s biggest banks as Chancellor John Healey wrestles with the country’s growing youth unemployment crisis. Lloyds Bank, HSBC and Nationwide building society have each pledged a combined 6,500 work…",
+   "tags": []
+  },
+  {
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+   "source": "BBC",
+   "time": "2026-12-01T22:23:25Z",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "tags": []
+  },
+  {
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+   "source": "BBC",
+   "time": "2026-12-01T21:10:26Z",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "tags": []
+  },
+  {
+   "title": "Stubhub questions UK future as Burnham pushes ‘populist’ ticket tout ban",
+   "link": "https://www.cityam.com/stubhub-questions-uk-future-as-burnham-pushes-populist-ticket-tout-ban/",
+   "source": "City AM",
+   "time": "2026-12-01T18:53:57Z",
+   "summary": "Stubhub International is weighing up the future of its UK business after Andy Burnham announced plans to fast-track a ban on ticket resale for profit, its chief executive has told City AM. Bob Kupbens accused the government of pursuing a “populist” agenda at the expense of…",
+   "tags": []
+  },
+  {
+   "title": "Back Bay and Bibe to be crowned King",
+   "link": "https://www.cityam.com/back-bay-and-bibe-to-be-crowned-king/",
+   "source": "City AM",
+   "time": "2026-12-01T17:48:57Z",
+   "summary": "LAST year saw Jonbon and Il Etait Temps trade blows in the Grade One Tingle Creek (2.20pm) and the pair are on collision course again at Sandown this Saturday. Il Etait Temps emerged with the spoils 12 months ago, beating Jonbon by nine lengths, but with Nicky Henderson’s…",
+   "tags": []
+  },
+  {
+   "title": "Mont held in the highest Regard for Aintree’s Becher",
+   "link": "https://www.cityam.com/mont-held-in-the-highest-regard-for-aintrees-becher/",
+   "source": "City AM",
+   "time": "2026-12-01T17:48:54Z",
+   "summary": "SATURDAY sees the return of action over the Grand National fences at Aintree, with the William Hill Half A Mill Becher Chase (12.55pm) and William Hill Grand Sefton (2.40pm) taking centre stage. They are the two races I’m focusing on ante-post, starting with the longer contest,…",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 55",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 254 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 254 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
