@@ -1,43 +1,43 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-02T03:17:11Z",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T07:59:43Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-01",
-   "value": 10785.4,
-   "change": 90.2,
-   "change_pct": 0.84
+   "date": "2026-12-02",
+   "value": 10924.1,
+   "change": 138.7,
+   "change_pct": 1.29
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-11-30",
-   "value": 7344.73,
-   "change": 47.24,
-   "change_pct": 0.65
+   "date": "2026-12-02",
+   "value": 7401.26,
+   "change": -2.94,
+   "change_pct": -0.04
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-01",
-   "value": 1.3041,
-   "change": -0.0055,
-   "change_pct": -0.42
+   "date": "2026-12-02",
+   "value": 1.3015,
+   "change": -0.0026,
+   "change_pct": -0.2
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-11-30",
-   "value": 95.66,
-   "change": 0.22,
-   "change_pct": 0.23
+   "date": "2026-12-02",
+   "value": 95.33,
+   "change": 0.54,
+   "change_pct": 0.57
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,173 +45,173 @@
  },
  "headlines": [
   {
-   "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
+   "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
    "source": "Bloomberg",
-   "time": "2026-12-02T03:01:18Z",
-   "summary": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.",
-   "tags": []
-  },
-  {
-   "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
-   "source": "Bloomberg",
-   "time": "2026-12-02T02:56:27Z",
-   "summary": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
+   "time": "2026-12-03T07:51:32Z",
+   "summary": "Governing Council member Olli Rehn signaled that the European Central Bank will probably increase borrowing costs later this month, citing elevated prices and the Iran war.",
    "tags": [
-    "bond-yields"
+    "interest-rates"
    ]
   },
   {
-   "title": "Warren Buffet's Japan Investment Legacy",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
+   "title": "Investors on Women in Corporate Japan",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-03/investors-on-women-in-corporate-japan-video",
    "source": "Bloomberg",
-   "time": "2026-12-02T02:54:49Z",
-   "summary": "In Japan, Warren Buffet's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Source: Bloomberg)",
+   "time": "2026-12-03T07:33:05Z",
+   "summary": "Yumiko Murakami, General Partner, MPower Partners Fund L.P. and Yuko Seimei, CEO, Monex Group discuss women’s representation, corporate governance and investor pressure in Japan with Bloomberg’s Rina Shinohara at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
-   "source": "Bloomberg",
-   "time": "2026-12-02T02:45:01Z",
-   "summary": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
-   "tags": []
-  },
-  {
-   "title": "How Hong Kong's Family Offices Are Changing",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video",
-   "source": "Bloomberg",
-   "time": "2026-12-02T02:44:24Z",
-   "summary": "Some Hong Kong family offices are looking more like hedge funds and private equity firms, hiring Wall Street talent and raising outside capital as the city overtakes Switzerland as the top offshore wealth hub. (Source: Bloomberg)",
-   "tags": []
-  },
-  {
-   "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
-   "link": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-02T02:17:14Z",
-   "summary": "America’s most influential business leaders reflect on the investor’s legacy",
-   "tags": []
-  },
-  {
-   "title": "Warren Buffett in his own words",
-   "link": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-02T01:58:41Z",
-   "summary": "The world’s most famous investor distilled his insights into often witty aphorisms on investment, life and politics",
-   "tags": []
-  },
-  {
-   "title": "Asian stocks pick up as AI demand resumes",
-   "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
-   "source": "FT",
-   "time": "2026-12-02T01:18:39Z",
-   "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
-   "tags": []
-  },
-  {
-   "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
-   "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o",
-   "source": "BBC",
-   "time": "2026-12-02T01:10:22Z",
-   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
-   "tags": []
-  },
-  {
-   "title": "Could hackers take control of your car?",
-   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o",
-   "source": "BBC",
-   "time": "2026-12-02T00:49:42Z",
-   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-   "tags": []
-  },
-  {
-   "title": "Huang says he did not give sensitive information to suspected Chinese spy",
-   "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-02T00:40:11Z",
-   "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
-   "tags": []
-  },
-  {
-   "title": "Warren Buffett, investor and philanthropist, 1930-2026",
-   "link": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-02T00:13:22Z",
-   "summary": "Singular force in the US economy and markets became a hero to followers around the world",
-   "tags": []
-  },
-  {
-   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko",
-   "source": "BBC",
-   "time": "2026-12-02T00:09:36Z",
-   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-   "tags": []
-  },
-  {
-   "title": "Analysts weigh bumper AJ Bell customer growth against valuation risks",
-   "link": "https://www.cityam.com/analysts-weigh-bumper-aj-bell-customer-growth-against-valuation-risks/",
+   "title": "Thames Water’s debt pile swells as £10bn rescue hangs in balance",
+   "link": "https://www.cityam.com/thames-waters-debt-pile-swells-as-10bn-rescue-hangs-in-balance/",
    "source": "City AM",
-   "time": "2026-12-02T00:01:00Z",
-   "summary": "Investors will be looking for signs that AJ Bell can extend its bumper run of growth when it reports its full-year results on Thursday after the FTSE 250 group ramped up its investment on marketing over the past year. While its previous year-end trading update revealed record…",
+   "time": "2026-12-03T07:31:51Z",
+   "summary": "Thames Water’s debt pile climbed past the £20bn mark in the last six months after the struggling utility’s profit fell by a fifth, adding to pressure on the firm as it scrambles to secure a rescue deal. The water company’s operating profit fell 20 per cent to £656.4m in the…",
    "tags": [
-    "financial-statements"
+    "ebitda"
    ]
   },
   {
-   "title": "Neetionwide: UK’s top high street banks offer work experience to unemployed youth",
-   "link": "https://www.cityam.com/neetionwide-uks-top-high-street-banks-offer-work-experience-to-unemployed-youth/",
-   "source": "City AM",
-   "time": "2026-12-01T22:30:00Z",
-   "summary": "Thousands of teenagers are to be offered work experience at some of the UK’s biggest banks as Chancellor John Healey wrestles with the country’s growing youth unemployment crisis. Lloyds Bank, HSBC and Nationwide building society have each pledged a combined 6,500 work…",
+   "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
+   "link": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-03T07:30:37Z",
+   "summary": "Activist investor believes improved A$38.5bn bid is good enough for Northern Star to open talks",
    "tags": []
   },
   {
-   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o",
+   "title": "Thames Water Debt Climbs by £1.3 Billion as Rescue Talks Drag On",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/thames-water-debt-climbs-by-1-3-billion-as-rescue-talks-drag-on",
+   "source": "Bloomberg",
+   "time": "2026-12-03T07:27:48Z",
+   "summary": "Thames Water’s debt burden swelled by £1.3 billion ($1.7 billion) the six months through September as the embattled UK utility relied on emergency loans while struggling to secure a permanent financial rescue.",
+   "tags": []
+  },
+  {
+   "title": "US Targets Top Pakistani Bank’s UAE Branches Over Iran Violation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-targets-top-pakistani-bank-s-uae-branches-over-iran-violation",
+   "source": "Bloomberg",
+   "time": "2026-12-03T07:27:46Z",
+   "summary": "The US Treasury Department proposed cutting off the United Arab Emirates branches of Pakistan’s largest bank, United Bank Ltd., from correspondent banking services for allegedly helping the Iranian regime access American dollars. The bank’s shares plunged.",
+   "tags": []
+  },
+  {
+   "title": "Tech industry calls for urgent security upgrades after US cryptography alert",
+   "link": "https://www.cityam.com/tech-industry-calls-for-urgent-security-upgrades-after-us-cryptography-alert/",
+   "source": "City AM",
+   "time": "2026-12-03T07:26:28Z",
+   "summary": "Eight of the world’s biggest tech companies have thrown their weight behind an accelerated overhaul of the internet’s security infrastructure, after the US government warned that advances in AI could undermine existing encryption systems. Amazon, Anthropic, Apple, Cloudflare,…",
+   "tags": []
+  },
+  {
+   "title": "MSEDCL Seeks Up to $1.1 Billion in Rare All-New-Shares India IPO",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/msedcl-seeks-up-to-1-1-billion-in-rare-all-new-shares-india-ipo",
+   "source": "Bloomberg",
+   "time": "2026-12-03T07:25:30Z",
+   "summary": "Maharashtra State Electricity Distribution Co., the power distributor in India’s wealthiest state, is seeking to raise as much as $1.1 billion in an unusual listing among the country’s mega deals, an offering that consists entirely of new shares.",
+   "tags": []
+  },
+  {
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
    "source": "BBC",
-   "time": "2026-12-01T22:23:25Z",
-   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "time": "2026-12-03T07:12:58Z",
+   "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
    "tags": []
   },
   {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o",
+   "title": "Tech firms and US warn of urgent encryption threat",
+   "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-03T07:08:11Z",
+   "summary": "National Security Agency says discoveries by AI companies show ‘significant’ threat to cryptographic systems",
+   "tags": []
+  },
+  {
+   "title": "Dysfunctional Manchester United are weapons-grade schadenfreude",
+   "link": "https://www.cityam.com/dysfunctional-manchester-united-are-weapons-grade-schadenfreude/",
+   "source": "City AM",
+   "time": "2026-12-03T07:00:00Z",
+   "summary": "It’s no wonder that fans and haters of Manchester United can’t get enough of their soap opera but indifference would be far worse, writes Ed Warner. And so the Old Trafford door revolves once more. Farewell Jason Wilcox, departing just 18 months after his promotion to director…",
+   "tags": []
+  },
+  {
+   "title": "Holograms are back: Inside the Hungarian factory making 3D images no forger can copy",
+   "link": "https://www.cityam.com/holograms-holox-hungary-counterfeiting/",
+   "source": "City AM",
+   "time": "2026-12-03T06:48:00Z",
+   "summary": "Had you told 10-year-old me that 44-year-old me would be writing a feature about what a big deal holograms are, I wouldn’t have been in the least bit surprised. I have a distinct memory of visiting the Science Museum and being blown away by a room dedicated to holograms: human…",
+   "tags": []
+  },
+  {
+   "title": "'I'm on a low income - this economy's like a bin fire'",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o",
    "source": "BBC",
-   "time": "2026-12-01T21:10:26Z",
-   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "time": "2026-12-03T06:39:10Z",
+   "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
    "tags": []
   },
   {
-   "title": "Stubhub questions UK future as Burnham pushes ‘populist’ ticket tout ban",
-   "link": "https://www.cityam.com/stubhub-questions-uk-future-as-burnham-pushes-populist-ticket-tout-ban/",
-   "source": "City AM",
-   "time": "2026-12-01T18:53:57Z",
-   "summary": "Stubhub International is weighing up the future of its UK business after Andy Burnham announced plans to fast-track a ban on ticket resale for profit, its chief executive has told City AM. Bob Kupbens accused the government of pursuing a “populist” agenda at the expense of…",
+   "title": "The Buffett exception",
+   "link": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-03T06:30:04Z",
+   "summary": "He did things other bosses shouldn’t, and we loved him for it",
    "tags": []
   },
   {
-   "title": "Back Bay and Bibe to be crowned King",
-   "link": "https://www.cityam.com/back-bay-and-bibe-to-be-crowned-king/",
+   "title": "FTSE 100 Live: Stocks to ease after sealing record high",
+   "link": "https://www.cityam.com/ftse-100-live-stocks-to-ease-after-sealing-record-high/",
    "source": "City AM",
-   "time": "2026-12-01T17:48:57Z",
-   "summary": "LAST year saw Jonbon and Il Etait Temps trade blows in the Grade One Tingle Creek (2.20pm) and the pair are on collision course again at Sandown this Saturday. Il Etait Temps emerged with the spoils 12 months ago, beating Jonbon by nine lengths, but with Nicky Henderson’s…",
+   "time": "2026-12-03T06:26:54Z",
+   "summary": "Welcome back to the City AM FTSE 100 liveblog. It’s Thursday morning and the FTSE 100 is set to ease after reaching a record close yesterday. The blue-chip index rallied to 10,924.10 on Wednesday, its highest ever finish, as investors took shelter from technology stocks. But…",
    "tags": []
   },
   {
-   "title": "Mont held in the highest Regard for Aintree’s Becher",
-   "link": "https://www.cityam.com/mont-held-in-the-highest-regard-for-aintrees-becher/",
-   "source": "City AM",
-   "time": "2026-12-01T17:48:54Z",
-   "summary": "SATURDAY sees the return of action over the Grand National fences at Aintree, with the William Hill Half A Mill Becher Chase (12.55pm) and William Hill Grand Sefton (2.40pm) taking centre stage. They are the two races I’m focusing on ante-post, starting with the longer contest,…",
+   "title": "The risks of selling your gold in 'Wild West' market",
+   "link": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo",
+   "source": "BBC",
+   "time": "2026-12-03T06:24:57Z",
+   "summary": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
+   "tags": []
+  },
+  {
+   "title": "FT Financial Literacy and Inclusion Campaign",
+   "link": "https://www.ft.com/ft-seasonal-appeal?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-03T05:47:12Z",
+   "summary": "The FT invites readers to join our campaign to promote financial literacy in the UK and around the world",
+   "tags": []
+  },
+  {
+   "title": "China plans rules to stop people falling for robots",
+   "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-03T05:46:43Z",
+   "summary": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
+   "tags": []
+  },
+  {
+   "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "source": "BBC",
+   "time": "2026-12-03T05:14:35Z",
+   "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+   "tags": []
+  },
+  {
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+   "source": "BBC",
+   "time": "2026-12-03T00:52:38Z",
+   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 55",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 57",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
@@ -220,9 +220,9 @@
   },
   "markets": {
    "ftse100": "ok: 258 points from yfinance ^FTSE",
-   "sp500": "ok: 254 points from yfinance ^GSPC",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
    "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
-   "brent": "ok: 254 points from yfinance BZ=F",
+   "brent": "ok: 255 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"
   }
  }
