@@ -1,43 +1,43 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T07:59:43Z",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T15:12:10Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-02",
-   "value": 10924.1,
-   "change": 138.7,
-   "change_pct": 1.29
+   "date": "2026-12-03",
+   "value": 10926.5,
+   "change": 2.4,
+   "change_pct": 0.02
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-02",
-   "value": 7401.26,
-   "change": -2.94,
-   "change_pct": -0.04
+   "date": "2026-12-03",
+   "value": 7405.98,
+   "change": 4.72,
+   "change_pct": 0.06
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-02",
-   "value": 1.3015,
-   "change": -0.0026,
-   "change_pct": -0.2
+   "date": "2026-12-03",
+   "value": 1.3017,
+   "change": 0.0002,
+   "change_pct": 0.02
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-02",
-   "value": 95.33,
-   "change": 0.54,
-   "change_pct": 0.57
+   "date": "2026-12-03",
+   "value": 92.94,
+   "change": -2.39,
+   "change_pct": -2.51
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,173 +45,171 @@
  },
  "headlines": [
   {
-   "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+   "title": "Wall Street stocks fall after new AI fears spook investors",
+   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T15:05:58Z",
+   "summary": "Nasdaq 100 drops 2.1% as chip companies Nvidia and AMD slide",
+   "tags": []
+  },
+  {
+   "title": "BA owner braced for ruling in £500mn Avios tax case",
+   "link": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T15:04:07Z",
+   "summary": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
+   "tags": []
+  },
+  {
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+   "source": "BBC",
+   "time": "2026-12-04T14:59:42Z",
+   "summary": "Economists had expected the economy to add 90,000 in the month.",
+   "tags": []
+  },
+  {
+   "title": "Liverpool and Red Sox owner fails with £3bn bid to expand sports portfolio",
+   "link": "https://www.cityam.com/liverpool-and-red-sox-owner-fails-with-3bn-bid-to-expand-sports-portfolio/",
+   "source": "City AM",
+   "time": "2026-12-04T14:58:01Z",
+   "summary": "Liverpool FC owner Fenway Sports Group has failed in a $4bn (£3bn) bid to add the Boston Bruins NHL franchise to its portfolio. The offer, said to have been made in recent days and swiftly rejected by the Jacobs family, was reported by the Boston Globe, which is owned by FSG’s…",
+   "tags": []
+  },
+  {
+   "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video",
    "source": "Bloomberg",
-   "time": "2026-12-03T07:51:32Z",
-   "summary": "Governing Council member Olli Rehn signaled that the European Central Bank will probably increase borrowing costs later this month, citing elevated prices and the Iran war.",
+   "time": "2026-12-04T14:56:23Z",
+   "summary": "Rick Rieder, BlackRock's chief investment officer of global fixed income, says he doesn't expect a significant reduction in Federal Reserve rates anytime soon but the November US employment report takes the risk of continued rate hikes in 2027 off the table. He speaks on…",
+   "tags": []
+  },
+  {
+   "title": "US Jobs Report November 2026: Key Takeaways on Employment, Payrolls",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:52:13Z",
+   "summary": "Here are the key takeaways for the US employment report for November, released Friday:",
+   "tags": []
+  },
+  {
+   "title": "GB News loses High Court challenge over £100,000 Ofcom fine",
+   "link": "https://www.cityam.com/gb-news-loses-high-court-challenge-over-100000-ofcom-fine/",
+   "source": "City AM",
+   "time": "2026-12-04T14:46:35Z",
+   "summary": "The High Court has dismissed GB News’s judicial review against Ofcom, upholding the regulator’s £100,000 fine and its finding the channel breached “due impartiality” rules in a Q&A show with then-Prime Minister Rishi Sunak. The media watchdog found the programme, People’s Forum,…",
+   "tags": []
+  },
+  {
+   "title": "Jobs Report Is All About Productivity, BlackRock's Rieder Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-is-all-about-productivity-rick-rieder-says-video",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:46:21Z",
+   "summary": "\"The story is productivity,\" Rick Rieder, BlackRock's chief investment officer of global fixed income, says while reacting to the November US employment report on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T14:38:03Z",
+   "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+   "tags": []
+  },
+  {
+   "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:33:27Z",
+   "summary": "The European Central Bank may have to raise borrowing costs to levels that start to constrain the economy, Governing Council member Joachim Nagel said.",
    "tags": [
     "interest-rates"
    ]
   },
   {
-   "title": "Investors on Women in Corporate Japan",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-03/investors-on-women-in-corporate-japan-video",
+   "title": "Goldman Sachs Bull UBS Says Buy the Stock Now After AI Rout",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
    "source": "Bloomberg",
-   "time": "2026-12-03T07:33:05Z",
-   "summary": "Yumiko Murakami, General Partner, MPower Partners Fund L.P. and Yuko Seimei, CEO, Monex Group discuss women’s representation, corporate governance and investor pressure in Japan with Bloomberg’s Rina Shinohara at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
+   "time": "2026-12-04T14:30:07Z",
+   "summary": "Goldman Sachs Group Inc. shares are “attractive” after an artificial intelligence-driven stock rout, according to UBS Group AG, adding that strong capital markets activity over the next two years will be a boon for the investment bank.",
    "tags": []
   },
   {
-   "title": "Thames Water’s debt pile swells as £10bn rescue hangs in balance",
-   "link": "https://www.cityam.com/thames-waters-debt-pile-swells-as-10bn-rescue-hangs-in-balance/",
-   "source": "City AM",
-   "time": "2026-12-03T07:31:51Z",
-   "summary": "Thames Water’s debt pile climbed past the £20bn mark in the last six months after the struggling utility’s profit fell by a fifth, adding to pressure on the firm as it scrambles to secure a rescue deal. The water company’s operating profit fell 20 per cent to £656.4m in the…",
-   "tags": [
-    "ebitda"
-   ]
-  },
-  {
-   "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
-   "link": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
+   "title": "King Charles backs Burnham’s AI safety ‘compact’",
+   "link": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-03T07:30:37Z",
-   "summary": "Activist investor believes improved A$38.5bn bid is good enough for Northern Star to open talks",
+   "time": "2026-12-04T13:53:06Z",
+   "summary": "Monarch hosts prime minister and AI tech leaders for launch of 10 principles that put ‘human accountability’ at heart",
    "tags": []
   },
   {
-   "title": "Thames Water Debt Climbs by £1.3 Billion as Rescue Talks Drag On",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/thames-water-debt-climbs-by-1-3-billion-as-rescue-talks-drag-on",
-   "source": "Bloomberg",
-   "time": "2026-12-03T07:27:48Z",
-   "summary": "Thames Water’s debt burden swelled by £1.3 billion ($1.7 billion) the six months through September as the embattled UK utility relied on emergency loans while struggling to secure a permanent financial rescue.",
-   "tags": []
-  },
-  {
-   "title": "US Targets Top Pakistani Bank’s UAE Branches Over Iran Violation",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-targets-top-pakistani-bank-s-uae-branches-over-iran-violation",
-   "source": "Bloomberg",
-   "time": "2026-12-03T07:27:46Z",
-   "summary": "The US Treasury Department proposed cutting off the United Arab Emirates branches of Pakistan’s largest bank, United Bank Ltd., from correspondent banking services for allegedly helping the Iranian regime access American dollars. The bank’s shares plunged.",
-   "tags": []
-  },
-  {
-   "title": "Tech industry calls for urgent security upgrades after US cryptography alert",
-   "link": "https://www.cityam.com/tech-industry-calls-for-urgent-security-upgrades-after-us-cryptography-alert/",
+   "title": "Simon Callow: I used to flee England at Christmas",
+   "link": "https://www.cityam.com/a-christmas-carols-simon-callow-when-i-was-younger-i-couldnt-stand-the-festive-season/",
    "source": "City AM",
-   "time": "2026-12-03T07:26:28Z",
-   "summary": "Eight of the world’s biggest tech companies have thrown their weight behind an accelerated overhaul of the internet’s security infrastructure, after the US government warned that advances in AI could undermine existing encryption systems. Amazon, Anthropic, Apple, Cloudflare,…",
+   "time": "2026-12-04T13:43:10Z",
+   "summary": "Performing Dickens’ A Christmas Carol “still ambushes” Simon Callow. As he prepares to perform two festive readings, he’s encouraging City AM readers to donate to support the capital’s charities He played eccentric, outspoken Gareth in Four Weddings and a Funeral, but over the…",
    "tags": []
   },
   {
-   "title": "MSEDCL Seeks Up to $1.1 Billion in Rare All-New-Shares India IPO",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/msedcl-seeks-up-to-1-1-billion-in-rare-all-new-shares-india-ipo",
-   "source": "Bloomberg",
-   "time": "2026-12-03T07:25:30Z",
-   "summary": "Maharashtra State Electricity Distribution Co., the power distributor in India’s wealthiest state, is seeking to raise as much as $1.1 billion in an unusual listing among the country’s mega deals, an offering that consists entirely of new shares.",
-   "tags": []
-  },
-  {
-   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-   "source": "BBC",
-   "time": "2026-12-03T07:12:58Z",
-   "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "tags": []
-  },
-  {
-   "title": "Tech firms and US warn of urgent encryption threat",
-   "link": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-03T07:08:11Z",
-   "summary": "National Security Agency says discoveries by AI companies show ‘significant’ threat to cryptographic systems",
-   "tags": []
-  },
-  {
-   "title": "Dysfunctional Manchester United are weapons-grade schadenfreude",
-   "link": "https://www.cityam.com/dysfunctional-manchester-united-are-weapons-grade-schadenfreude/",
+   "title": "Poundland’s former owner sets aside £5m to fund staff bonuses",
+   "link": "https://www.cityam.com/poundlands-former-owner-sets-aside-5m-to-fund-staff-bonuses/",
    "source": "City AM",
-   "time": "2026-12-03T07:00:00Z",
-   "summary": "It’s no wonder that fans and haters of Manchester United can’t get enough of their soap opera but indifference would be far worse, writes Ed Warner. And so the Old Trafford door revolves once more. Farewell Jason Wilcox, departing just 18 months after his promotion to director…",
+   "time": "2026-12-04T13:27:45Z",
+   "summary": "The US investment firm which owned Poundland until its collapse has earmarked millions of pounds to fund staff bonuses. Gordon Brothers, which owned the discount retailer for 17 months, has given its approval for £5m to be ring-fenced for bonus payouts to shop workers keeping…",
    "tags": []
   },
   {
-   "title": "Holograms are back: Inside the Hungarian factory making 3D images no forger can copy",
-   "link": "https://www.cityam.com/holograms-holox-hungary-counterfeiting/",
+   "title": "The Capitalist: 31 live turkeys? Stick it on expenses!",
+   "link": "https://www.cityam.com/the-capitalist-31-live-turkeys-stick-it-on-expenses/",
    "source": "City AM",
-   "time": "2026-12-03T06:48:00Z",
-   "summary": "Had you told 10-year-old me that 44-year-old me would be writing a feature about what a big deal holograms are, I wouldn’t have been in the least bit surprised. I have a distinct memory of visiting the Science Museum and being blown away by a room dedicated to holograms: human…",
+   "time": "2026-12-04T13:11:48Z",
+   "summary": "City gossip, whispers and rumours in this week’s The Capitalist… 31 live live turkeys? Why not stick it on expenses! Christmas is a time for generosity, especially when courtesy of company credit cards, according to new research from expenses platform Soldo, which has…",
    "tags": []
   },
   {
-   "title": "'I'm on a low income - this economy's like a bin fire'",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o",
-   "source": "BBC",
-   "time": "2026-12-03T06:39:10Z",
-   "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
-   "tags": []
-  },
-  {
-   "title": "The Buffett exception",
-   "link": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
+   "title": "Buffett’s ‘one of a kind’ example for investors",
+   "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-03T06:30:04Z",
-   "summary": "He did things other bosses shouldn’t, and we loved him for it",
+   "time": "2026-12-04T12:56:52Z",
+   "summary": "Calling the Berkshire Hathaway sage the best is a significant understatement",
    "tags": []
   },
   {
-   "title": "FTSE 100 Live: Stocks to ease after sealing record high",
-   "link": "https://www.cityam.com/ftse-100-live-stocks-to-ease-after-sealing-record-high/",
-   "source": "City AM",
-   "time": "2026-12-03T06:26:54Z",
-   "summary": "Welcome back to the City AM FTSE 100 liveblog. It’s Thursday morning and the FTSE 100 is set to ease after reaching a record close yesterday. The blue-chip index rallied to 10,924.10 on Wednesday, its highest ever finish, as investors took shelter from technology stocks. But…",
-   "tags": []
-  },
-  {
-   "title": "The risks of selling your gold in 'Wild West' market",
-   "link": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
    "source": "BBC",
-   "time": "2026-12-03T06:24:57Z",
-   "summary": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
+   "time": "2026-12-04T12:41:08Z",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "tags": []
   },
   {
-   "title": "FT Financial Literacy and Inclusion Campaign",
-   "link": "https://www.ft.com/ft-seasonal-appeal?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-03T05:47:12Z",
-   "summary": "The FT invites readers to join our campaign to promote financial literacy in the UK and around the world",
-   "tags": []
-  },
-  {
-   "title": "China plans rules to stop people falling for robots",
-   "link": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-03T05:46:43Z",
-   "summary": "Beijing wants to limit ‘excessive emotional companionship’ and require consent for ‘intimate’ physical interaction",
-   "tags": []
-  },
-  {
-   "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "title": "Designer Sir Paul Smith pledges estate to foundation",
+   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
    "source": "BBC",
-   "time": "2026-12-03T05:14:35Z",
-   "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+   "time": "2026-12-04T12:37:44Z",
+   "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
    "tags": []
   },
   {
-   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
    "source": "BBC",
-   "time": "2026-12-03T00:52:38Z",
-   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "time": "2026-12-04T12:17:21Z",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "tags": []
+  },
+  {
+   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o",
+   "source": "BBC",
+   "time": "2026-12-04T11:44:26Z",
+   "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 57",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 52",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",

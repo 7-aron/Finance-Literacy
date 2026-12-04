@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T15:12:10Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-03",
+   "value": 10926.5,
+   "change": 2.4,
+   "change_pct": 0.02
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-03",
+   "value": 7405.98,
+   "change": 4.72,
+   "change_pct": 0.06
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-03",
+   "value": 1.3017,
+   "change": 0.0002,
+   "change_pct": 0.02
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-03",
+   "value": 92.94,
+   "change": -2.39,
+   "change_pct": -2.51
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-03",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Wall Street stocks fall after new AI fears spook investors",
+   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T15:05:58Z",
+   "summary": "Nasdaq 100 drops 2.1% as chip companies Nvidia and AMD slide",
+   "tags": []
+  },
+  {
+   "title": "BA owner braced for ruling in £500mn Avios tax case",
+   "link": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T15:04:07Z",
+   "summary": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
+   "tags": []
+  },
+  {
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
+   "source": "BBC",
+   "time": "2026-12-04T14:59:42Z",
+   "summary": "Economists had expected the economy to add 90,000 in the month.",
+   "tags": []
+  },
+  {
+   "title": "Liverpool and Red Sox owner fails with £3bn bid to expand sports portfolio",
+   "link": "https://www.cityam.com/liverpool-and-red-sox-owner-fails-with-3bn-bid-to-expand-sports-portfolio/",
+   "source": "City AM",
+   "time": "2026-12-04T14:58:01Z",
+   "summary": "Liverpool FC owner Fenway Sports Group has failed in a $4bn (£3bn) bid to add the Boston Bruins NHL franchise to its portfolio. The offer, said to have been made in recent days and swiftly rejected by the Jacobs family, was reported by the Boston Globe, which is owned by FSG’s…",
+   "tags": []
+  },
+  {
+   "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:56:23Z",
+   "summary": "Rick Rieder, BlackRock's chief investment officer of global fixed income, says he doesn't expect a significant reduction in Federal Reserve rates anytime soon but the November US employment report takes the risk of continued rate hikes in 2027 off the table. He speaks on…",
+   "tags": []
+  },
+  {
+   "title": "US Jobs Report November 2026: Key Takeaways on Employment, Payrolls",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:52:13Z",
+   "summary": "Here are the key takeaways for the US employment report for November, released Friday:",
+   "tags": []
+  },
+  {
+   "title": "GB News loses High Court challenge over £100,000 Ofcom fine",
+   "link": "https://www.cityam.com/gb-news-loses-high-court-challenge-over-100000-ofcom-fine/",
+   "source": "City AM",
+   "time": "2026-12-04T14:46:35Z",
+   "summary": "The High Court has dismissed GB News’s judicial review against Ofcom, upholding the regulator’s £100,000 fine and its finding the channel breached “due impartiality” rules in a Q&A show with then-Prime Minister Rishi Sunak. The media watchdog found the programme, People’s Forum,…",
+   "tags": []
+  },
+  {
+   "title": "Jobs Report Is All About Productivity, BlackRock's Rieder Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-is-all-about-productivity-rick-rieder-says-video",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:46:21Z",
+   "summary": "\"The story is productivity,\" Rick Rieder, BlackRock's chief investment officer of global fixed income, says while reacting to the November US employment report on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T14:38:03Z",
+   "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+   "tags": []
+  },
+  {
+   "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:33:27Z",
+   "summary": "The European Central Bank may have to raise borrowing costs to levels that start to constrain the economy, Governing Council member Joachim Nagel said.",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "Goldman Sachs Bull UBS Says Buy the Stock Now After AI Rout",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
+   "source": "Bloomberg",
+   "time": "2026-12-04T14:30:07Z",
+   "summary": "Goldman Sachs Group Inc. shares are “attractive” after an artificial intelligence-driven stock rout, according to UBS Group AG, adding that strong capital markets activity over the next two years will be a boon for the investment bank.",
+   "tags": []
+  },
+  {
+   "title": "King Charles backs Burnham’s AI safety ‘compact’",
+   "link": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T13:53:06Z",
+   "summary": "Monarch hosts prime minister and AI tech leaders for launch of 10 principles that put ‘human accountability’ at heart",
+   "tags": []
+  },
+  {
+   "title": "Simon Callow: I used to flee England at Christmas",
+   "link": "https://www.cityam.com/a-christmas-carols-simon-callow-when-i-was-younger-i-couldnt-stand-the-festive-season/",
+   "source": "City AM",
+   "time": "2026-12-04T13:43:10Z",
+   "summary": "Performing Dickens’ A Christmas Carol “still ambushes” Simon Callow. As he prepares to perform two festive readings, he’s encouraging City AM readers to donate to support the capital’s charities He played eccentric, outspoken Gareth in Four Weddings and a Funeral, but over the…",
+   "tags": []
+  },
+  {
+   "title": "Poundland’s former owner sets aside £5m to fund staff bonuses",
+   "link": "https://www.cityam.com/poundlands-former-owner-sets-aside-5m-to-fund-staff-bonuses/",
+   "source": "City AM",
+   "time": "2026-12-04T13:27:45Z",
+   "summary": "The US investment firm which owned Poundland until its collapse has earmarked millions of pounds to fund staff bonuses. Gordon Brothers, which owned the discount retailer for 17 months, has given its approval for £5m to be ring-fenced for bonus payouts to shop workers keeping…",
+   "tags": []
+  },
+  {
+   "title": "The Capitalist: 31 live turkeys? Stick it on expenses!",
+   "link": "https://www.cityam.com/the-capitalist-31-live-turkeys-stick-it-on-expenses/",
+   "source": "City AM",
+   "time": "2026-12-04T13:11:48Z",
+   "summary": "City gossip, whispers and rumours in this week’s The Capitalist… 31 live live turkeys? Why not stick it on expenses! Christmas is a time for generosity, especially when courtesy of company credit cards, according to new research from expenses platform Soldo, which has…",
+   "tags": []
+  },
+  {
+   "title": "Buffett’s ‘one of a kind’ example for investors",
+   "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-04T12:56:52Z",
+   "summary": "Calling the Berkshire Hathaway sage the best is a significant understatement",
+   "tags": []
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+   "source": "BBC",
+   "time": "2026-12-04T12:41:08Z",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "tags": []
+  },
+  {
+   "title": "Designer Sir Paul Smith pledges estate to foundation",
+   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
+   "source": "BBC",
+   "time": "2026-12-04T12:37:44Z",
+   "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "tags": []
+  },
+  {
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+   "source": "BBC",
+   "time": "2026-12-04T12:17:21Z",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "tags": []
+  },
+  {
+   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o",
+   "source": "BBC",
+   "time": "2026-12-04T11:44:26Z",
+   "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 52",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 255 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
