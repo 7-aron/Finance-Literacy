@@ -1,38 +1,38 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T15:12:10Z",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T15:51:40Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-03",
-   "value": 10926.5,
-   "change": 2.4,
-   "change_pct": 0.02
+   "date": "2026-12-04",
+   "value": 10976.3,
+   "change": 49.8,
+   "change_pct": 0.46
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-03",
-   "value": 7405.98,
-   "change": 4.72,
-   "change_pct": 0.06
+   "date": "2026-12-04",
+   "value": 7297.07,
+   "change": -108.91,
+   "change_pct": -1.47
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-03",
-   "value": 1.3017,
-   "change": 0.0002,
-   "change_pct": 0.02
+   "date": "2026-12-04",
+   "value": 1.2966,
+   "change": -0.0051,
+   "change_pct": -0.39
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-03",
-   "value": 92.94,
-   "change": -2.39,
-   "change_pct": -2.51
+   "date": "2026-12-04",
+   "value": 91.63,
+   "change": -1.31,
+   "change_pct": -1.41
   },
   "bank_rate": {
    "name": "Bank Rate",
@@ -45,182 +45,180 @@
  },
  "headlines": [
   {
-   "title": "Wall Street stocks fall after new AI fears spook investors",
-   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-04T15:05:58Z",
-   "summary": "Nasdaq 100 drops 2.1% as chip companies Nvidia and AMD slide",
-   "tags": []
-  },
-  {
-   "title": "BA owner braced for ruling in £500mn Avios tax case",
-   "link": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-04T15:04:07Z",
-   "summary": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
-   "tags": []
-  },
-  {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-   "source": "BBC",
-   "time": "2026-12-04T14:59:42Z",
-   "summary": "Economists had expected the economy to add 90,000 in the month.",
-   "tags": []
-  },
-  {
-   "title": "Liverpool and Red Sox owner fails with £3bn bid to expand sports portfolio",
-   "link": "https://www.cityam.com/liverpool-and-red-sox-owner-fails-with-3bn-bid-to-expand-sports-portfolio/",
-   "source": "City AM",
-   "time": "2026-12-04T14:58:01Z",
-   "summary": "Liverpool FC owner Fenway Sports Group has failed in a $4bn (£3bn) bid to add the Boston Bruins NHL franchise to its portfolio. The offer, said to have been made in recent days and swiftly rejected by the Jacobs family, was reported by the Boston Globe, which is owned by FSG’s…",
-   "tags": []
-  },
-  {
-   "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video",
+   "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
    "source": "Bloomberg",
-   "time": "2026-12-04T14:56:23Z",
-   "summary": "Rick Rieder, BlackRock's chief investment officer of global fixed income, says he doesn't expect a significant reduction in Federal Reserve rates anytime soon but the November US employment report takes the risk of continued rate hikes in 2027 off the table. He speaks on…",
+   "time": "2026-12-05T15:38:35Z",
+   "summary": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "US Jobs Report November 2026: Key Takeaways on Employment, Payrolls",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/us-jobs-report-november-2026-key-takeaways-on-employment-payrolls",
+   "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
    "source": "Bloomberg",
-   "time": "2026-12-04T14:52:13Z",
-   "summary": "Here are the key takeaways for the US employment report for November, released Friday:",
+   "time": "2026-12-05T15:11:25Z",
+   "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the…",
    "tags": []
   },
   {
-   "title": "GB News loses High Court challenge over £100,000 Ofcom fine",
-   "link": "https://www.cityam.com/gb-news-loses-high-court-challenge-over-100000-ofcom-fine/",
-   "source": "City AM",
-   "time": "2026-12-04T14:46:35Z",
-   "summary": "The High Court has dismissed GB News’s judicial review against Ofcom, upholding the regulator’s £100,000 fine and its finding the channel breached “due impartiality” rules in a Q&A show with then-Prime Minister Rishi Sunak. The media watchdog found the programme, People’s Forum,…",
-   "tags": []
-  },
-  {
-   "title": "Jobs Report Is All About Productivity, BlackRock's Rieder Says",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-is-all-about-productivity-rick-rieder-says-video",
+   "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
    "source": "Bloomberg",
-   "time": "2026-12-04T14:46:21Z",
-   "summary": "\"The story is productivity,\" Rick Rieder, BlackRock's chief investment officer of global fixed income, says while reacting to the November US employment report on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+   "time": "2026-12-05T15:03:56Z",
+   "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's…",
    "tags": []
   },
   {
-   "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+   "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T14:57:41Z",
+   "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial…",
+   "tags": []
+  },
+  {
+   "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T14:43:32Z",
+   "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how…",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
    "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-04T14:38:03Z",
-   "summary": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+   "time": "2026-12-05T13:51:56Z",
+   "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
    "tags": []
   },
   {
-   "title": "ECB May Lift Rates to Level That Squeezes Growth, Nagel Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/ecb-may-lift-rates-to-level-that-squeezes-growth-nagel-says",
-   "source": "Bloomberg",
-   "time": "2026-12-04T14:33:27Z",
-   "summary": "The European Central Bank may have to raise borrowing costs to levels that start to constrain the economy, Governing Council member Joachim Nagel said.",
-   "tags": [
-    "interest-rates"
-   ]
-  },
-  {
-   "title": "Goldman Sachs Bull UBS Says Buy the Stock Now After AI Rout",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
-   "source": "Bloomberg",
-   "time": "2026-12-04T14:30:07Z",
-   "summary": "Goldman Sachs Group Inc. shares are “attractive” after an artificial intelligence-driven stock rout, according to UBS Group AG, adding that strong capital markets activity over the next two years will be a boon for the investment bank.",
-   "tags": []
-  },
-  {
-   "title": "King Charles backs Burnham’s AI safety ‘compact’",
-   "link": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
+   "title": "At least 5 killed in separatist attack on Pakistan copper mine",
+   "link": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-04T13:53:06Z",
-   "summary": "Monarch hosts prime minister and AI tech leaders for launch of 10 principles that put ‘human accountability’ at heart",
+   "time": "2026-12-05T12:42:45Z",
+   "summary": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick",
    "tags": []
   },
   {
-   "title": "Simon Callow: I used to flee England at Christmas",
-   "link": "https://www.cityam.com/a-christmas-carols-simon-callow-when-i-was-younger-i-couldnt-stand-the-festive-season/",
-   "source": "City AM",
-   "time": "2026-12-04T13:43:10Z",
-   "summary": "Performing Dickens’ A Christmas Carol “still ambushes” Simon Callow. As he prepares to perform two festive readings, he’s encouraging City AM readers to donate to support the capital’s charities He played eccentric, outspoken Gareth in Four Weddings and a Funeral, but over the…",
+   "title": "Community cafe tackles food poverty and isolation",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo",
+   "source": "BBC",
+   "time": "2026-12-05T12:20:06Z",
+   "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
    "tags": []
   },
   {
-   "title": "Poundland’s former owner sets aside £5m to fund staff bonuses",
-   "link": "https://www.cityam.com/poundlands-former-owner-sets-aside-5m-to-fund-staff-bonuses/",
-   "source": "City AM",
-   "time": "2026-12-04T13:27:45Z",
-   "summary": "The US investment firm which owned Poundland until its collapse has earmarked millions of pounds to fund staff bonuses. Gordon Brothers, which owned the discount retailer for 17 months, has given its approval for £5m to be ring-fenced for bonus payouts to shop workers keeping…",
-   "tags": []
-  },
-  {
-   "title": "The Capitalist: 31 live turkeys? Stick it on expenses!",
-   "link": "https://www.cityam.com/the-capitalist-31-live-turkeys-stick-it-on-expenses/",
-   "source": "City AM",
-   "time": "2026-12-04T13:11:48Z",
-   "summary": "City gossip, whispers and rumours in this week’s The Capitalist… 31 live live turkeys? Why not stick it on expenses! Christmas is a time for generosity, especially when courtesy of company credit cards, according to new research from expenses platform Soldo, which has…",
-   "tags": []
-  },
-  {
-   "title": "Buffett’s ‘one of a kind’ example for investors",
-   "link": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+   "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+   "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-04T12:56:52Z",
-   "summary": "Calling the Berkshire Hathaway sage the best is a significant understatement",
+   "time": "2026-12-05T12:00:09Z",
+   "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
    "tags": []
   },
   {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
-   "source": "BBC",
-   "time": "2026-12-04T12:41:08Z",
-   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+   "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T11:40:06Z",
+   "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
    "tags": []
   },
   {
-   "title": "Designer Sir Paul Smith pledges estate to foundation",
-   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o",
-   "source": "BBC",
-   "time": "2026-12-04T12:37:44Z",
-   "summary": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "title": "‘The peril is real’ – MI6 Chief issues stark warning of ‘unprecedented’ AI threat",
+   "link": "https://www.cityam.com/mi6-chief-issues-stark-warning-of-unprecedented-ai-threat/",
+   "source": "City AM",
+   "time": "2026-12-05T10:38:03Z",
+   "summary": "British spooks are monitoring “potentially catastrophic risks” involving the use of AI and chemical, biological and autonomous weapons, the head of MI6 has warned in a rare public speech. Blaise Metreweli said that the world “may face unprecedented danger” because of a…",
    "tags": []
   },
   {
-   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
-   "source": "BBC",
-   "time": "2026-12-04T12:17:21Z",
-   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "title": "How Buffett’s outperformance peaked and faded",
+   "link": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T10:30:08Z",
+   "summary": "Even history’s greatest investor had lean years",
    "tags": []
   },
   {
-   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o",
+   "title": "Christmas gift guide for food lovers",
+   "link": "https://www.cityam.com/christmas-gift-guide-for-food-lovers/",
+   "source": "City AM",
+   "time": "2026-12-05T10:30:00Z",
+   "summary": "Stuck on what to get the discerning food obsessives in your life? Look no further, writes Carys Sharkey It’s Christmas, the time to gauge how deep your love actually is with trinkets. For food lovers there’s a tendency to default to the dreaded hamper, which normally involves…",
+   "tags": []
+  },
+  {
+   "title": "Porsche 550 J review: An £83,400 mini Spyder, and I spun it on the first lap",
+   "link": "https://www.cityam.com/porsche-550-j-review/",
+   "source": "City AM",
+   "time": "2026-12-05T08:30:00Z",
+   "summary": "On 30 September 1955, an open-top sports car nicknamed ‘Little Bastard’ was speeding towards the intersection of routes 466 and 41 in California. At the same moment, a 23-year-old student called Donald Turnipseed turned left across the carriageway in his Ford Tudor. With little…",
+   "tags": []
+  },
+  {
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo",
    "source": "BBC",
-   "time": "2026-12-04T11:44:26Z",
-   "summary": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+   "time": "2026-12-05T07:16:33Z",
+   "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+   "tags": []
+  },
+  {
+   "title": "Football’s investment paradox: Why scarcity is a two-way street",
+   "link": "https://www.cityam.com/footballs-investment-paradox-why-scarcity-is-a-two-way-street/",
+   "source": "City AM",
+   "time": "2026-12-05T07:00:00Z",
+   "summary": "At the top level of football, capital competes for the biggest clubs, but the dynamic is reversed outside of the elite, writes Danny F Hill. “As more wealth is created, there’s a lot of money chasing a limited number of top-tier sports assets.” Tim Self, a senior executive at…",
+   "tags": []
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+   "source": "BBC",
+   "time": "2026-12-05T02:34:15Z",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "tags": []
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "source": "BBC",
+   "time": "2026-12-05T02:08:26Z",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+   "source": "BBC",
+   "time": "2026-12-05T01:32:28Z",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "tags": []
+  },
+  {
+   "title": "Emergence of the Players’ Council raises questions as well as answers",
+   "link": "https://www.cityam.com/emergence-of-the-players-council-raises-questions-as-well-as-answers/",
+   "source": "City AM",
+   "time": "2026-12-04T17:51:43Z",
+   "summary": "The aims and names behind the Players’ Council are sound but the launch raises plenty of questions, not least about the transparency it is arguing for. The first anyone outside of an inner circle had heard of the Players’ Council was this week, when it arrived fully formed, like…",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 52",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 54",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 6"
   },
   "markets": {
    "ftse100": "ok: 258 points from yfinance ^FTSE",
-   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
    "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
-   "brent": "ok: 255 points from yfinance BZ=F",
+   "brent": "ok: 256 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"
   }
  }

@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T15:51:40Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-04",
+   "value": 10976.3,
+   "change": 49.8,
+   "change_pct": 0.46
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-04",
+   "value": 7297.07,
+   "change": -108.91,
+   "change_pct": -1.47
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-04",
+   "value": 1.2966,
+   "change": -0.0051,
+   "change_pct": -0.39
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-04",
+   "value": 91.63,
+   "change": -1.31,
+   "change_pct": -1.41
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-03",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T15:38:35Z",
+   "summary": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T15:11:25Z",
+   "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the…",
+   "tags": []
+  },
+  {
+   "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T15:03:56Z",
+   "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's…",
+   "tags": []
+  },
+  {
+   "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T14:57:41Z",
+   "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial…",
+   "tags": []
+  },
+  {
+   "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+   "source": "Bloomberg",
+   "time": "2026-12-05T14:43:32Z",
+   "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how…",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T13:51:56Z",
+   "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+   "tags": []
+  },
+  {
+   "title": "At least 5 killed in separatist attack on Pakistan copper mine",
+   "link": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T12:42:45Z",
+   "summary": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick",
+   "tags": []
+  },
+  {
+   "title": "Community cafe tackles food poverty and isolation",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo",
+   "source": "BBC",
+   "time": "2026-12-05T12:20:06Z",
+   "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
+   "tags": []
+  },
+  {
+   "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+   "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T12:00:09Z",
+   "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+   "tags": []
+  },
+  {
+   "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+   "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T11:40:06Z",
+   "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+   "tags": []
+  },
+  {
+   "title": "‘The peril is real’ – MI6 Chief issues stark warning of ‘unprecedented’ AI threat",
+   "link": "https://www.cityam.com/mi6-chief-issues-stark-warning-of-unprecedented-ai-threat/",
+   "source": "City AM",
+   "time": "2026-12-05T10:38:03Z",
+   "summary": "British spooks are monitoring “potentially catastrophic risks” involving the use of AI and chemical, biological and autonomous weapons, the head of MI6 has warned in a rare public speech. Blaise Metreweli said that the world “may face unprecedented danger” because of a…",
+   "tags": []
+  },
+  {
+   "title": "How Buffett’s outperformance peaked and faded",
+   "link": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-05T10:30:08Z",
+   "summary": "Even history’s greatest investor had lean years",
+   "tags": []
+  },
+  {
+   "title": "Christmas gift guide for food lovers",
+   "link": "https://www.cityam.com/christmas-gift-guide-for-food-lovers/",
+   "source": "City AM",
+   "time": "2026-12-05T10:30:00Z",
+   "summary": "Stuck on what to get the discerning food obsessives in your life? Look no further, writes Carys Sharkey It’s Christmas, the time to gauge how deep your love actually is with trinkets. For food lovers there’s a tendency to default to the dreaded hamper, which normally involves…",
+   "tags": []
+  },
+  {
+   "title": "Porsche 550 J review: An £83,400 mini Spyder, and I spun it on the first lap",
+   "link": "https://www.cityam.com/porsche-550-j-review/",
+   "source": "City AM",
+   "time": "2026-12-05T08:30:00Z",
+   "summary": "On 30 September 1955, an open-top sports car nicknamed ‘Little Bastard’ was speeding towards the intersection of routes 466 and 41 in California. At the same moment, a 23-year-old student called Donald Turnipseed turned left across the carriageway in his Ford Tudor. With little…",
+   "tags": []
+  },
+  {
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo",
+   "source": "BBC",
+   "time": "2026-12-05T07:16:33Z",
+   "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+   "tags": []
+  },
+  {
+   "title": "Football’s investment paradox: Why scarcity is a two-way street",
+   "link": "https://www.cityam.com/footballs-investment-paradox-why-scarcity-is-a-two-way-street/",
+   "source": "City AM",
+   "time": "2026-12-05T07:00:00Z",
+   "summary": "At the top level of football, capital competes for the biggest clubs, but the dynamic is reversed outside of the elite, writes Danny F Hill. “As more wealth is created, there’s a lot of money chasing a limited number of top-tier sports assets.” Tim Self, a senior executive at…",
+   "tags": []
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+   "source": "BBC",
+   "time": "2026-12-05T02:34:15Z",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "tags": []
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+   "source": "BBC",
+   "time": "2026-12-05T02:08:26Z",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o",
+   "source": "BBC",
+   "time": "2026-12-05T01:32:28Z",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "tags": []
+  },
+  {
+   "title": "Emergence of the Players’ Council raises questions as well as answers",
+   "link": "https://www.cityam.com/emergence-of-the-players-council-raises-questions-as-well-as-answers/",
+   "source": "City AM",
+   "time": "2026-12-04T17:51:43Z",
+   "summary": "The aims and names behind the Players’ Council are sound but the launch raises plenty of questions, not least about the transparency it is arguing for. The first anyone outside of an inner circle had heard of the Players’ Council was this week, when it arrived fully formed, like…",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 54",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 6"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
