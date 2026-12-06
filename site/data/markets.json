@@ -1,17 +1,13 @@
 {
- "updated_at": "2026-12-05T15:51:40Z",
+ "updated_at": "2026-12-06T15:51:49Z",
  "series": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
    "chart": "line",
    "source": "yfinance ^FTSE",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "points": [
-    [
-     "2025-11-28",
-     9720.5
-    ],
     [
      "2025-12-01",
      9702.5
@@ -1047,12 +1043,8 @@
    "unit": "points",
    "chart": "line",
    "source": "yfinance ^GSPC",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "points": [
-    [
-     "2025-11-28",
-     6849.09
-    ],
     [
      "2025-12-01",
      6812.63
@@ -2080,12 +2072,8 @@
    "unit": "USD per GBP",
    "chart": "line",
    "source": "yfinance GBPUSD=X",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "points": [
-    [
-     "2025-11-28",
-     1.3241
-    ],
     [
      "2025-12-01",
      1.324
@@ -3145,12 +3133,8 @@
    "unit": "USD per barrel",
    "chart": "line",
    "source": "yfinance BZ=F",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "points": [
-    [
-     "2025-11-28",
-     63.2
-    ],
     [
      "2025-12-01",
      63.17
@@ -4178,10 +4162,10 @@
    "unit": "%",
    "chart": "step",
    "source": "Bank of England IUDBEDR",
-   "updated": "2026-12-05",
+   "updated": "2026-12-06",
    "points": [
     [
-     "2025-11-28",
+     "2025-12-01",
      4.0
     ],
     [
