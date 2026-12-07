@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T15:51:49Z",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T20:00:19Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -37,7 +37,7 @@
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,176 +45,174 @@
  },
  "headlines": [
   {
-   "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-   "source": "Bloomberg",
-   "time": "2026-12-06T15:41:01Z",
-   "summary": "Republican Senator Kevin Cramer of North Dakota tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that he has serious national security concerns about Nvidia CEO Jensen Huang’s ties to China and…",
-   "tags": []
-  },
-  {
-   "title": "Advent Calendars Have Become a Holiday Gold Mine",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
-   "source": "Bloomberg",
-   "time": "2026-12-06T15:22:50Z",
-   "summary": "Bloomberg’s Felix Salmon joins hosts Christina Ruffini and Lisa Mateo on Bloomberg This Weekend to explore how advent calendars evolved from a German religious tradition into a lucrative holiday business targeting adults as well as children. He explains how luxury brands, beauty…",
-   "tags": []
-  },
-  {
-   "title": "Al Mubarak and Soriano face bans over Manchester City alleged cheating",
-   "link": "https://www.cityam.com/al-mubarak-and-soriano-face-bans-over-manchester-city-alleged-cheating/",
-   "source": "City AM",
-   "time": "2026-12-06T15:17:00Z",
-   "summary": "Manchester City chairman Khaldoon Al Mubarak and CEO Ferran Soriano could face bans from English football after the Premier League released more details of the club’s alleged cheating. Al Mubarak and Soriano knew about and participated in the scheme to funnel £830m of extra cash…",
-   "tags": []
-  },
-  {
-   "title": "Manchester City relegation likely following release of new details, say lawyers",
-   "link": "https://www.cityam.com/manchester-city-relegation-likely-following-release-of-new-details-say-lawyers/",
-   "source": "City AM",
-   "time": "2026-12-06T15:14:56Z",
-   "summary": "Manchester City are likely to be relegated from the Premier League after the release of the full account of their alleged cheating, top lawyers have told City AM. The Premier League published the largely unredacted 958-page document on Sunday afternoon, revealing new deatails…",
-   "tags": []
-  },
-  {
-   "title": "The Secret to Ferrari’s Future",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
-   "source": "Bloomberg",
-   "time": "2026-12-06T15:02:20Z",
-   "summary": "While most carmakers keep warning about their profits, Ferrari is headed the other way. It has delivered record earnings and upgraded its financial targets for the year. Bloomberg Opinion columnist Tommaso Ebhardt shares the secrets to the carmaker’s success. (Source: Bloomberg)",
-   "tags": []
-  },
-  {
-   "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-   "source": "Bloomberg",
-   "time": "2026-12-06T15:00:00Z",
-   "summary": "While stock-market volatility has eased after the November upset, some investors are gearing up for a bumpier ride in 2027 and beyond.",
-   "tags": []
-  },
-  {
-   "title": "Business secretary warns against laws to slow AI development",
-   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-   "source": "BBC",
-   "time": "2026-12-06T14:43:37Z",
-   "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-   "tags": []
-  },
-  {
-   "title": "AI Chatbots Steer Retail Investors to Vanguard’s VTI, Other Index Funds",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
-   "source": "Bloomberg",
-   "time": "2026-12-06T14:30:00Z",
-   "summary": "For decades, finance professors, personal-finance gurus and the likes of Vanguard have preached the same advice to individual investors: put your money in cheap index funds.",
-   "tags": []
-  },
-  {
-   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-   "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
-   "source": "BBC",
-   "time": "2026-12-06T12:58:27Z",
-   "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-   "tags": []
-  },
-  {
-   "title": "Wall Street gears up for round-the-clock trading",
-   "link": "https://www.cityam.com/wall-street-gears-up-for-round-the-clock-trading/",
-   "source": "City AM",
-   "time": "2026-12-06T12:47:28Z",
-   "summary": "US stock markets will begin one of the biggest changes to trading in decades on Sunday, as they launch round-the-clock trading in a bid to attract more overseas capital. Investors will have the chance to buy shares in some of the world’s biggest companies 23 hours a day, five…",
-   "tags": []
-  },
-  {
-   "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
-   "link": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+   "title": "Nvidia shares fall 7% after delay to quarterly report",
+   "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-06T12:00:07Z",
-   "summary": "Market Questions is the FT’s guide to the week ahead",
-   "tags": [
-    "interest-rates"
-   ]
+   "time": "2026-12-07T19:58:36Z",
+   "summary": "Chipmaker’s declines put pressure on US tech stocks",
+   "tags": []
   },
   {
-   "title": "FT journalists escalate row over four day office order",
-   "link": "https://www.cityam.com/ft-journalists-escalate-row-over-four-day-office-order/",
+   "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/bofa-says-buy-dollar-dips-as-fx-positioning-remains-light",
+   "source": "Bloomberg",
+   "time": "2026-12-07T19:34:37Z",
+   "summary": "Bank of America Corp. strategists recommend buying dollar dips as investors remain reluctant to bet on further gains in the world’s reserve currency.",
+   "tags": []
+  },
+  {
+   "title": "Waltz a 'Really Good Hire' As Press Secretary, Says Mulvaney",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-07/waltz-a-really-good-hire-as-press-secretary-mulvaney-video",
+   "source": "Bloomberg",
+   "time": "2026-12-07T19:24:58Z",
+   "summary": "Mick Mulvaney, a former acting White House chief of staff and congressman, talked about the government funding deadline and the Nvidia controversy. Mulvaney also came out in favor of President Trump's decision tap UN Ambassador Mike Waltz to take over the podium as the next…",
+   "tags": []
+  },
+  {
+   "title": "Schumer Lays Out Lofty Aims for Dems Ahead of 2028 Retirement",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-07/schumer-lays-out-lofty-aims-for-dems-ahead-of-retirement-video",
+   "source": "Bloomberg",
+   "time": "2026-12-07T19:14:44Z",
+   "summary": "Jim Kessler, the former legislative & policy director for Senator Chuck Schumer, said that Schumer should feel 'mission accomplished' as the longtime Democratic leader announced Sunday that he would not be seeking reelection in 2028. Kessler said that Schumer's legacy will be…",
+   "tags": []
+  },
+  {
+   "title": "Florida Pension Cuts Stock Holdings on AI Concentration Risk",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/florida-pension-cuts-stock-holdings-on-ai-concentration-risk",
+   "source": "Bloomberg",
+   "time": "2026-12-07T18:52:18Z",
+   "summary": "Florida’s $233 billion public pension fund cut its global stock holdings by 2% amid concerns that its investments were too heavily concentrated in companies tied to artificial intelligence.",
+   "tags": []
+  },
+  {
+   "title": "The BBC needs a sustainable financial future",
+   "link": "https://www.ft.com/content/e1e12d8c-a36a-4099-827c-e82fe703abec?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-07T18:42:12Z",
+   "summary": "But the UK government badly blundered by floating a ‘Netflix tax’",
+   "tags": []
+  },
+  {
+   "title": "De Cos Backed by European Lawmakers to Become ECB President",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-backed-by-european-lawmakers-to-become-ecb-president",
+   "source": "Bloomberg",
+   "time": "2026-12-07T18:36:19Z",
+   "summary": "Pablo Hernandez de Cos received overwhelming support from European lawmakers to become European Central Bank president next year.",
+   "tags": []
+  },
+  {
+   "title": "Nvidia shares slide as Huang scandal delays quarterly financial filing",
+   "link": "https://www.cityam.com/nvidia-shares-slide-as-huang-scandal-delays-quarterly-financial-filing/",
    "source": "City AM",
-   "time": "2026-12-06T11:20:33Z",
-   "summary": "Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week. Members of the FT’s union have voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT…",
+   "time": "2026-12-07T18:25:11Z",
+   "summary": "Nvidia shares fell as much as seven per cent on Monday after the chipmaker delayed its quarterly financial filing, citing weaknesses in its internal financial controls linked to the conduct of chief executive Jensen Huang. Shares in the US technology giant were trading around…",
    "tags": []
   },
   {
-   "title": "Two British men freed after 18 years in Dubai prison",
-   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+   "title": "Tesla and SpaceX end talks over blockbuster merger",
+   "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-07T17:53:26Z",
+   "summary": "Elon Musk’s companies failed to agree on terms including valuation",
+   "tags": []
+  },
+  {
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
    "source": "BBC",
-   "time": "2026-12-06T11:04:08Z",
-   "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+   "time": "2026-12-07T17:49:22Z",
+   "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
    "tags": []
   },
   {
-   "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
-   "link": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
+   "title": "Submit your questions: What happens if AI cracks encryption?",
+   "link": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-06T11:00:07Z",
-   "summary": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
+   "time": "2026-12-07T17:47:36Z",
+   "summary": "Take part in a live written Q&A with cyber security correspondent Tom Wilson and global tech correspondent Tim Bradshaw on Wednesday, December 9 at 2pm GMT",
    "tags": []
   },
   {
-   "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
-   "link": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
+   "title": "Lula needs to do much more to save the Brazilian Amazon",
+   "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
    "source": "FT",
-   "time": "2026-12-06T11:00:07Z",
-   "summary": "The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops",
+   "time": "2026-12-07T17:24:10Z",
+   "summary": "He may have reversed some damage done by Bolsonaro but will need to act more aggressively to face down a hostile Congress",
    "tags": []
   },
   {
-   "title": "A Wall Street flame-thrower learns the art of diplomacy",
-   "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-06T11:00:07Z",
-   "summary": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
-   "tags": []
-  },
-  {
-   "title": "OpenAI and Anthropic refuse to halt AI advances despite encryption warnings",
-   "link": "https://www.cityam.com/openai-and-anthropic-refuse-to-halt-ai-advances-despite-encryption-warnings/",
+   "title": "The death of the closing bell: Is Wall Street ushering in an era of endless trading?",
+   "link": "https://www.cityam.com/the-death-of-the-closing-bell-is-wall-street-ushering-in-an-era-of-endless-trading/",
    "source": "City AM",
-   "time": "2026-12-06T10:38:28Z",
-   "summary": "OpenAI and Anthropic have ruled out slowing down AI advancement, despite growing concerns over the technology, arguing that bad actors won’t stop. In a rare joint statement, the rival labs warned that “slowing legitimate research will not prevent adversaries from making similar…",
+   "time": "2026-12-07T17:23:17Z",
+   "summary": "New York is known as the city that never sleeps. Now Wall Street doesn’t either. For more than a century, the 4pm closing bell marked the end of the American trading day, shutting out domestic and international investors until the following morning. As of Sunday, that ritual…",
    "tags": []
   },
   {
-   "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
-   "link": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-06T08:03:46Z",
-   "summary": "Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick",
+   "title": "Top insurance law firm weighs external investment for £120m spin-out",
+   "link": "https://www.cityam.com/top-insurance-law-firm-weighs-external-investment-for-120m-spin-out/",
+   "source": "City AM",
+   "time": "2026-12-07T17:15:36Z",
+   "summary": "The largest insurance-focused law firm, Clyde & Co, is considering spinning out its UK casualty insurance defence practice into a separate company backed by external investment. The division acts for many of the UK’s largest insurers across high-volume motor and liability…",
    "tags": []
   },
   {
-   "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-   "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo",
+   "title": "England get Uefa vote to host 2027 Nations League Finals",
+   "link": "https://www.cityam.com/england-get-uefa-vote-to-host-2027-nations-league-finals/",
+   "source": "City AM",
+   "time": "2026-12-07T15:39:56Z",
+   "summary": "England will host the Nations League Finals for the first time next year as long as they progress from their quarter-final with Norway. Manchester United’s Old Trafford and Everton’s Hill Dickinson Stadium have been selected to host the semi-finals and final between 9 and 13…",
+   "tags": []
+  },
+  {
+   "title": "Report calls for government spending transparency",
+   "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo",
    "source": "BBC",
-   "time": "2026-12-06T07:30:21Z",
-   "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+   "time": "2026-12-07T15:36:27Z",
+   "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
    "tags": []
   },
   {
-   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+   "title": "Revealed: Fractile and Wayve among Britain’s 100 fastest-growing startups",
+   "link": "https://www.cityam.com/revealed-fractile-and-wayve-among-britains-100-fastest-growing-startups/",
+   "source": "City AM",
+   "time": "2026-12-07T15:09:11Z",
+   "summary": "British AI chipmaker Fractile and autonomous driving giant Wayve are among the UK’s fastest-growing startups, as a flood of investment into AI and advanced computing breathes new life into Britain’s venture capital market. An exclusive City AM report, compiled in partnership…",
+   "tags": []
+  },
+  {
+   "title": "I save £10k a year in childcare by crossing the border",
+   "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go",
    "source": "BBC",
-   "time": "2026-12-06T01:04:36Z",
-   "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+   "time": "2026-12-07T14:52:24Z",
+   "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
+   "tags": []
+  },
+  {
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+   "source": "BBC",
+   "time": "2026-12-07T14:50:45Z",
+   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "tags": []
+  },
+  {
+   "title": "What does Bezos investment mean for Liverpool?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo",
+   "source": "BBC",
+   "time": "2026-12-07T14:06:15Z",
+   "summary": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 54",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 50",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 3"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
   },
   "markets": {
    "ftse100": "ok: 257 points from yfinance ^FTSE",
