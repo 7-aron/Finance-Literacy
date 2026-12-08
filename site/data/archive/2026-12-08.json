@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T18:54:07Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-07",
+   "value": 10976.9,
+   "change": 0.6,
+   "change_pct": 0.01
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-07",
+   "value": 7222.54,
+   "change": -74.53,
+   "change_pct": -1.02
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-07",
+   "value": 1.2985,
+   "change": 0.0019,
+   "change_pct": 0.15
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-07",
+   "value": 89.89,
+   "change": -1.74,
+   "change_pct": -1.9
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-07",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "US Cuts 2027 Gasoline Price Forecast as Oil Supply Concerns Ease",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
+   "source": "Bloomberg",
+   "time": "2026-12-08T18:45:18Z",
+   "summary": "The US lowered its projection for retail gasoline prices in 2027, walking back earlier expectations of higher costs for consumers as oil markets normalize after the supply shock of the Iran war.",
+   "tags": []
+  },
+  {
+   "title": "US indictment links Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+   "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-08T18:42:58Z",
+   "summary": "Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules",
+   "tags": []
+  },
+  {
+   "title": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+   "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-08T18:34:51Z",
+   "summary": "Statement comes amid growing concerns over robustness of the technology that underpins cyber security",
+   "tags": []
+  },
+  {
+   "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
+   "source": "Bloomberg",
+   "time": "2026-12-08T18:24:20Z",
+   "summary": "The crypto industry is mobilizing to defend against advances in artificial intelligence that threaten to undermine its technological safeguards, an undertaking made all the more difficult by one of Bitcoin’s founding principles: decentralization.",
+   "tags": []
+  },
+  {
+   "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
+   "source": "Bloomberg",
+   "time": "2026-12-08T18:12:42Z",
+   "summary": "Wall Street banks mostly anticipate US municipal-bond sales will total more than $600 billion in 2027, potentially setting a record for a fourth straight year as local governments tackle deferred maintenance and increasing infrastructure needs.",
+   "tags": []
+  },
+  {
+   "title": "Scotland sets out plans to ‘significantly limit’ new data centres",
+   "link": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-08T18:12:40Z",
+   "summary": "Projects should be built on brownfield land and powered by clean energy, devolved government says",
+   "tags": []
+  },
+  {
+   "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
+   "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-08T18:01:06Z",
+   "summary": "Move marks escalation of Wall Street regulator’s scrutiny of alleged market manipulation",
+   "tags": []
+  },
+  {
+   "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+   "source": "BBC",
+   "time": "2026-12-08T17:54:28Z",
+   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "tags": []
+  },
+  {
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+   "source": "BBC",
+   "time": "2026-12-08T17:47:05Z",
+   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "tags": []
+  },
+  {
+   "title": "Fidelity’s Riddell Turns Bullish on Bonds Amid Risks to Growth",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/fidelity-s-riddell-turns-bullish-on-bonds-amid-risks-to-growth",
+   "source": "Bloomberg",
+   "time": "2026-12-08T17:37:56Z",
+   "summary": "Mike Riddell, a portfolio manager at Fidelity International, has turned bullish on government bonds, betting that debt markets have become overly confident that the global economy will continue to grow and interest rates will keep rising.",
+   "tags": [
+    "interest-rates",
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "Investors Exit Defense Stock Funds on Blue Wave ‘Sell Signal’",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/investors-exit-defense-stock-funds-on-blue-wave-sell-signal",
+   "source": "Bloomberg",
+   "time": "2026-12-08T17:17:05Z",
+   "summary": "Investors are pulling money from funds targeting defense stocks at a historic pace as a political shift in Washington is threatening to upend Pentagon spending.",
+   "tags": []
+  },
+  {
+   "title": "US stock rebound fizzles as Nvidia falls further",
+   "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-08T17:13:08Z",
+   "summary": "Modest Wall Street moves follow latest bout of volatility for AI trade",
+   "tags": []
+  },
+  {
+   "title": "Meetmebythesea to land more Cheltenham Gold",
+   "link": "https://www.cityam.com/meetmebythesea-to-land-more-cheltenham-gold/",
+   "source": "City AM",
+   "time": "2026-12-08T17:11:56Z",
+   "summary": "THIS week looks a particularly tricky one for ante-post punters. Many horses hold multiple entries across the weekend cards, and it’s hard to pin down where certain runners might turn up. With that said, I’ve managed to narrow things down to three selections, starting in the…",
+   "tags": []
+  },
+  {
+   "title": "Anise can become Japan’s latest Star in Hong Kong Mile",
+   "link": "https://www.cityam.com/anise-can-become-japans-latest-star-in-hong-kong-mile/",
+   "source": "City AM",
+   "time": "2026-12-08T17:11:46Z",
+   "summary": "SUNDAY sees some of the world’s best horses descend on Hong Kong for the Longines International Races meeting. There are four Group Ones, and I’ve found two horses who look well worth backing. In the Mile (8.00am), the home team don’t look much cop, with last year’s sixth, My…",
+   "tags": []
+  },
+  {
+   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo",
+   "source": "BBC",
+   "time": "2026-12-08T15:47:05Z",
+   "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+   "tags": []
+  },
+  {
+   "title": "Pride and Prejudice: Inside the Rye hotel where the cast stayed",
+   "link": "https://www.cityam.com/pride-and-prejudice-rye-the-george/",
+   "source": "City AM",
+   "time": "2026-12-08T15:06:27Z",
+   "summary": "Rye has the sort of looks period drama location scouts dream about. A little over an hour from St Pancras, it offers timber-framed houses, vintage boutiques and art galleries tucked into old Georgian shop fronts. The streets are suitably cobbled and gas-lamp style lanterns throw…",
+   "tags": []
+  },
+  {
+   "title": "Sandpapergate forum may not resolve row, admits Australia captain Cummins",
+   "link": "https://www.cityam.com/pat-cummins-sandpapergate-may-never-be-resolved-ashes/",
+   "source": "City AM",
+   "time": "2026-12-08T14:37:41Z",
+   "summary": "England fans forced to pay through the nose for Ashes tickets next summer could be rewarded with an Australia team in disarray after captain Pat Cummins admitted Sandpapergate may never be resolved. Australia were found to have tampered with balls during a 2018 Test series…",
+   "tags": []
+  },
+  {
+   "title": "Hammersmith and Fulham considers 150 per cent council tax hike",
+   "link": "https://www.cityam.com/hammersmith-and-fulham-considers-150-per-cent-council-tax-hike/",
+   "source": "City AM",
+   "time": "2026-12-08T14:19:49Z",
+   "summary": "Hammersmith and Fulham is considering a 150 per cent council tax increase to fund a huge cash shortfall left by Angela Rayner’s cuts. The council is facing a funding gap of up to £89m in its annual budget as Rayner pushes through reforms on local authority distributions that…",
+   "tags": []
+  },
+  {
+   "title": "'Don't go without', says council in festive food offer",
+   "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o",
+   "source": "BBC",
+   "time": "2026-12-08T13:56:50Z",
+   "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
+   "tags": []
+  },
+  {
+   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+   "source": "BBC",
+   "time": "2026-12-08T13:37:16Z",
+   "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 48",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
