@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T21:30:16Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-08",
+   "value": 10951.7,
+   "change": -25.2,
+   "change_pct": -0.23
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-08",
+   "value": 7257.08,
+   "change": 34.54,
+   "change_pct": 0.48
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-08",
+   "value": 1.2998,
+   "change": 0.0013,
+   "change_pct": 0.1
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-08",
+   "value": 90.75,
+   "change": 0.86,
+   "change_pct": 0.96
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-08",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Colombia President Espriella Says He Was Target of Drone Attack",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/colombia-president-espriella-says-he-was-target-of-drone-attack",
+   "source": "Bloomberg",
+   "time": "2026-12-09T21:16:26Z",
+   "summary": "President Abelardo de la Espriella said he was the target of a drone attack in southwestern Colombia on Wednesday as rising violence grips the Andean nation.",
+   "tags": []
+  },
+  {
+   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+   "source": "BBC",
+   "time": "2026-12-09T21:05:59Z",
+   "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "Fed Raises Benchmark Rate 25 Basis Points, Predicts Another 50 in 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-benchmark-rate-25-basis-points-predicts-another-50-in-2027",
+   "source": "Bloomberg",
+   "time": "2026-12-09T21:05:41Z",
+   "summary": "A portrait of the Federal Reserve’s Warsh era is emerging. There’s less forward guidance than many hoped. And more Trump resistance than many feared.",
+   "tags": []
+  },
+  {
+   "title": "World-Beating Aussie Bonds to Extend Rally in 2027, Funds Say",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/world-beating-aussie-bonds-to-extend-rally-in-2027-funds-say",
+   "source": "Bloomberg",
+   "time": "2026-12-09T21:04:35Z",
+   "summary": "Australia’s government bonds are poised to extend their rally into 2027 as a slowing economy raises expectations the Reserve Bank will pivot to interest-rate cuts, according to money managers.",
+   "tags": [
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "Apollo's Slok Calls Fed Rate Hike a Mistake",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-s-slok-calls-fed-rate-hike-a-mistake-video",
+   "source": "Bloomberg",
+   "time": "2026-12-09T21:04:15Z",
+   "summary": "Torsten Slok, Apollo chief economist, says the Federal Reserve interest rate hike is a mistake, warning that the the Fed may be fine-tuning policy in the wrong direction. He speaks on \"The Fed Decides.\" (Source: Bloomberg)",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+   "source": "BBC",
+   "time": "2026-12-09T21:02:37Z",
+   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "JBS, National Beef Targeted by USDA in New Meatpacker Probe",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+   "source": "Bloomberg",
+   "time": "2026-12-09T20:59:55Z",
+   "summary": "The US Department of Agriculture is launching an investigation into Brazilian-owned meatpackers JBS NV and National Beef Inc., according to people familiar with the matter, in the Trump administration’s latest move targeting the industry for high beef prices.",
+   "tags": []
+  },
+  {
+   "title": "US urges traders and shipowners to send more oil through Strait of Hormuz",
+   "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-09T20:46:57Z",
+   "summary": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
+   "tags": []
+  },
+  {
+   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "source": "BBC",
+   "time": "2026-12-09T20:30:14Z",
+   "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "tags": []
+  },
+  {
+   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+   "source": "BBC",
+   "time": "2026-12-09T19:19:54Z",
+   "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+   "tags": []
+  },
+  {
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o",
+   "source": "BBC",
+   "time": "2026-12-09T19:12:42Z",
+   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "US existing home sales hit 16-year low in sign of housing market stress",
+   "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-09T18:47:55Z",
+   "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 amid high borrowing costs",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "Hargreaves Lansdown client data obtained in cyber attack",
+   "link": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-09T18:29:35Z",
+   "summary": "Investment platform says customers’ money and investments have not been compromised",
+   "tags": []
+  },
+  {
+   "title": "UK firms told to take ‘immediate action’ over critical Microsoft security flaw",
+   "link": "https://www.cityam.com/uk-firms-told-to-take-immediate-action-over-critical-microsoft-security-flaw/",
+   "source": "City AM",
+   "time": "2026-12-09T18:28:02Z",
+   "summary": "British businesses have been urged to take “immediate action” over a critical security flaw in widely used Microsoft software, after Britain’s cyber security agency warned hackers were already exploiting the weakness. The National Cyber Security Centre (NCSC), part of…",
+   "tags": []
+  },
+  {
+   "title": "Weil’s London staff angered over pay deal U-turn",
+   "link": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-09T18:15:24Z",
+   "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
+   "tags": []
+  },
+  {
+   "title": "Social media ban is ‘real test’ of Ofcom’s power to rein in Big Tech",
+   "link": "https://www.cityam.com/social-media-ban-is-real-test-of-ofcoms-power-to-rein-in-big-tech/",
+   "source": "City AM",
+   "time": "2026-12-09T18:01:07Z",
+   "summary": "Britain’s social media ban for under-16s has sparked warnings of a regulatory minefield for businesses, with industry figures questioning whether Ofcom has the teeth to enforce one of the world’s most ambitious crackdowns on Big Tech. The government has given tech companies less…",
+   "tags": []
+  },
+  {
+   "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+   "link": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-09T17:39:41Z",
+   "summary": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+   "tags": []
+  },
+  {
+   "title": "Burnham ‘appalled’ by allegations of JCB swerving Russian sanctions",
+   "link": "https://www.cityam.com/jcb-becomes-latest-uk-firm-in-trouble-over-russia-links/",
+   "source": "City AM",
+   "time": "2026-12-09T16:39:02Z",
+   "summary": "Andy Burnham said he is “appalled” by allegations that manufacturing giant of JCB secretly supplied almost a quarter of a billion pounds worth machinery to Russia in breach of sanctions against the country. On Wednesday a Channel 4 News report alleged the firm has transported…",
+   "tags": []
+  },
+  {
+   "title": "Millions of customers at risk after Hargreaves Lansdown hit by cyberattack",
+   "link": "https://www.cityam.com/hargreaves-lansdown-hit-by-cyberattack-affecting-customer-data/",
+   "source": "City AM",
+   "time": "2026-12-09T16:27:26Z",
+   "summary": "Hargreaves Lansdown has been forced to apologise to millions of customers after it was hit by a major cyberattack in which customer information was seized by hackers. The investment platform giant said on Wednesday that attackers had “obtained some client data” after the hit on…",
+   "tags": []
+  },
+  {
+   "title": "$8.8bn legal AI platform Legora quietly prepares for mega IPO",
+   "link": "https://www.cityam.com/8-8bn-legal-ai-platform-legora-quietly-prepares-for-mega-ipo/",
+   "source": "City AM",
+   "time": "2026-12-09T16:16:11Z",
+   "summary": "The $8.8bn (£6.74bn) legal AI platform embedded across Square Mile heavyweights from Macfarlanes to magic circle giant Linklaters is quietly assembling a team for a potential blockbuster stock market float. Legora is currently seeking to hire a New York-based head of corporate…",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 49",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
