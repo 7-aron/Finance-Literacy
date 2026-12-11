@@ -1,43 +1,43 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T23:17:06Z",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T23:48:07Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-09",
-   "value": 10978.2,
-   "change": 26.5,
-   "change_pct": 0.24
+   "date": "2026-12-10",
+   "value": 10877.3,
+   "change": -100.9,
+   "change_pct": -0.92
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-09",
-   "value": 7258.07,
-   "change": 0.99,
-   "change_pct": 0.01
+   "date": "2026-12-10",
+   "value": 7046.57,
+   "change": -211.5,
+   "change_pct": -2.91
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-09",
-   "value": 1.3016,
-   "change": 0.0018,
-   "change_pct": 0.14
+   "date": "2026-12-10",
+   "value": 1.305,
+   "change": 0.0034,
+   "change_pct": 0.26
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-09",
-   "value": 89.7,
-   "change": -1.05,
-   "change_pct": -1.16
+   "date": "2026-12-10",
+   "value": 90.18,
+   "change": 0.48,
+   "change_pct": 0.54
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,173 +45,169 @@
  },
  "headlines": [
   {
-   "title": "Latest Oil Market News and Analysis for Dec. 11",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+   "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
    "source": "Bloomberg",
-   "time": "2026-12-10T23:04:47Z",
-   "summary": "Oil headed for a weekly decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
+   "time": "2026-12-11T23:36:40Z",
+   "summary": "Buyers of a commercial mortgage backed security tied to New York’s largest mall suffered a 100% loss on their investment, marking an unprecedented blow for the asset class.",
    "tags": []
   },
   {
-   "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
+   "title": "Chanel CEO on Empowering Women and Girls Worldwide",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-on-empowering-women-and-girls-worldwide-video",
    "source": "Bloomberg",
-   "time": "2026-12-10T23:01:57Z",
-   "summary": "Peru’s central bank unexpectedly held its benchmark interest rate at 4.50% on Thursday, betting that a surge in inflation will prove temporary.",
-   "tags": [
-    "interest-rates"
-   ]
+   "time": "2026-12-11T22:27:44Z",
+   "summary": "Chanel Global CEO Leena Nair discusses the luxury brand's commitment to empowering women and girls around the world. She explains how she increased the Fondation CHANEL's annual funding and why helping women share their own futures is central to its mission. She's on this week's…",
+   "tags": []
   },
   {
-   "title": "NFL Legend Joe Thomas on Hall of Fame Farms Business",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/nfl-legend-joe-thomas-on-hall-of-fame-farms-business-video",
+   "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
    "source": "Bloomberg",
-   "time": "2026-12-10T22:47:51Z",
-   "summary": "Joe Thomas, NFL Hall of Famer and Hall of Fame Farms cattle rancher and co-founder, joined Bloomberg’s Romaine Bostick to discuss rising beef costs, his foray into the cattle business and catering to the premium wagyu consumer. (Source: Bloomberg)",
+   "time": "2026-12-11T22:24:33Z",
+   "summary": "Chanel Global CEO Leena Nair discusses the luxury fashion house’s long-term vision and why the company isn’t driven by quarterly earnings cycles. She explains how Chanel has doubled its revenue over the past decade to $19.3 billion while investing billions in craftsmanship,…",
    "tags": []
   },
   {
-   "title": "The Agency’s Umanski: 2026 Was Difficult for Real Estate",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/the-agency-s-umanski-2026-was-difficult-for-real-estate-video",
+   "title": "Inside Nike’s Basketball Strategy With Karie Conner",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
    "source": "Bloomberg",
-   "time": "2026-12-10T22:43:46Z",
-   "summary": "Mauricio Umansky, The Agency’s Co-Founder and CEO, says 2026 has been a difficult year for real estate, with home sales at their lowest level since 1996. After months of weak demand, he is beginning to see a floor: buyers are returning, and sellers who reduce asking prices can…",
+   "time": "2026-12-11T22:12:24Z",
+   "summary": "Karie Conner, VP and GM of Global Basketball at Nike, sat down with Bloomberg’s Romaine Bostick to discuss the company’s strategy around the sport, its China market and how it plans to stay ahead. (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "Huang Departs Capitol Hill After House Panel Interview",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/huang-departs-capitol-hill-after-house-panel-interview-video",
+   "title": "Inside Trump’s White House as Covid-19 Took Hold",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
    "source": "Bloomberg",
-   "time": "2026-12-10T22:39:11Z",
-   "summary": "Nvidia CEO Jensen Huang left Capitol Hill after testifying before the US House Intelligence Committee Thursday, where he apologized to lawmakers for his behavior and promised to tighten security procedures. (Source: Bloomberg)",
+   "time": "2026-12-11T22:01:59Z",
+   "summary": "Newly released presidential records obtained by FOIA Files show photos of President Donald Trump meeting cabinet officials the day Covid-19 was declared a global pandemic, and images from his 2017 Saudi Arabia visit. Jason Leopold, Bloomberg News Senior Investigative Reporter…",
    "tags": []
   },
   {
-   "title": "Burnham orders Nandy to revisit funding options for BBC as backlash grows",
-   "link": "https://www.ft.com/content/d73f3409-d1f0-4a12-83b3-91aa9b489863?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-10T22:25:17Z",
-   "summary": "Prime minister still aims to release white paper on national broadcaster’s future before Christmas",
-   "tags": []
-  },
-  {
-   "title": "FirstFT: Gadi Eisenkot wins confidence vote to replace Netanyahu as Israel’s prime minister",
-   "link": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-10T21:53:42Z",
-   "summary": "Also in today’s newsletter: US and China to extend trade truce and Nvidia proposes renting its chips to foreign customers",
-   "tags": []
-  },
-  {
-   "title": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
-   "link": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-10T21:29:46Z",
-   "summary": "Move comes after Cahill has endured a series of partner defections this year in volatile US legal market",
-   "tags": []
-  },
-  {
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
    "source": "BBC",
-   "time": "2026-12-10T21:17:19Z",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "time": "2026-12-11T21:49:15Z",
+   "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
    "tags": []
   },
   {
-   "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-   "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "source": "BBC",
+   "time": "2026-12-11T21:22:27Z",
+   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "tags": []
+  },
+  {
+   "title": "US stocks recover after sell-off",
+   "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-10T21:07:25Z",
-   "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation",
-   "tags": [
-    "interest-rates"
-   ]
+   "time": "2026-12-11T21:09:56Z",
+   "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
+   "tags": []
   },
   {
-   "title": "Unhedged Live: Lessons from 2026",
-   "link": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1",
+   "title": "Oil tumbles to four-month low over Iran peace hopes",
+   "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-10T21:00:00Z",
-   "summary": "What we got wrong in a year of Warsh, war and the AI trade",
+   "time": "2026-12-11T21:04:24Z",
+   "summary": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
    "tags": []
   },
   {
-   "title": "Welfare review was ‘fiscally unserious’, adviser says",
-   "link": "https://www.cityam.com/welfare-review-was-fiscally-unserious-adviser-says/",
+   "title": "Cyber security stocks soar as AI fears mount",
+   "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-11T21:00:06Z",
+   "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+   "tags": []
+  },
+  {
+   "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+   "link": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-11T20:23:49Z",
+   "summary": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034",
+   "tags": []
+  },
+  {
+   "title": "Ryanair reveals data breach affecting 500,000 customers",
+   "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-11T19:55:42Z",
+   "summary": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
+   "tags": []
+  },
+  {
+   "title": "Deepseek eyes $250bn IPO amid AI price war",
+   "link": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
    "source": "City AM",
-   "time": "2026-12-10T17:37:19Z",
-   "summary": "The Sir Stephen Timms review on disability payments will lead to increased government expenditure and was made with a “level of fiscal unseriousness”, an adviser on welfare reform has said. Jean-André Prager, who was a member of Timms’ steering group providing recommendations…",
+   "time": "2026-12-11T16:36:11Z",
+   "summary": "Chinese AI giant Deepseek is reportedly eyeing a stock market flotation that could value the company at $250bn (£193bn), as the race between American and Chinese AI developers intensifies. The company is preparing to file paperwork for a Shanghai listing as early as February,…",
    "tags": []
   },
   {
-   "title": "Hogan Lovells strikes again with surprise Wall Street tie-up",
-   "link": "https://www.cityam.com/hogan-lovells-strikes-again-with-surprise-wall-street-tie-up/",
+   "title": "Government snubs Poundland funding hopes",
+   "link": "https://www.cityam.com/government-snubs-poundland-bailout-hopes/",
    "source": "City AM",
-   "time": "2026-12-10T17:33:16Z",
-   "summary": "Less than five months after officially becoming Hogan Lovells Cadwalader, the transatlantic law firm has announced plans to merge with New York-based Cahill Gordon & Reindel. Hogan Lovells and Cadwalader, Wickersham & Taft completed their merger in July, having first revealed…",
+   "time": "2026-12-11T16:35:20Z",
+   "summary": "The government has ruled out a rescue funding package for Poundland as the collapsed retailer edges towards a break-up which could cost thousands of jobs, City AM has learned. Labour has faced calls to secure Poundland’s future from figures including business select committee…",
    "tags": []
   },
   {
-   "title": "From Barnet to Wandsworth: Council tax hike plans spread across London",
-   "link": "https://www.cityam.com/from-barnet-to-wandsworth-council-tax-hike-plans-spread-across-london/",
+   "title": "O2 owner eyes $20bn stock market flotation",
+   "link": "https://www.cityam.com/o2-owner-eyes-20bn-stock-market-flotation/",
    "source": "City AM",
-   "time": "2026-12-10T16:19:41Z",
-   "summary": "A growing number of local authorities across London are planning huge council tax hikes as some councillors are petitioning the government to allow rises above the five per cent limit. Hillingdon and Barnet have joined a score of boroughs in the inner parts of the capital that…",
+   "time": "2026-12-11T15:03:17Z",
+   "summary": "The owner of London’s O2 Arena and some of the world’s biggest music festivals is exploring a stock market flotation that could value the live entertainment giant at around $20bn (£15.4bn). Anschutz Entertainment Group (AEG), controlled by 86-year-old American billionaire Philip…",
    "tags": []
   },
   {
-   "title": "Sadiq Khan ‘to run again’ for London mayor in 2028",
-   "link": "https://www.cityam.com/sadiq-khan-to-run-again-for-london-mayor-in-2028/",
+   "title": "Man City auditor BDO hit with probe from regulator",
+   "link": "https://www.cityam.com/watchdog-hits-manchester-city-auditor-bdo-and-four-individual-accountants-with-probe/",
    "source": "City AM",
-   "time": "2026-12-10T16:18:17Z",
-   "summary": "Sir Sadiq Khan will stand again to be mayor of London for a fourth term in 2028, it has been reported. Khan is set to run again as Labour’s candidate for mayor, according to The Guardian. Should he publicly announce his intention to launch a new campaign for an unprecedented…",
+   "time": "2026-12-11T14:49:49Z",
+   "summary": "The accountancy watchdog has launched a probe into the audits of Manchester City’s accounts by its external auditor BDO and the conduct of four individual accountants. The Financial Reporting Council (FRC) said on Friday it has opened an investigation into the accountancy…",
    "tags": []
   },
   {
-   "title": "Tax and legal boom lifts KPMG global revenue to $42bn",
-   "link": "https://www.cityam.com/tax-and-legal-boom-lifts-kpmg-global-revenue-to-42bn/",
+   "title": "The Capitalist: The etiquette of flaking on a Christmas party",
+   "link": "https://www.cityam.com/the-capitalist-the-etiquette-of-flaking-on-a-christmas-party/",
    "source": "City AM",
-   "time": "2026-12-10T16:11:06Z",
-   "summary": "Big Four giant KPMG’s global revenues spiked by almost five per cent as the firm hit $42.1bn (£32.5bn) for the year, driven by an uptick in demand for tax and legal services. The firm’s global network, KPMG International, said on Thursday the growth marks a 4.3 per cent increase…",
+   "time": "2026-12-11T14:09:43Z",
+   "summary": "Rumours, whispers and City gossip in this week’s edition of The Capitalist THE ETIQUETTE OF FLAKING ON A PARTYIs the thought of yet another Christmas event starting to wear thin? We’re barely into December, but in the corporate world, many of the festive parties have already…",
    "tags": []
   },
   {
-   "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-   "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
    "source": "BBC",
-   "time": "2026-12-10T15:32:07Z",
-   "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
+   "time": "2026-12-11T13:53:36Z",
+   "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
    "tags": []
   },
   {
-   "title": "Gatwick Airport announces £7bn investment",
-   "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
+   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
    "source": "BBC",
-   "time": "2026-12-10T14:54:14Z",
-   "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+   "time": "2026-12-11T13:47:05Z",
+   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
    "tags": []
   },
   {
-   "title": "US inflation steady at 3.7% - here's what is happening with prices",
-   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+   "title": "NHS contract with Palantir to cost three times original estimate",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
    "source": "BBC",
-   "time": "2026-12-10T14:37:50Z",
-   "summary": "US inflation eased slightly in November due to lower petrol prices.",
-   "tags": []
-  },
-  {
-   "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-   "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
-   "source": "BBC",
-   "time": "2026-12-10T14:17:21Z",
-   "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+   "time": "2026-12-11T13:44:53Z",
+   "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 51",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 54",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
