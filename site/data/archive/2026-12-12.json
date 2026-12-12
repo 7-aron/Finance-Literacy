@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T22:34:19Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-11",
+   "value": 10790.9,
+   "change": -86.4,
+   "change_pct": -0.79
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-11",
+   "value": 7066.17,
+   "change": 19.6,
+   "change_pct": 0.28
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-11",
+   "value": 1.2908,
+   "change": -0.0142,
+   "change_pct": -1.09
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-11",
+   "value": 84.77,
+   "change": -5.41,
+   "change_pct": -6.0
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-10",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+   "source": "Bloomberg",
+   "time": "2026-12-12T21:00:00Z",
+   "summary": "Interest rate hikes expected in London, Frankfurt and Tokyo in the coming week may reaffirm the concerted push by rich economies to bring inflation back under control.",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+   "source": "Bloomberg",
+   "time": "2026-12-12T20:45:47Z",
+   "summary": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
+   "tags": []
+  },
+  {
+   "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+   "source": "Bloomberg",
+   "time": "2026-12-12T20:00:00Z",
+   "summary": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
+   "tags": []
+  },
+  {
+   "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+   "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-12T19:31:01Z",
+   "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+   "tags": []
+  },
+  {
+   "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+   "source": "Bloomberg",
+   "time": "2026-12-12T16:51:04Z",
+   "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq,…",
+   "tags": []
+  },
+  {
+   "title": "Anduril CEO Says US Must Scale Up Weapons Production",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
+   "source": "Bloomberg",
+   "time": "2026-12-12T15:50:16Z",
+   "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s…",
+   "tags": []
+  },
+  {
+   "title": "Iran expands attacks to throttle Gulf oil exports",
+   "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-12T14:00:06Z",
+   "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+   "tags": []
+  },
+  {
+   "title": "Virgin Atlantic latest airline snared in data breach",
+   "link": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-12T13:58:48Z",
+   "summary": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+   "tags": []
+  },
+  {
+   "title": "UK Atomic Energy Authority hit by cyber incident",
+   "link": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-12T12:35:23Z",
+   "summary": "The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack",
+   "tags": []
+  },
+  {
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "source": "BBC",
+   "time": "2026-12-12T11:14:55Z",
+   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "tags": []
+  },
+  {
+   "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
+   "link": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-12T11:00:08Z",
+   "summary": "University of Illinois orders review of $3.3bn fund after two professors question investment strategy",
+   "tags": []
+  },
+  {
+   "title": "Free kids' Christmas events at 'challenging time'",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
+   "source": "BBC",
+   "time": "2026-12-12T09:17:46Z",
+   "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+   "tags": []
+  },
+  {
+   "title": "Food bank fears closure could lead to shoplifting",
+   "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro",
+   "source": "BBC",
+   "time": "2026-12-12T09:07:35Z",
+   "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+   "tags": []
+  },
+  {
+   "title": "Lego owner set to take over UK theme park giant",
+   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
+   "source": "BBC",
+   "time": "2026-12-12T07:25:38Z",
+   "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+   "tags": []
+  },
+  {
+   "title": "Recycling centre looking to make Christmas more affordable",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo",
+   "source": "BBC",
+   "time": "2026-12-12T07:05:58Z",
+   "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
+   "tags": []
+  },
+  {
+   "title": "How International Swimming League overcame war, Covid and lawsuits",
+   "link": "https://www.cityam.com/how-international-swimming-league-overcame-war-covid-and-lawsuits/",
+   "source": "City AM",
+   "time": "2026-12-12T07:00:00Z",
+   "summary": "Adam Peaty probably thought he had heard the last of the International Swimming League when it ground to halt following Russia’s full-scale invasion of Ukraine in 2022. Having battled on through a pandemic and a major legal dispute with swimming’s world governing body, the…",
+   "tags": []
+  },
+  {
+   "title": "UK digital sovereignty is not the enemy of innovation",
+   "link": "https://www.cityam.com/uk-digital-sovereignty-is-not-the-enemy-of-innovation/",
+   "source": "City AM",
+   "time": "2026-12-12T05:17:00Z",
+   "summary": "The UK can navigate digital sovereignty by balancing domestic public sector oversight with global tech innovation to secure critical infrastructure and data, says Lee Perkins Sovereignty as a concept has been around since the 16th century, with early debates focusing on who has…",
+   "tags": []
+  },
+  {
+   "title": "Deepseek eyes $250bn IPO amid AI price war",
+   "link": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
+   "source": "City AM",
+   "time": "2026-12-11T16:36:11Z",
+   "summary": "Chinese AI giant Deepseek is reportedly eyeing a stock market flotation that could value the company at $250bn (£193bn), as the race between American and Chinese AI developers intensifies. The company is preparing to file paperwork for a Shanghai listing as early as February,…",
+   "tags": []
+  },
+  {
+   "title": "Government snubs Poundland funding hopes",
+   "link": "https://www.cityam.com/government-snubs-poundland-bailout-hopes/",
+   "source": "City AM",
+   "time": "2026-12-11T16:35:20Z",
+   "summary": "The government has ruled out a rescue funding package for Poundland as the collapsed retailer edges towards a break-up which could cost thousands of jobs, City AM has learned. Labour has faced calls to secure Poundland’s future from figures including business select committee…",
+   "tags": []
+  },
+  {
+   "title": "O2 owner eyes $20bn stock market flotation",
+   "link": "https://www.cityam.com/o2-owner-eyes-20bn-stock-market-flotation/",
+   "source": "City AM",
+   "time": "2026-12-11T15:03:17Z",
+   "summary": "The owner of London’s O2 Arena and some of the world’s biggest music festivals is exploring a stock market flotation that could value the live entertainment giant at around $20bn (£15.4bn). Anschutz Entertainment Group (AEG), controlled by 86-year-old American billionaire Philip…",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 54",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 6"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
