@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T22:34:19Z",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T22:02:37Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -21,18 +21,18 @@
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-11",
-   "value": 1.2908,
-   "change": -0.0142,
-   "change_pct": -1.09
+   "date": "2026-12-12",
+   "value": 1.2918,
+   "change": 0.001,
+   "change_pct": 0.08
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
    "date": "2026-12-11",
-   "value": 84.77,
-   "change": -5.41,
-   "change_pct": -6.0
+   "value": 83.04,
+   "change": -7.14,
+   "change_pct": -7.92
   },
   "bank_rate": {
    "name": "Bank Rate",
@@ -45,171 +45,171 @@
  },
  "headlines": [
   {
-   "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+   "title": "Tories urge Burnham to get a grip on Britain’s ballooning benefits bill",
+   "link": "https://www.cityam.com/tories-urge-burnham-to-get-a-grip-on-britains-ballooning-benefits-bill/",
+   "source": "City AM",
+   "time": "2026-12-13T22:00:00Z",
+   "summary": "Andy Burnham is facing fresh calls to get a grip on Britain’s ballooning welfare bill, as concern mounts over whether his flagship ten-year plan will confront some of the biggest strains on the public purse. The Conservatives have urged the prime minister to put welfare reform…",
+   "tags": []
+  },
+  {
+   "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
    "source": "Bloomberg",
-   "time": "2026-12-12T21:00:00Z",
-   "summary": "Interest rate hikes expected in London, Frankfurt and Tokyo in the coming week may reaffirm the concerted push by rich economies to bring inflation back under control.",
+   "time": "2026-12-13T20:01:01Z",
+   "summary": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:00:56Z",
+   "summary": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
+   "tags": []
+  },
+  {
+   "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:00:00Z",
+   "summary": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
+   "tags": []
+  },
+  {
+   "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:00:00Z",
+   "summary": "The outlook for US Treasuries is becoming increasingly entwined with investor jitters over the sustainability of the artificial intelligence investment boom.",
    "tags": [
-    "interest-rates"
+    "bond-yields"
    ]
   },
   {
-   "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+   "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
    "source": "Bloomberg",
-   "time": "2026-12-12T20:45:47Z",
-   "summary": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
+   "time": "2026-12-13T19:51:12Z",
+   "summary": "Iraq is holding more negotiations with OPEC over its desire to ramp up production and raise export quotas, reiterating that it will not part ways with the oil cartel over a protracted deadlock on the matter.",
    "tags": []
   },
   {
-   "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
-   "source": "Bloomberg",
-   "time": "2026-12-12T20:00:00Z",
-   "summary": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
-   "tags": []
-  },
-  {
-   "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
-   "link": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+   "title": "Serbia steps up security as it seeks cause of arms factory explosions",
+   "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-12T19:31:01Z",
-   "summary": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+   "time": "2026-12-13T18:29:31Z",
+   "summary": "Increased protection of military and defence sites comes after thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
    "tags": []
   },
   {
-   "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
-   "source": "Bloomberg",
-   "time": "2026-12-12T16:51:04Z",
-   "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq,…",
-   "tags": []
-  },
-  {
-   "title": "Anduril CEO Says US Must Scale Up Weapons Production",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
-   "source": "Bloomberg",
-   "time": "2026-12-12T15:50:16Z",
-   "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s…",
-   "tags": []
-  },
-  {
-   "title": "Iran expands attacks to throttle Gulf oil exports",
-   "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+   "title": "Stop moving the goalposts on the green transition",
+   "link": "https://www.ft.com/content/215f85be-d653-436d-be01-cc5ba560d325",
    "source": "FT",
-   "time": "2026-12-12T14:00:06Z",
-   "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+   "time": "2026-12-13T16:00:07Z",
+   "summary": "Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment",
    "tags": []
   },
   {
-   "title": "Virgin Atlantic latest airline snared in data breach",
-   "link": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
+   "title": "Rayner defends empty shop tax as Gail’s boss hits out at Labour’s ‘jobs destruction scheme’",
+   "link": "https://www.cityam.com/rayner-defends-empty-shop-tax-as-gails-boss-hits-out-at-labours-jobs-destruction-scheme/",
+   "source": "City AM",
+   "time": "2026-12-13T13:40:04Z",
+   "summary": "Angela Rayner has defended plans to slap higher taxes on empty high street shops as the government faces fresh criticism from business leaders over the mounting cost of doing business in Britain. The housing secretary said on Sunday that councils would be handed greater powers…",
+   "tags": []
+  },
+  {
+   "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
+   "link": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-12T13:58:48Z",
-   "summary": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+   "time": "2026-12-13T12:00:08Z",
+   "summary": "Market Questions is the FT’s guide to the week ahead",
    "tags": []
   },
   {
-   "title": "UK Atomic Energy Authority hit by cyber incident",
-   "link": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+   "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+   "link": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-12T12:35:23Z",
-   "summary": "The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack",
+   "time": "2026-12-13T12:00:08Z",
+   "summary": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
    "tags": []
   },
   {
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+   "title": "Burnham admits ‘the money’s not there’ as he defends 10-year plan",
+   "link": "https://www.cityam.com/burnham-admits-the-moneys-not-there-as-he-defends-ten-year-plan/",
+   "source": "City AM",
+   "time": "2026-12-13T11:45:56Z",
+   "summary": "Andy Burnham has pledged to reprioritise government spending to fund his flagship ten-year plan for Britain, admitting that “the money’s not there” as he faces mounting questions over the affordability of his economic ambitions. The prime minister insisted on Sunday that his…",
+   "tags": []
+  },
+  {
+   "title": "Astrazeneca closes in on $10bn pharma swoop",
+   "link": "https://www.cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop/",
+   "source": "City AM",
+   "time": "2026-12-13T10:45:23Z",
+   "summary": "Astrazeneca is closing in on a $10bn (£7.5bn) takeover of US biotech firm Rhythm Pharmaceuticals, as Britain’s most valuable listed company looks to bolster its drug pipeline and sustain growth beyond the end of the decade. The FTSE 100 giant has lined up a multibillion-dollar…",
+   "tags": []
+  },
+  {
+   "title": "Heathrow third runway risks being delayed until 2042 as Burnham withholds backing",
+   "link": "https://www.cityam.com/heathrow-third-runway-risks-being-delayed-until-2042-as-burnham-withholds-backing/",
+   "source": "City AM",
+   "time": "2026-12-13T09:56:56Z",
+   "summary": "Heathrow is drawing up plans to push back the opening of its third runway until 2042, as Andy Burnham’s reluctance to endorse the £49bn expansion threatens to derail one of Britain’s biggest privately financed infrastructure projects. Airport bosses are understood to have…",
+   "tags": []
+  },
+  {
+   "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+   "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo",
    "source": "BBC",
-   "time": "2026-12-12T11:14:55Z",
-   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "time": "2026-12-13T07:13:08Z",
+   "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
    "tags": []
   },
   {
-   "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
-   "link": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+   "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+   "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
+   "source": "BBC",
+   "time": "2026-12-13T07:12:23Z",
+   "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+   "tags": []
+  },
+  {
+   "title": "Too few applying for £350 heating subsidy, says MP",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
+   "source": "BBC",
+   "time": "2026-12-13T06:17:47Z",
+   "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+   "tags": []
+  },
+  {
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+   "source": "BBC",
+   "time": "2026-12-13T06:01:25Z",
+   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+   "tags": []
+  },
+  {
+   "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+   "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-12T11:00:08Z",
-   "summary": "University of Illinois orders review of $3.3bn fund after two professors question investment strategy",
+   "time": "2026-12-13T05:00:17Z",
+   "summary": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
    "tags": []
   },
   {
-   "title": "Free kids' Christmas events at 'challenging time'",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
    "source": "BBC",
-   "time": "2026-12-12T09:17:46Z",
-   "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
-   "tags": []
-  },
-  {
-   "title": "Food bank fears closure could lead to shoplifting",
-   "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro",
-   "source": "BBC",
-   "time": "2026-12-12T09:07:35Z",
-   "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
-   "tags": []
-  },
-  {
-   "title": "Lego owner set to take over UK theme park giant",
-   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
-   "source": "BBC",
-   "time": "2026-12-12T07:25:38Z",
-   "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-   "tags": []
-  },
-  {
-   "title": "Recycling centre looking to make Christmas more affordable",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo",
-   "source": "BBC",
-   "time": "2026-12-12T07:05:58Z",
-   "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-   "tags": []
-  },
-  {
-   "title": "How International Swimming League overcame war, Covid and lawsuits",
-   "link": "https://www.cityam.com/how-international-swimming-league-overcame-war-covid-and-lawsuits/",
-   "source": "City AM",
-   "time": "2026-12-12T07:00:00Z",
-   "summary": "Adam Peaty probably thought he had heard the last of the International Swimming League when it ground to halt following Russia’s full-scale invasion of Ukraine in 2022. Having battled on through a pandemic and a major legal dispute with swimming’s world governing body, the…",
-   "tags": []
-  },
-  {
-   "title": "UK digital sovereignty is not the enemy of innovation",
-   "link": "https://www.cityam.com/uk-digital-sovereignty-is-not-the-enemy-of-innovation/",
-   "source": "City AM",
-   "time": "2026-12-12T05:17:00Z",
-   "summary": "The UK can navigate digital sovereignty by balancing domestic public sector oversight with global tech innovation to secure critical infrastructure and data, says Lee Perkins Sovereignty as a concept has been around since the 16th century, with early debates focusing on who has…",
-   "tags": []
-  },
-  {
-   "title": "Deepseek eyes $250bn IPO amid AI price war",
-   "link": "https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/",
-   "source": "City AM",
-   "time": "2026-12-11T16:36:11Z",
-   "summary": "Chinese AI giant Deepseek is reportedly eyeing a stock market flotation that could value the company at $250bn (£193bn), as the race between American and Chinese AI developers intensifies. The company is preparing to file paperwork for a Shanghai listing as early as February,…",
-   "tags": []
-  },
-  {
-   "title": "Government snubs Poundland funding hopes",
-   "link": "https://www.cityam.com/government-snubs-poundland-bailout-hopes/",
-   "source": "City AM",
-   "time": "2026-12-11T16:35:20Z",
-   "summary": "The government has ruled out a rescue funding package for Poundland as the collapsed retailer edges towards a break-up which could cost thousands of jobs, City AM has learned. Labour has faced calls to secure Poundland’s future from figures including business select committee…",
-   "tags": []
-  },
-  {
-   "title": "O2 owner eyes $20bn stock market flotation",
-   "link": "https://www.cityam.com/o2-owner-eyes-20bn-stock-market-flotation/",
-   "source": "City AM",
-   "time": "2026-12-11T15:03:17Z",
-   "summary": "The owner of London’s O2 Arena and some of the world’s biggest music festivals is exploring a stock market flotation that could value the live entertainment giant at around $20bn (£15.4bn). Anschutz Entertainment Group (AEG), controlled by 86-year-old American billionaire Philip…",
+   "time": "2026-12-13T01:30:35Z",
+   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 54",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 55",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
@@ -217,10 +217,10 @@
    "https://feeds.bloomberg.com/economics/news.rss": "ok: 6"
   },
   "markets": {
-   "ftse100": "ok: 258 points from yfinance ^FTSE",
-   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
    "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
-   "brent": "ok: 256 points from yfinance BZ=F",
+   "brent": "ok: 255 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"
   }
  }

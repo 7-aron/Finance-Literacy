@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T22:02:37Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-11",
+   "value": 10790.9,
+   "change": -86.4,
+   "change_pct": -0.79
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-11",
+   "value": 7066.17,
+   "change": 19.6,
+   "change_pct": 0.28
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-12",
+   "value": 1.2918,
+   "change": 0.001,
+   "change_pct": 0.08
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-11",
+   "value": 83.04,
+   "change": -7.14,
+   "change_pct": -7.92
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-10",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Tories urge Burnham to get a grip on Britain’s ballooning benefits bill",
+   "link": "https://www.cityam.com/tories-urge-burnham-to-get-a-grip-on-britains-ballooning-benefits-bill/",
+   "source": "City AM",
+   "time": "2026-12-13T22:00:00Z",
+   "summary": "Andy Burnham is facing fresh calls to get a grip on Britain’s ballooning welfare bill, as concern mounts over whether his flagship ten-year plan will confront some of the biggest strains on the public purse. The Conservatives have urged the prime minister to put welfare reform…",
+   "tags": []
+  },
+  {
+   "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:01:01Z",
+   "summary": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:00:56Z",
+   "summary": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
+   "tags": []
+  },
+  {
+   "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:00:00Z",
+   "summary": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
+   "tags": []
+  },
+  {
+   "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+   "source": "Bloomberg",
+   "time": "2026-12-13T20:00:00Z",
+   "summary": "The outlook for US Treasuries is becoming increasingly entwined with investor jitters over the sustainability of the artificial intelligence investment boom.",
+   "tags": [
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
+   "source": "Bloomberg",
+   "time": "2026-12-13T19:51:12Z",
+   "summary": "Iraq is holding more negotiations with OPEC over its desire to ramp up production and raise export quotas, reiterating that it will not part ways with the oil cartel over a protracted deadlock on the matter.",
+   "tags": []
+  },
+  {
+   "title": "Serbia steps up security as it seeks cause of arms factory explosions",
+   "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-13T18:29:31Z",
+   "summary": "Increased protection of military and defence sites comes after thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
+   "tags": []
+  },
+  {
+   "title": "Stop moving the goalposts on the green transition",
+   "link": "https://www.ft.com/content/215f85be-d653-436d-be01-cc5ba560d325",
+   "source": "FT",
+   "time": "2026-12-13T16:00:07Z",
+   "summary": "Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment",
+   "tags": []
+  },
+  {
+   "title": "Rayner defends empty shop tax as Gail’s boss hits out at Labour’s ‘jobs destruction scheme’",
+   "link": "https://www.cityam.com/rayner-defends-empty-shop-tax-as-gails-boss-hits-out-at-labours-jobs-destruction-scheme/",
+   "source": "City AM",
+   "time": "2026-12-13T13:40:04Z",
+   "summary": "Angela Rayner has defended plans to slap higher taxes on empty high street shops as the government faces fresh criticism from business leaders over the mounting cost of doing business in Britain. The housing secretary said on Sunday that councils would be handed greater powers…",
+   "tags": []
+  },
+  {
+   "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
+   "link": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-13T12:00:08Z",
+   "summary": "Market Questions is the FT’s guide to the week ahead",
+   "tags": []
+  },
+  {
+   "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+   "link": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-13T12:00:08Z",
+   "summary": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
+   "tags": []
+  },
+  {
+   "title": "Burnham admits ‘the money’s not there’ as he defends 10-year plan",
+   "link": "https://www.cityam.com/burnham-admits-the-moneys-not-there-as-he-defends-ten-year-plan/",
+   "source": "City AM",
+   "time": "2026-12-13T11:45:56Z",
+   "summary": "Andy Burnham has pledged to reprioritise government spending to fund his flagship ten-year plan for Britain, admitting that “the money’s not there” as he faces mounting questions over the affordability of his economic ambitions. The prime minister insisted on Sunday that his…",
+   "tags": []
+  },
+  {
+   "title": "Astrazeneca closes in on $10bn pharma swoop",
+   "link": "https://www.cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop/",
+   "source": "City AM",
+   "time": "2026-12-13T10:45:23Z",
+   "summary": "Astrazeneca is closing in on a $10bn (£7.5bn) takeover of US biotech firm Rhythm Pharmaceuticals, as Britain’s most valuable listed company looks to bolster its drug pipeline and sustain growth beyond the end of the decade. The FTSE 100 giant has lined up a multibillion-dollar…",
+   "tags": []
+  },
+  {
+   "title": "Heathrow third runway risks being delayed until 2042 as Burnham withholds backing",
+   "link": "https://www.cityam.com/heathrow-third-runway-risks-being-delayed-until-2042-as-burnham-withholds-backing/",
+   "source": "City AM",
+   "time": "2026-12-13T09:56:56Z",
+   "summary": "Heathrow is drawing up plans to push back the opening of its third runway until 2042, as Andy Burnham’s reluctance to endorse the £49bn expansion threatens to derail one of Britain’s biggest privately financed infrastructure projects. Airport bosses are understood to have…",
+   "tags": []
+  },
+  {
+   "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+   "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo",
+   "source": "BBC",
+   "time": "2026-12-13T07:13:08Z",
+   "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+   "tags": []
+  },
+  {
+   "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+   "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
+   "source": "BBC",
+   "time": "2026-12-13T07:12:23Z",
+   "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+   "tags": []
+  },
+  {
+   "title": "Too few applying for £350 heating subsidy, says MP",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
+   "source": "BBC",
+   "time": "2026-12-13T06:17:47Z",
+   "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+   "tags": []
+  },
+  {
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+   "source": "BBC",
+   "time": "2026-12-13T06:01:25Z",
+   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+   "tags": []
+  },
+  {
+   "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+   "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-13T05:00:17Z",
+   "summary": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
+   "tags": []
+  },
+  {
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+   "source": "BBC",
+   "time": "2026-12-13T01:30:35Z",
+   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 55",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 6"
+  },
+  "markets": {
+   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 255 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
