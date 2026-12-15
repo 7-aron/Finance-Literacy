@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T22:02:37Z",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T02:24:03Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -21,23 +21,23 @@
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-12",
-   "value": 1.2918,
-   "change": 0.001,
-   "change_pct": 0.08
+   "date": "2026-12-14",
+   "value": 1.2917,
+   "change": 0.0009,
+   "change_pct": 0.07
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
    "date": "2026-12-11",
-   "value": 83.04,
-   "change": -7.14,
-   "change_pct": -7.92
+   "value": 84.77,
+   "change": -5.41,
+   "change_pct": -6.0
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,165 +45,163 @@
  },
  "headlines": [
   {
-   "title": "Tories urge Burnham to get a grip on Britain’s ballooning benefits bill",
-   "link": "https://www.cityam.com/tories-urge-burnham-to-get-a-grip-on-britains-ballooning-benefits-bill/",
-   "source": "City AM",
-   "time": "2026-12-13T22:00:00Z",
-   "summary": "Andy Burnham is facing fresh calls to get a grip on Britain’s ballooning welfare bill, as concern mounts over whether his flagship ten-year plan will confront some of the biggest strains on the public purse. The Conservatives have urged the prime minister to put welfare reform…",
-   "tags": []
-  },
-  {
-   "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
+   "title": "Key Takeaways From the G20 So Far, According to Analyst",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
    "source": "Bloomberg",
-   "time": "2026-12-13T20:01:01Z",
-   "summary": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
+   "time": "2026-12-15T02:05:27Z",
+   "summary": "Scott Kennedy, senior adviser and trustee chair in Chinese Business and Economics at the Center for Strategic and International Studies, says that while US trade deals with India and Vietnam offer some predictability, US-China negotiations have narrowed rather than address wider…",
    "tags": []
   },
   {
-   "title": "Australia’s ‘Widow-Maker’ Trade Stings Bank Short Sellers Again",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-widow-maker-trade-stings-bank-short-sellers-again",
+   "title": "Zambia Wins $1.43 Billion IMF Deal With Vow of Fiscal Discipline",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/zambia-wins-1-43-billion-imf-deal-with-vow-of-fiscal-discipline",
    "source": "Bloomberg",
-   "time": "2026-12-13T20:00:56Z",
-   "summary": "Short sellers betting on Australia’s worst housing slump in decades to batter the nation’s mortgage-reliant banks have been left largely disappointed this year, in a replay of the infamous “widow-maker” trade.",
+   "time": "2026-12-15T02:01:45Z",
+   "summary": "Zambia secured International Monetary Fund board approval for a $1.43 billion program after pledging to rein in its ballooning budget deficit, a move that could boost investor confidence.",
    "tags": []
   },
   {
-   "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+   "title": "Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Deadline",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
    "source": "Bloomberg",
-   "time": "2026-12-13T20:00:00Z",
-   "summary": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
+   "time": "2026-12-15T02:01:32Z",
+   "summary": "Philippine billionaire Manuel Villar’s flagship real estate company faces a critical deadline to settle a bond due on Tuesday and avert what would be the first default by a property firm in the country since the Asian financial crisis.",
    "tags": []
   },
   {
-   "title": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+   "title": "China’s Economy Disappoints Again as Industry Unexpectedly Slows",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite",
    "source": "Bloomberg",
-   "time": "2026-12-13T20:00:00Z",
-   "summary": "The outlook for US Treasuries is becoming increasingly entwined with investor jitters over the sustainability of the artificial intelligence investment boom.",
-   "tags": [
-    "bond-yields"
-   ]
+   "time": "2026-12-15T02:00:05Z",
+   "summary": "China’s economy disappointed across the board as industrial production growth unexpectedly decelerated for the second month, suggesting the country’s export boom is failing to sustain factories as domestic demand stays depressed.",
+   "tags": []
   },
   {
-   "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
+   "title": "Majority of London voters say Khan shouldn’t seek a fourth term in City Hall",
+   "link": "https://www.cityam.com/majority-of-london-voters-say-khan-shouldnt-seek-a-fourth-term-in-city-hall/",
+   "source": "City AM",
+   "time": "2026-12-15T02:00:00Z",
+   "summary": "Support for London mayor Sir Sadiq Khan has declined, with a majority of Londoners saying he should not run again, posing a major challenge ahead of an expected announcement that he will seek a historic fourth term in 2028. The latest City AM/Freshwater Strategy poll of London…",
+   "tags": []
+  },
+  {
+   "title": "Colombian Government Pledges to Cut Budget by $900 Million",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/colombian-government-pledges-to-cut-budget-by-900-million",
    "source": "Bloomberg",
-   "time": "2026-12-13T19:51:12Z",
-   "summary": "Iraq is holding more negotiations with OPEC over its desire to ramp up production and raise export quotas, reiterating that it will not part ways with the oil cartel over a protracted deadlock on the matter.",
+   "time": "2026-12-15T01:53:19Z",
+   "summary": "Colombian President Abelardo de la Espriella said he signed a decree to cut the 2026 budget by 3.2 trillion pesos ($900 million) and reiterated his pledge to drastically reduce the size of the state.",
    "tags": []
   },
   {
-   "title": "Serbia steps up security as it seeks cause of arms factory explosions",
-   "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+   "title": "Sajjan Jindal’s big bet on cars",
+   "link": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-13T18:29:31Z",
-   "summary": "Increased protection of military and defence sites comes after thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
+   "time": "2026-12-15T01:30:07Z",
+   "summary": "Also, are retail investors quitting equities?",
    "tags": []
   },
   {
-   "title": "Stop moving the goalposts on the green transition",
-   "link": "https://www.ft.com/content/215f85be-d653-436d-be01-cc5ba560d325",
+   "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
+   "source": "BBC",
+   "time": "2026-12-15T00:55:35Z",
+   "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+   "tags": []
+  },
+  {
+   "title": "Will the Nvidia scandal help rival chip makers?",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+   "source": "BBC",
+   "time": "2026-12-15T00:03:13Z",
+   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+   "tags": []
+  },
+  {
+   "title": "UK government must start ‘afresh’ on social care, says Louise Casey",
+   "link": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-13T16:00:07Z",
-   "summary": "Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment",
+   "time": "2026-12-15T00:01:07Z",
+   "summary": "Interim report prepares the case for potentially costly recommendations on reform due next year",
    "tags": []
   },
   {
-   "title": "Rayner defends empty shop tax as Gail’s boss hits out at Labour’s ‘jobs destruction scheme’",
-   "link": "https://www.cityam.com/rayner-defends-empty-shop-tax-as-gails-boss-hits-out-at-labours-jobs-destruction-scheme/",
+   "title": "Social care ‘lottery’ system may require £25bn tax reform",
+   "link": "https://www.cityam.com/social-care-lottery-system-may-require-25bn-tax-reform/",
    "source": "City AM",
-   "time": "2026-12-13T13:40:04Z",
-   "summary": "Angela Rayner has defended plans to slap higher taxes on empty high street shops as the government faces fresh criticism from business leaders over the mounting cost of doing business in Britain. The housing secretary said on Sunday that councils would be handed greater powers…",
+   "time": "2026-12-15T00:01:00Z",
+   "summary": "The adult social care system is a “lottery” for people who benefit through the NHS or those who pay twice by going private, an independent review has said, despite warnings that proposed changes could cost £25bn more a year to work. Baroness Louise Casey, a crossbench peer, has…",
    "tags": []
   },
   {
-   "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
-   "link": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
+   "title": "Buffett’s final payout: $180mn in parting gifts for friends and family",
+   "link": "https://www.ft.com/content/89fc72f9-fd48-4224-a400-2d68bbae7ee2?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-13T12:00:08Z",
-   "summary": "Market Questions is the FT’s guide to the week ahead",
+   "time": "2026-12-14T23:36:42Z",
+   "summary": "Former Berkshire Hathaway chief’s will offers a window into his inner circle as the bulk of $160bn fortune goes to charity",
    "tags": []
   },
   {
-   "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
-   "link": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+   "title": "Oracle says it completed OpenAI project early, boosting investor outlook",
+   "link": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-13T12:00:08Z",
-   "summary": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
+   "time": "2026-12-14T23:34:33Z",
+   "summary": "Database group reports better than expected revenue in the latest quarter",
    "tags": []
   },
   {
-   "title": "Burnham admits ‘the money’s not there’ as he defends 10-year plan",
-   "link": "https://www.cityam.com/burnham-admits-the-moneys-not-there-as-he-defends-ten-year-plan/",
-   "source": "City AM",
-   "time": "2026-12-13T11:45:56Z",
-   "summary": "Andy Burnham has pledged to reprioritise government spending to fund his flagship ten-year plan for Britain, admitting that “the money’s not there” as he faces mounting questions over the affordability of his economic ambitions. The prime minister insisted on Sunday that his…",
-   "tags": []
-  },
-  {
-   "title": "Astrazeneca closes in on $10bn pharma swoop",
-   "link": "https://www.cityam.com/astrazeneca-closes-in-on-10bn-pharma-swoop/",
-   "source": "City AM",
-   "time": "2026-12-13T10:45:23Z",
-   "summary": "Astrazeneca is closing in on a $10bn (£7.5bn) takeover of US biotech firm Rhythm Pharmaceuticals, as Britain’s most valuable listed company looks to bolster its drug pipeline and sustain growth beyond the end of the decade. The FTSE 100 giant has lined up a multibillion-dollar…",
-   "tags": []
-  },
-  {
-   "title": "Heathrow third runway risks being delayed until 2042 as Burnham withholds backing",
-   "link": "https://www.cityam.com/heathrow-third-runway-risks-being-delayed-until-2042-as-burnham-withholds-backing/",
-   "source": "City AM",
-   "time": "2026-12-13T09:56:56Z",
-   "summary": "Heathrow is drawing up plans to push back the opening of its third runway until 2042, as Andy Burnham’s reluctance to endorse the £49bn expansion threatens to derail one of Britain’s biggest privately financed infrastructure projects. Airport bosses are understood to have…",
-   "tags": []
-  },
-  {
-   "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-   "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo",
+   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
    "source": "BBC",
-   "time": "2026-12-13T07:13:08Z",
-   "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+   "time": "2026-12-14T23:27:58Z",
+   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
    "tags": []
   },
   {
-   "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
-   "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
-   "source": "BBC",
-   "time": "2026-12-13T07:12:23Z",
-   "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
-   "tags": []
-  },
-  {
-   "title": "Too few applying for £350 heating subsidy, says MP",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o",
-   "source": "BBC",
-   "time": "2026-12-13T06:17:47Z",
-   "summary": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
-   "tags": []
-  },
-  {
-   "title": "Palace warning over Andrew bankers' North Korea links",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-   "source": "BBC",
-   "time": "2026-12-13T06:01:25Z",
-   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-   "tags": []
-  },
-  {
-   "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
-   "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+   "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+   "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-13T05:00:17Z",
-   "summary": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
+   "time": "2026-12-14T23:13:48Z",
+   "summary": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit",
    "tags": []
   },
   {
-   "title": "How to keep your parcels safe from thieves ahead of Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+   "title": "Burnham condemns Putin as defence chiefs warn of arms time lag",
+   "link": "https://www.cityam.com/burnham-condemns-putin-as-defence-chiefs-warn-of-arms-time-lag/",
+   "source": "City AM",
+   "time": "2026-12-14T18:31:00Z",
+   "summary": "Defence chiefs have warned that an increase in military spending will not lead to a rapid delivery of armoury, just hours after an exchange between Prime Minister Andy Burnham and President Vladimir Putin underlined the scale of threats facing the UK. Burnham told global leaders…",
+   "tags": []
+  },
+  {
+   "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
    "source": "BBC",
-   "time": "2026-12-13T01:30:35Z",
-   "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+   "time": "2026-12-14T17:52:09Z",
+   "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+   "tags": []
+  },
+  {
+   "title": "Anthropic shares swing as investors brace for $37bn stock unlock",
+   "link": "https://www.cityam.com/anthropic-shares-swing-as-investors-brace-for-37bn-stock-unlock/",
+   "source": "City AM",
+   "time": "2026-12-14T16:33:04Z",
+   "summary": "New York-listed Anthropic shares swung on Monday as investors braced for a $37bn (£28bn) stock unlock, while rival OpenAI threatened to erode the AI giant’s lead with a cheaper model. Across the Atlantic, shares in the Claude-maker fell around four per cent in pre-market trading…",
+   "tags": []
+  },
+  {
+   "title": "‘Shocking decision’: Top telecoms boss attacks regulator over blocked £2bn merger",
+   "link": "https://www.cityam.com/shocking-decision-top-telecoms-boss-attacks-regulator-over-blocked-2bn-merger/",
+   "source": "City AM",
+   "time": "2026-12-14T16:05:12Z",
+   "summary": "The boss of Nexfibre has accused Britain’s competition watchdog of failing consumers and handing BT a “dream scenario” after it blocked the broadband provider’s £2bn takeover of rival Netomnia. Nexfibre chief executive Rajiv Datta told City AM that the decision would deter…",
+   "tags": []
+  },
+  {
+   "title": "Trade wars, real wars and the economics of the G20",
+   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o",
+   "source": "BBC",
+   "time": "2026-12-14T15:44:55Z",
+   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
    "tags": []
   }
  ],
@@ -214,7 +212,7 @@
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 6"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
   },
   "markets": {
    "ftse100": "ok: 257 points from yfinance ^FTSE",
