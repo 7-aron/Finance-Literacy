@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:30:41Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-14",
+   "value": 10757.7,
+   "change": -33.2,
+   "change_pct": -0.31
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-14",
+   "value": 6984.58,
+   "change": -81.59,
+   "change_pct": -1.15
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-15",
+   "value": 1.2849,
+   "change": -0.0068,
+   "change_pct": -0.53
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-14",
+   "value": 84.78,
+   "change": 0.01,
+   "change_pct": 0.01
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-14",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
+   "source": "Bloomberg",
+   "time": "2026-12-16T02:19:30Z",
+   "summary": "China’s benchmark 10-year bond yield fell below the key 1.5% level for the first time on record this week, as fresh signs of economic weakness prompted investors to raise bets on monetary easing.",
+   "tags": [
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand",
+   "source": "Bloomberg",
+   "time": "2026-12-16T02:06:02Z",
+   "summary": "Asian thermal coal prices rose to a three-year high, as cold weather increased demand in top importer China and traders looked to potential constraints in supply from Indonesia.",
+   "tags": []
+  },
+  {
+   "title": "China Telecom-Backed DITO Misses Debt Interest Payment",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/china-telecom-backed-dito-misses-debt-interest-payment",
+   "source": "Bloomberg",
+   "time": "2026-12-16T01:57:41Z",
+   "summary": "The Philippines’ DITO CME Holdings Corp. said its subsidiary backed by China Telecom missed interest payment on its senior debt facilities that fell due on Tuesday, with discussions ongoing on how to address the matter.",
+   "tags": []
+  },
+  {
+   "title": "Trump Meets With Xi As Leaders Wrap G20 Summit",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/trump-meets-with-xi-as-leaders-wrap-g20-summit-video",
+   "source": "Bloomberg",
+   "time": "2026-12-16T01:52:51Z",
+   "summary": "US President Donald Trump met with his Chinese counterpart Xi Jinping for a private dinner after Trump held a press conference at the end of the G20 summit. Trump said ahead of the dinner that he would discuss with Xi potential guardrails on AI, indicating he would want any…",
+   "tags": []
+  },
+  {
+   "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/shfe-intervenes-in-copper-again-as-shanghai-fog-disrupts-imports",
+   "source": "Bloomberg",
+   "time": "2026-12-16T01:50:37Z",
+   "summary": "The Shanghai Futures Exchange has taken steps to alleviate a historic squeeze in the copper market for a second time, after heavy fog delayed shipments ahead of key contract delivery dates.",
+   "tags": []
+  },
+  {
+   "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+   "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-16T01:34:12Z",
+   "summary": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
+   "tags": []
+  },
+  {
+   "title": "Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO",
+   "link": "https://www.cityam.com/lion-finance-spin-off-that-rebuilds-soviet-apartment-blocks-plots-aim-ipo/",
+   "source": "City AM",
+   "time": "2026-12-16T01:32:00Z",
+   "summary": "A Georgian real estate business spun out of FTSE 100 member Lion Finance is poised to float on London’s Aim as it plots an expansion in its portfolio. Tbilisi-based BK Holding is seeking to raise £7.7m from shareholders and is targeting a market capitalization of around £70m. It…",
+   "tags": [
+    "ev-vs-equity-value"
+   ]
+  },
+  {
+   "title": "Every UK household to pay £150 levy to fund the BBC",
+   "link": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-16T00:18:37Z",
+   "summary": "Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living",
+   "tags": []
+  },
+  {
+   "title": "Tesco plans grocery deliveries by drone",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+   "source": "BBC",
+   "time": "2026-12-16T00:16:03Z",
+   "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+   "tags": []
+  },
+  {
+   "title": "Asia’s capex supercycle lives on",
+   "link": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-16T00:01:03Z",
+   "summary": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+   "tags": []
+  },
+  {
+   "title": "City of London eyes business rates hike and cost cuts amid government squeeze",
+   "link": "https://www.cityam.com/city-of-london-eyes-business-rates-hikes-and-significant-cost-cuts/",
+   "source": "City AM",
+   "time": "2026-12-16T00:01:00Z",
+   "summary": "The City of London Corporation is mulling multiple hikes to business rates and council tax, alongside a “significant” cost-cutting programme, as the local authority tackles a £70m budget shortfall. The local authority, which governs the Square Mile, told residents and businesses…",
+   "tags": []
+  },
+  {
+   "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+   "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-15T22:21:59Z",
+   "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+   "tags": []
+  },
+  {
+   "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
+   "link": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-15T21:50:14Z",
+   "summary": "Also in today’s newsletter: US bank stocks slide and the UN readies a caretaker secretary-general",
+   "tags": []
+  },
+  {
+   "title": "Credit union closes as members' savings returned",
+   "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo",
+   "source": "BBC",
+   "time": "2026-12-15T20:12:06Z",
+   "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+   "tags": []
+  },
+  {
+   "title": "Davidoff-maker Imperial stubs out initial takeover interest",
+   "link": "https://www.cityam.com/davidoff-maker-imperial-stubs-out-initial-takeover-interest/",
+   "source": "City AM",
+   "time": "2026-12-15T18:37:13Z",
+   "summary": "Imperial Brands has rebuffed a takeover bid from Japan Tobacco and Malboro-maker Altria, leaving both suitors racing to prepare a new bid ahead of a pre-Christmas deadline. The London-listed tobacco giant rejected its rivals’ takeover offer that would have seen the Japan Tobacco…",
+   "tags": []
+  },
+  {
+   "title": "The wheels have fallen off Nikhil Rathi’s motor finance scheme. Time for him to go.",
+   "link": "https://www.cityam.com/the-wheels-have-fallen-off-nikhil-rathis-motor-finance-scheme-time-for-him-to-go/",
+   "source": "City AM",
+   "time": "2026-12-15T18:35:34Z",
+   "summary": "The covert inclusion of commissions in car finance deals over years has been widely described as a scandal. The mishandling of the fallout may have eclipsed it as an even bigger one. Our financial watchdog is relied upon across the City to act as a steward. To step in when a…",
+   "tags": []
+  },
+  {
+   "title": "Ending e-bike chaos is a win for Londoners",
+   "link": "https://www.cityam.com/shared-e-bikes-london-pavements-parking/",
+   "source": "City AM",
+   "time": "2026-12-15T17:55:00Z",
+   "summary": "Shared e-bikes should be parked on roads, not pavements, and operators must share fleet data, argues London Councils ahead of a TfL licensing scheme, says Paul Osborn Shared e-bikes first launched in London eight years ago and now it is hard to picture the capital’s streets…",
+   "tags": []
+  },
+  {
+   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+   "source": "BBC",
+   "time": "2026-12-15T16:46:39Z",
+   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+   "tags": []
+  },
+  {
+   "title": "Families rethink festive spend as budgets tighten",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo",
+   "source": "BBC",
+   "time": "2026-12-15T15:59:28Z",
+   "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
+   "tags": []
+  },
+  {
+   "title": "Mis-sold car finance scheme scrapped - what happens now?",
+   "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o",
+   "source": "BBC",
+   "time": "2026-12-15T15:22:51Z",
+   "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 53",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+  },
+  "markets": {
+   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 255 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}

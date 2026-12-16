@@ -1,43 +1,43 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T02:24:03Z",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:30:41Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-11",
-   "value": 10790.9,
-   "change": -86.4,
-   "change_pct": -0.79
+   "date": "2026-12-14",
+   "value": 10757.7,
+   "change": -33.2,
+   "change_pct": -0.31
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-11",
-   "value": 7066.17,
-   "change": 19.6,
-   "change_pct": 0.28
+   "date": "2026-12-14",
+   "value": 6984.58,
+   "change": -81.59,
+   "change_pct": -1.15
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-14",
-   "value": 1.2917,
-   "change": 0.0009,
-   "change_pct": 0.07
+   "date": "2026-12-15",
+   "value": 1.2849,
+   "change": -0.0068,
+   "change_pct": -0.53
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-11",
-   "value": 84.77,
-   "change": -5.41,
-   "change_pct": -6.0
+   "date": "2026-12-14",
+   "value": 84.78,
+   "change": 0.01,
+   "change_pct": 0.01
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,169 +45,173 @@
  },
  "headlines": [
   {
-   "title": "Key Takeaways From the G20 So Far, According to Analyst",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-15/key-takeaways-from-the-g20-so-far-according-to-analyst-video",
+   "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
    "source": "Bloomberg",
-   "time": "2026-12-15T02:05:27Z",
-   "summary": "Scott Kennedy, senior adviser and trustee chair in Chinese Business and Economics at the Center for Strategic and International Studies, says that while US trade deals with India and Vietnam offer some predictability, US-China negotiations have narrowed rather than address wider…",
-   "tags": []
+   "time": "2026-12-16T02:19:30Z",
+   "summary": "China’s benchmark 10-year bond yield fell below the key 1.5% level for the first time on record this week, as fresh signs of economic weakness prompted investors to raise bets on monetary easing.",
+   "tags": [
+    "bond-yields"
+   ]
   },
   {
-   "title": "Zambia Wins $1.43 Billion IMF Deal With Vow of Fiscal Discipline",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/zambia-wins-1-43-billion-imf-deal-with-vow-of-fiscal-discipline",
+   "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand",
    "source": "Bloomberg",
-   "time": "2026-12-15T02:01:45Z",
-   "summary": "Zambia secured International Monetary Fund board approval for a $1.43 billion program after pledging to rein in its ballooning budget deficit, a move that could boost investor confidence.",
+   "time": "2026-12-16T02:06:02Z",
+   "summary": "Asian thermal coal prices rose to a three-year high, as cold weather increased demand in top importer China and traders looked to potential constraints in supply from Indonesia.",
    "tags": []
   },
   {
-   "title": "Philippine Tycoon’s Vista Land Faces Make-or-Break Debt Deadline",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/philippine-tycoon-s-vista-land-faces-make-or-break-debt-deadline",
+   "title": "China Telecom-Backed DITO Misses Debt Interest Payment",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/china-telecom-backed-dito-misses-debt-interest-payment",
    "source": "Bloomberg",
-   "time": "2026-12-15T02:01:32Z",
-   "summary": "Philippine billionaire Manuel Villar’s flagship real estate company faces a critical deadline to settle a bond due on Tuesday and avert what would be the first default by a property firm in the country since the Asian financial crisis.",
+   "time": "2026-12-16T01:57:41Z",
+   "summary": "The Philippines’ DITO CME Holdings Corp. said its subsidiary backed by China Telecom missed interest payment on its senior debt facilities that fell due on Tuesday, with discussions ongoing on how to address the matter.",
    "tags": []
   },
   {
-   "title": "China’s Economy Disappoints Again as Industry Unexpectedly Slows",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/china-s-industrial-output-unexpectedly-slows-as-growth-woes-bite",
+   "title": "Trump Meets With Xi As Leaders Wrap G20 Summit",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/trump-meets-with-xi-as-leaders-wrap-g20-summit-video",
    "source": "Bloomberg",
-   "time": "2026-12-15T02:00:05Z",
-   "summary": "China’s economy disappointed across the board as industrial production growth unexpectedly decelerated for the second month, suggesting the country’s export boom is failing to sustain factories as domestic demand stays depressed.",
+   "time": "2026-12-16T01:52:51Z",
+   "summary": "US President Donald Trump met with his Chinese counterpart Xi Jinping for a private dinner after Trump held a press conference at the end of the G20 summit. Trump said ahead of the dinner that he would discuss with Xi potential guardrails on AI, indicating he would want any…",
    "tags": []
   },
   {
-   "title": "Majority of London voters say Khan shouldn’t seek a fourth term in City Hall",
-   "link": "https://www.cityam.com/majority-of-london-voters-say-khan-shouldnt-seek-a-fourth-term-in-city-hall/",
-   "source": "City AM",
-   "time": "2026-12-15T02:00:00Z",
-   "summary": "Support for London mayor Sir Sadiq Khan has declined, with a majority of Londoners saying he should not run again, posing a major challenge ahead of an expected announcement that he will seek a historic fourth term in 2028. The latest City AM/Freshwater Strategy poll of London…",
-   "tags": []
-  },
-  {
-   "title": "Colombian Government Pledges to Cut Budget by $900 Million",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/colombian-government-pledges-to-cut-budget-by-900-million",
+   "title": "SHFE Intervenes in Copper Again as Shanghai Fog Disrupts Imports",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/shfe-intervenes-in-copper-again-as-shanghai-fog-disrupts-imports",
    "source": "Bloomberg",
-   "time": "2026-12-15T01:53:19Z",
-   "summary": "Colombian President Abelardo de la Espriella said he signed a decree to cut the 2026 budget by 3.2 trillion pesos ($900 million) and reiterated his pledge to drastically reduce the size of the state.",
+   "time": "2026-12-16T01:50:37Z",
+   "summary": "The Shanghai Futures Exchange has taken steps to alleviate a historic squeeze in the copper market for a second time, after heavy fog delayed shipments ahead of key contract delivery dates.",
    "tags": []
   },
   {
-   "title": "Sajjan Jindal’s big bet on cars",
-   "link": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
+   "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+   "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-15T01:30:07Z",
-   "summary": "Also, are retail investors quitting equities?",
+   "time": "2026-12-16T01:34:12Z",
+   "summary": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
    "tags": []
   },
   {
-   "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
-   "source": "BBC",
-   "time": "2026-12-15T00:55:35Z",
-   "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-   "tags": []
-  },
-  {
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
-   "source": "BBC",
-   "time": "2026-12-15T00:03:13Z",
-   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-   "tags": []
-  },
-  {
-   "title": "UK government must start ‘afresh’ on social care, says Louise Casey",
-   "link": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-15T00:01:07Z",
-   "summary": "Interim report prepares the case for potentially costly recommendations on reform due next year",
-   "tags": []
-  },
-  {
-   "title": "Social care ‘lottery’ system may require £25bn tax reform",
-   "link": "https://www.cityam.com/social-care-lottery-system-may-require-25bn-tax-reform/",
+   "title": "Lion Finance spin-off that rebuilds Soviet apartment blocks plots Aim IPO",
+   "link": "https://www.cityam.com/lion-finance-spin-off-that-rebuilds-soviet-apartment-blocks-plots-aim-ipo/",
    "source": "City AM",
-   "time": "2026-12-15T00:01:00Z",
-   "summary": "The adult social care system is a “lottery” for people who benefit through the NHS or those who pay twice by going private, an independent review has said, despite warnings that proposed changes could cost £25bn more a year to work. Baroness Louise Casey, a crossbench peer, has…",
-   "tags": []
+   "time": "2026-12-16T01:32:00Z",
+   "summary": "A Georgian real estate business spun out of FTSE 100 member Lion Finance is poised to float on London’s Aim as it plots an expansion in its portfolio. Tbilisi-based BK Holding is seeking to raise £7.7m from shareholders and is targeting a market capitalization of around £70m. It…",
+   "tags": [
+    "ev-vs-equity-value"
+   ]
   },
   {
-   "title": "Buffett’s final payout: $180mn in parting gifts for friends and family",
-   "link": "https://www.ft.com/content/89fc72f9-fd48-4224-a400-2d68bbae7ee2?syn-25a6b1a6=1",
+   "title": "Every UK household to pay £150 levy to fund the BBC",
+   "link": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-14T23:36:42Z",
-   "summary": "Former Berkshire Hathaway chief’s will offers a window into his inner circle as the bulk of $160bn fortune goes to charity",
+   "time": "2026-12-16T00:18:37Z",
+   "summary": "Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living",
    "tags": []
   },
   {
-   "title": "Oracle says it completed OpenAI project early, boosting investor outlook",
-   "link": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+   "title": "Tesco plans grocery deliveries by drone",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+   "source": "BBC",
+   "time": "2026-12-16T00:16:03Z",
+   "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+   "tags": []
+  },
+  {
+   "title": "Asia’s capex supercycle lives on",
+   "link": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-14T23:34:33Z",
-   "summary": "Database group reports better than expected revenue in the latest quarter",
+   "time": "2026-12-16T00:01:03Z",
+   "summary": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
    "tags": []
   },
   {
-   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
-   "source": "BBC",
-   "time": "2026-12-14T23:27:58Z",
-   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+   "title": "City of London eyes business rates hike and cost cuts amid government squeeze",
+   "link": "https://www.cityam.com/city-of-london-eyes-business-rates-hikes-and-significant-cost-cuts/",
+   "source": "City AM",
+   "time": "2026-12-16T00:01:00Z",
+   "summary": "The City of London Corporation is mulling multiple hikes to business rates and council tax, alongside a “significant” cost-cutting programme, as the local authority tackles a £70m budget shortfall. The local authority, which governs the Square Mile, told residents and businesses…",
    "tags": []
   },
   {
-   "title": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
-   "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+   "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+   "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-14T23:13:48Z",
-   "summary": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit",
+   "time": "2026-12-15T22:21:59Z",
+   "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
    "tags": []
   },
   {
-   "title": "Burnham condemns Putin as defence chiefs warn of arms time lag",
-   "link": "https://www.cityam.com/burnham-condemns-putin-as-defence-chiefs-warn-of-arms-time-lag/",
-   "source": "City AM",
-   "time": "2026-12-14T18:31:00Z",
-   "summary": "Defence chiefs have warned that an increase in military spending will not lead to a rapid delivery of armoury, just hours after an exchange between Prime Minister Andy Burnham and President Vladimir Putin underlined the scale of threats facing the UK. Burnham told global leaders…",
+   "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
+   "link": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-15T21:50:14Z",
+   "summary": "Also in today’s newsletter: US bank stocks slide and the UN readies a caretaker secretary-general",
    "tags": []
   },
   {
-   "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
+   "title": "Credit union closes as members' savings returned",
+   "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo",
    "source": "BBC",
-   "time": "2026-12-14T17:52:09Z",
-   "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+   "time": "2026-12-15T20:12:06Z",
+   "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
    "tags": []
   },
   {
-   "title": "Anthropic shares swing as investors brace for $37bn stock unlock",
-   "link": "https://www.cityam.com/anthropic-shares-swing-as-investors-brace-for-37bn-stock-unlock/",
+   "title": "Davidoff-maker Imperial stubs out initial takeover interest",
+   "link": "https://www.cityam.com/davidoff-maker-imperial-stubs-out-initial-takeover-interest/",
    "source": "City AM",
-   "time": "2026-12-14T16:33:04Z",
-   "summary": "New York-listed Anthropic shares swung on Monday as investors braced for a $37bn (£28bn) stock unlock, while rival OpenAI threatened to erode the AI giant’s lead with a cheaper model. Across the Atlantic, shares in the Claude-maker fell around four per cent in pre-market trading…",
+   "time": "2026-12-15T18:37:13Z",
+   "summary": "Imperial Brands has rebuffed a takeover bid from Japan Tobacco and Malboro-maker Altria, leaving both suitors racing to prepare a new bid ahead of a pre-Christmas deadline. The London-listed tobacco giant rejected its rivals’ takeover offer that would have seen the Japan Tobacco…",
    "tags": []
   },
   {
-   "title": "‘Shocking decision’: Top telecoms boss attacks regulator over blocked £2bn merger",
-   "link": "https://www.cityam.com/shocking-decision-top-telecoms-boss-attacks-regulator-over-blocked-2bn-merger/",
+   "title": "The wheels have fallen off Nikhil Rathi’s motor finance scheme. Time for him to go.",
+   "link": "https://www.cityam.com/the-wheels-have-fallen-off-nikhil-rathis-motor-finance-scheme-time-for-him-to-go/",
    "source": "City AM",
-   "time": "2026-12-14T16:05:12Z",
-   "summary": "The boss of Nexfibre has accused Britain’s competition watchdog of failing consumers and handing BT a “dream scenario” after it blocked the broadband provider’s £2bn takeover of rival Netomnia. Nexfibre chief executive Rajiv Datta told City AM that the decision would deter…",
+   "time": "2026-12-15T18:35:34Z",
+   "summary": "The covert inclusion of commissions in car finance deals over years has been widely described as a scandal. The mishandling of the fallout may have eclipsed it as an even bigger one. Our financial watchdog is relied upon across the City to act as a steward. To step in when a…",
    "tags": []
   },
   {
-   "title": "Trade wars, real wars and the economics of the G20",
-   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o",
+   "title": "Ending e-bike chaos is a win for Londoners",
+   "link": "https://www.cityam.com/shared-e-bikes-london-pavements-parking/",
+   "source": "City AM",
+   "time": "2026-12-15T17:55:00Z",
+   "summary": "Shared e-bikes should be parked on roads, not pavements, and operators must share fleet data, argues London Councils ahead of a TfL licensing scheme, says Paul Osborn Shared e-bikes first launched in London eight years ago and now it is hard to picture the capital’s streets…",
+   "tags": []
+  },
+  {
+   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
    "source": "BBC",
-   "time": "2026-12-14T15:44:55Z",
-   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "time": "2026-12-15T16:46:39Z",
+   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+   "tags": []
+  },
+  {
+   "title": "Families rethink festive spend as budgets tighten",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo",
+   "source": "BBC",
+   "time": "2026-12-15T15:59:28Z",
+   "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
+   "tags": []
+  },
+  {
+   "title": "Mis-sold car finance scheme scrapped - what happens now?",
+   "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o",
+   "source": "BBC",
+   "time": "2026-12-15T15:22:51Z",
+   "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 55",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 53",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
