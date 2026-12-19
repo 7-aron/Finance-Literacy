@@ -1,38 +1,38 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T13:09:25Z",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T12:37:44Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-17",
-   "value": 10596.3,
-   "change": 99.7,
-   "change_pct": 0.95
+   "date": "2026-12-18",
+   "value": 10684.8,
+   "change": 88.5,
+   "change_pct": 0.84
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-17",
-   "value": 7196.6,
-   "change": 222.52,
-   "change_pct": 3.19
+   "date": "2026-12-18",
+   "value": 7301.33,
+   "change": 104.73,
+   "change_pct": 1.46
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-17",
-   "value": 1.276,
-   "change": -0.0081,
-   "change_pct": -0.63
+   "date": "2026-12-18",
+   "value": 1.2792,
+   "change": 0.0032,
+   "change_pct": 0.25
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-17",
-   "value": 89.66,
-   "change": 3.48,
-   "change_pct": 4.04
+   "date": "2026-12-18",
+   "value": 90.02,
+   "change": 0.36,
+   "change_pct": 0.4
   },
   "bank_rate": {
    "name": "Bank Rate",
@@ -45,169 +45,165 @@
  },
  "headlines": [
   {
-   "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
+   "title": "Trump’s Jensen Huang China-Flip Scenario Has Precedent: New Economy",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/trump-s-jensen-huang-china-flip-scenario-has-precedent-new-economy",
    "source": "Bloomberg",
-   "time": "2026-12-18T13:03:08Z",
-   "summary": "Jane Foley, head of FX strategy at Rabobank, discusses the Bank of Japan raising interest rates to the highest level in nearly three decades. She also comments on the outlook for Federal Reserve policy and says the US dollar may need a pullback in the new year. She speaks on…",
+   "time": "2026-12-19T11:45:01Z",
+   "summary": "History shows the long-term damage that can come from chasing away talent amid a Washington political furor.",
+   "tags": []
+  },
+  {
+   "title": "China pulls first screenings of ‘Dune: Part Three’",
+   "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T11:39:02Z",
+   "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+   "tags": []
+  },
+  {
+   "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+   "source": "Bloomberg",
+   "time": "2026-12-19T10:57:43Z",
+   "summary": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+   "tags": []
+  },
+  {
+   "title": "Chart of the Week: Lacklustre market returns in a volatile year",
+   "link": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T10:30:00Z",
+   "summary": "Stocks provided just a little more return than cash this year",
+   "tags": []
+  },
+  {
+   "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+   "source": "Bloomberg",
+   "time": "2026-12-19T10:00:00Z",
+   "summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
    "tags": [
     "interest-rates"
    ]
   },
   {
-   "title": "AI Companies Shrink Buybacks as Capex Soars and Investors Sour",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/ai-companies-shrink-buybacks-as-capex-soars-and-investors-sour",
+   "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
    "source": "Bloomberg",
-   "time": "2026-12-18T13:00:00Z",
-   "summary": "Companies at the heart of the US artificial intelligence boom are pulling back on stock buybacks while pouring record sums into data centers, just as investors grow more skeptical of the payoff.",
+   "time": "2026-12-19T09:53:24Z",
+   "summary": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activities in the neighboring country.",
    "tags": []
   },
   {
-   "title": "US tech stocks set to weaken after one-day surge",
-   "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+   "title": "Germany’s Diehl family enters race for TK Elevator business",
+   "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-18T12:50:46Z",
-   "summary": "Markets extend uncertain run as investors grapple with outlook for AI",
+   "time": "2026-12-19T09:35:09Z",
+   "summary": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
    "tags": []
   },
   {
-   "title": "Central Banks End 2026 Treading Carefully as 2027 Risks Stack Up",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/central-banks-end-2026-treading-carefully-as-2027-risks-stack-up",
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo",
+   "source": "BBC",
+   "time": "2026-12-19T09:01:46Z",
+   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+   "tags": []
+  },
+  {
+   "title": "Sports trends to watch in 2027",
+   "link": "https://www.ft.com/content/46a79de0-2f44-405f-a4cc-210bcc560100?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T09:00:00Z",
+   "summary": "K-shaped media economy, stadium boom tensions, AI-proof investments and more",
+   "tags": []
+  },
+  {
+   "title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign",
    "source": "Bloomberg",
-   "time": "2026-12-18T12:43:13Z",
-   "summary": "Central banks around the world are heading into 2027 with a more difficult balancing act — how to contain stubborn inflation without inflicting unnecessary damage on their economies.",
+   "time": "2026-12-19T08:30:00Z",
+   "summary": "Chancellor Friedrich Merz is about to test just how far Germany can keep banking on the world’s best credit ratings.",
    "tags": []
   },
   {
-   "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
-   "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
+   "title": "Is it still affordable to study in Bristol?",
+   "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo",
+   "source": "BBC",
+   "time": "2026-12-19T07:20:07Z",
+   "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "tags": []
+  },
+  {
+   "title": "Flat owners complain about 'unfair' service charges",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo",
+   "source": "BBC",
+   "time": "2026-12-19T07:12:39Z",
+   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "tags": []
+  },
+  {
+   "title": "What's your total Christmas present spend?",
+   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o",
+   "source": "BBC",
+   "time": "2026-12-19T06:39:30Z",
+   "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+   "tags": []
+  },
+  {
+   "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+   "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
    "source": "FT",
-   "time": "2026-12-18T12:41:39Z",
-   "summary": "De Meo blamed Gucci’s woes on its ‘depressed’ employees failing to take a constructive approach to its turnaround",
+   "time": "2026-12-19T05:00:41Z",
+   "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
    "tags": []
   },
   {
-   "title": "PwC seals office deal to join Canary Wharf crowd",
-   "link": "https://www.cityam.com/pwc-seals-office-deal-to-join-canary-wharf-crowd/",
+   "title": "Why the future of sports investment is minority stake transactions",
+   "link": "https://www.cityam.com/why-the-future-of-sports-investment-is-minority-stake-transactions/",
    "source": "City AM",
-   "time": "2026-12-18T12:38:42Z",
-   "summary": "Big Four giant PwC has completed a deal to swallow up 350,000 sq ft in Canary Wharf as it becomes set to join the capital’s financial epicentre when the building becomes its new office in 2030. The deal, announced on Friday, closes off it being revealed in July that the Big Four…",
+   "time": "2026-12-19T05:00:00Z",
+   "summary": "Are we entering a world of minority stake sport investment transactions after an era of full buy-outs, ask Simon Evers and Stephen Bowman. In 2022, a consortium including Clearlake Capital, Mark Walter and Todd Boehly acquired Chelsea FC from Roman Abramovich in a transaction…",
    "tags": []
   },
   {
-   "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
-   "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
-   "source": "FT",
-   "time": "2026-12-18T12:30:10Z",
-   "summary": "And it’s already causing some funding market stresses",
-   "tags": []
-  },
-  {
-   "title": "Publishing boss Joanna Prior: books are ‘ridiculously resilient’",
-   "link": "https://www.ft.com/content/05b34173-652d-46b3-ae29-91f6720a696d?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-18T12:30:10Z",
-   "summary": "The Pan Macmillan chief executive on how the industry can cope in the age of AI, the fallout from celebrity scandals — and her pick of the year’s bestsellers",
-   "tags": []
-  },
-  {
-   "title": "Putin’s Central Banker Says Too Early to Discuss New Term",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/putin-s-central-banker-says-too-early-to-discuss-new-term",
-   "source": "Bloomberg",
-   "time": "2026-12-18T12:29:38Z",
-   "summary": "Governor Elvira Nabiullina left open her future at the helm of the Bank of Russia, declining to say whether she’d serve a fourth term after Vladimir Putin said he’d support extending her tenure.",
-   "tags": []
-  },
-  {
-   "title": "Consumers Hunt Bargains Before Christmas",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/consumers-hunt-bargains-before-christmas-video",
-   "source": "Bloomberg",
-   "time": "2026-12-18T12:29:29Z",
-   "summary": "Consumer confidence remains weak but retail spending is up with discounts boosting retail sales. But higher interest rates and taxes could be on the horizon. Bloomberg's Morwenna Coniam speaks with Anna Edwards, Tom Mackenzie and Valerie Tytel on Bloomberg's \"The Opening Trade.\"…",
-   "tags": [
-    "interest-rates"
-   ]
-  },
-  {
-   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+   "title": "Gas bills to rise by £237 a year from January",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do",
    "source": "BBC",
-   "time": "2026-12-18T12:20:42Z",
-   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "time": "2026-12-18T21:26:25Z",
+   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
    "tags": []
   },
   {
-   "title": "UK government drops clean energy target",
-   "link": "https://www.ft.com/content/35337ffd-5194-454c-b5f1-bfc4f22f4538?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-18T12:17:01Z",
-   "summary": "Pledge for 95% of electricity in Britain to come from low-carbon sources by 2030 was introduced by Ed Miliband",
-   "tags": []
-  },
-  {
-   "title": "UK on course for record number of personal data cyberattacks",
-   "link": "https://www.cityam.com/uk-on-course-for-record-number-of-personal-data-cyberattacks/",
+   "title": "Freshfields loses Abu Dhabi partner trio after leaked email",
+   "link": "https://www.cityam.com/freshfields-loses-abu-dhabi-partner-trio-after-leaked-email/",
    "source": "City AM",
-   "time": "2026-12-18T12:08:54Z",
-   "summary": "The number of cyber incidents that involve personal information and were reported to the UK’s data protection watchdog is closing in on a record this year, as a wave of AI-powered hacking swept across the country. Insight into the unprecedented surge in cyberattacks came from…",
+   "time": "2026-12-18T20:45:55Z",
+   "summary": "Three Freshfields partners in the magic circle giant’s Abu Dhabi office are set to depart for a rival firm in 2027, following a leaked email containing comments about Middle Eastern investors. Tom Lawless, a partner in the firm’s global M&A and capital practice, Charlotte…",
    "tags": []
   },
   {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-   "source": "BBC",
-   "time": "2026-12-18T11:56:13Z",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "tags": []
-  },
-  {
-   "title": "Wall Street buyout shop scoops up money manager W1M",
-   "link": "https://www.cityam.com/wall-street-buyout-shop-scoops-up-money-manager-w1m/",
+   "title": "Big Yellow activist dials up calls for storage firm to sell itself",
+   "link": "https://www.cityam.com/big-yellow-activist-dials-up-calls-for-storage-firm-to-sell-itself/",
    "source": "City AM",
-   "time": "2026-12-18T11:43:33Z",
-   "summary": "Top London money manager W1M has been sold to a Wall Street private equity firm, in what is the latest in a string of high profile deals within Britain’s wealth sector. New York buyout shop Aquiline fended off competition from US rivals Bridgepoint and Bain Capital to scoop up…",
+   "time": "2026-12-18T17:31:19Z",
+   "summary": "An American activist investor pushing self-storage company Big Yellow to sell itself has threatened to call a shareholder meeting unless it proves it is accelerating efforts to find potential suitors. In a letter seen by City AM, Ancora Holdings urged the firm to make concrete…",
    "tags": []
   },
   {
-   "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
-   "source": "BBC",
-   "time": "2026-12-18T10:28:56Z",
-   "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-   "tags": []
-  },
-  {
-   "title": "English clubs spent £300m on football agent services in 2026",
-   "link": "https://www.cityam.com/english-clubs-spent-300m-on-football-agent-services-in-2026/",
+   "title": "City dining institution to close and relaunch as Italian Trattoria",
+   "link": "https://www.cityam.com/city-dining-institution-to-close-and-relaunch-as-italian-trattoria/",
    "source": "City AM",
-   "time": "2026-12-18T10:04:04Z",
-   "summary": "English clubs spent £300m on club-agent services in 2026 as the cost of football continues to soar. The Football Agents Report, produced by Fifa, lays bare the amount of money that goes through the hands of agents during the transfer process. “English clubs once again accounted…",
+   "time": "2026-12-18T16:14:27Z",
+   "summary": "It has been serving City workers modern British cuisine since 2011, but this evening the Chiswell Street Dining Rooms will close for good. Its straightforward menu, white tablecloths and as-it-says-on-the-tin approach made the restaurant much loved by City workers around the…",
    "tags": []
   },
   {
-   "title": "Largest fall in job vacancies for three years as new workers’ rights kick in",
-   "link": "https://www.cityam.com/largest-fall-in-job-vacancies-for-three-years-as-new-workers-rights-kick-in/",
+   "title": "HMRC reprimanded by data watchdog over cyberattack affecting 8.5m people",
+   "link": "https://www.cityam.com/hmrc-reprimanded-by-data-watchdog-over-cyberattack-affecting-8-5m-people/",
    "source": "City AM",
-   "time": "2026-12-18T09:59:19Z",
-   "summary": "A fall in job vacancies over November was the largest in three years, new research has indicated, as bosses brace for an overhaul in workers’ rights introduced by Labour. New data by the Recruitment and Employment Confederation has shown that active job postings fell sharply in…",
-   "tags": []
-  },
-  {
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-   "source": "BBC",
-   "time": "2026-12-18T08:12:12Z",
-   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-   "tags": [
-    "interest-rates"
-   ]
-  },
-  {
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
-   "source": "BBC",
-   "time": "2026-12-18T07:48:21Z",
-   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "time": "2026-12-18T15:13:43Z",
+   "summary": "HMRC has been hit with a reprimand from the Information Commission’s Office for breaching data protection law following a cyberattack that led to approximately 8.5m people’s personal data being stolen. The UK’s data watchdog said on Friday that it sent a notice about issuing a…",
    "tags": []
   }
  ],
@@ -218,7 +214,7 @@
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 10"
   },
   "markets": {
    "ftse100": "ok: 258 points from yfinance ^FTSE",

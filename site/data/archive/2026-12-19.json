@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T12:37:44Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-18",
+   "value": 10684.8,
+   "change": 88.5,
+   "change_pct": 0.84
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-18",
+   "value": 7301.33,
+   "change": 104.73,
+   "change_pct": 1.46
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-18",
+   "value": 1.2792,
+   "change": 0.0032,
+   "change_pct": 0.25
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-18",
+   "value": 90.02,
+   "change": 0.36,
+   "change_pct": 0.4
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-17",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Trump’s Jensen Huang China-Flip Scenario Has Precedent: New Economy",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/trump-s-jensen-huang-china-flip-scenario-has-precedent-new-economy",
+   "source": "Bloomberg",
+   "time": "2026-12-19T11:45:01Z",
+   "summary": "History shows the long-term damage that can come from chasing away talent amid a Washington political furor.",
+   "tags": []
+  },
+  {
+   "title": "China pulls first screenings of ‘Dune: Part Three’",
+   "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T11:39:02Z",
+   "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+   "tags": []
+  },
+  {
+   "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+   "source": "Bloomberg",
+   "time": "2026-12-19T10:57:43Z",
+   "summary": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+   "tags": []
+  },
+  {
+   "title": "Chart of the Week: Lacklustre market returns in a volatile year",
+   "link": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T10:30:00Z",
+   "summary": "Stocks provided just a little more return than cash this year",
+   "tags": []
+  },
+  {
+   "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+   "source": "Bloomberg",
+   "time": "2026-12-19T10:00:00Z",
+   "summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
+   "tags": [
+    "interest-rates"
+   ]
+  },
+  {
+   "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+   "source": "Bloomberg",
+   "time": "2026-12-19T09:53:24Z",
+   "summary": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activities in the neighboring country.",
+   "tags": []
+  },
+  {
+   "title": "Germany’s Diehl family enters race for TK Elevator business",
+   "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T09:35:09Z",
+   "summary": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
+   "tags": []
+  },
+  {
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo",
+   "source": "BBC",
+   "time": "2026-12-19T09:01:46Z",
+   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+   "tags": []
+  },
+  {
+   "title": "Sports trends to watch in 2027",
+   "link": "https://www.ft.com/content/46a79de0-2f44-405f-a4cc-210bcc560100?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-19T09:00:00Z",
+   "summary": "K-shaped media economy, stadium boom tensions, AI-proof investments and more",
+   "tags": []
+  },
+  {
+   "title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign",
+   "source": "Bloomberg",
+   "time": "2026-12-19T08:30:00Z",
+   "summary": "Chancellor Friedrich Merz is about to test just how far Germany can keep banking on the world’s best credit ratings.",
+   "tags": []
+  },
+  {
+   "title": "Is it still affordable to study in Bristol?",
+   "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo",
+   "source": "BBC",
+   "time": "2026-12-19T07:20:07Z",
+   "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "tags": []
+  },
+  {
+   "title": "Flat owners complain about 'unfair' service charges",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo",
+   "source": "BBC",
+   "time": "2026-12-19T07:12:39Z",
+   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "tags": []
+  },
+  {
+   "title": "What's your total Christmas present spend?",
+   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o",
+   "source": "BBC",
+   "time": "2026-12-19T06:39:30Z",
+   "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+   "tags": []
+  },
+  {
+   "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+   "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+   "source": "FT",
+   "time": "2026-12-19T05:00:41Z",
+   "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
+   "tags": []
+  },
+  {
+   "title": "Why the future of sports investment is minority stake transactions",
+   "link": "https://www.cityam.com/why-the-future-of-sports-investment-is-minority-stake-transactions/",
+   "source": "City AM",
+   "time": "2026-12-19T05:00:00Z",
+   "summary": "Are we entering a world of minority stake sport investment transactions after an era of full buy-outs, ask Simon Evers and Stephen Bowman. In 2022, a consortium including Clearlake Capital, Mark Walter and Todd Boehly acquired Chelsea FC from Roman Abramovich in a transaction…",
+   "tags": []
+  },
+  {
+   "title": "Gas bills to rise by £237 a year from January",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do",
+   "source": "BBC",
+   "time": "2026-12-18T21:26:25Z",
+   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+   "tags": []
+  },
+  {
+   "title": "Freshfields loses Abu Dhabi partner trio after leaked email",
+   "link": "https://www.cityam.com/freshfields-loses-abu-dhabi-partner-trio-after-leaked-email/",
+   "source": "City AM",
+   "time": "2026-12-18T20:45:55Z",
+   "summary": "Three Freshfields partners in the magic circle giant’s Abu Dhabi office are set to depart for a rival firm in 2027, following a leaked email containing comments about Middle Eastern investors. Tom Lawless, a partner in the firm’s global M&A and capital practice, Charlotte…",
+   "tags": []
+  },
+  {
+   "title": "Big Yellow activist dials up calls for storage firm to sell itself",
+   "link": "https://www.cityam.com/big-yellow-activist-dials-up-calls-for-storage-firm-to-sell-itself/",
+   "source": "City AM",
+   "time": "2026-12-18T17:31:19Z",
+   "summary": "An American activist investor pushing self-storage company Big Yellow to sell itself has threatened to call a shareholder meeting unless it proves it is accelerating efforts to find potential suitors. In a letter seen by City AM, Ancora Holdings urged the firm to make concrete…",
+   "tags": []
+  },
+  {
+   "title": "City dining institution to close and relaunch as Italian Trattoria",
+   "link": "https://www.cityam.com/city-dining-institution-to-close-and-relaunch-as-italian-trattoria/",
+   "source": "City AM",
+   "time": "2026-12-18T16:14:27Z",
+   "summary": "It has been serving City workers modern British cuisine since 2011, but this evening the Chiswell Street Dining Rooms will close for good. Its straightforward menu, white tablecloths and as-it-says-on-the-tin approach made the restaurant much loved by City workers around the…",
+   "tags": []
+  },
+  {
+   "title": "HMRC reprimanded by data watchdog over cyberattack affecting 8.5m people",
+   "link": "https://www.cityam.com/hmrc-reprimanded-by-data-watchdog-over-cyberattack-affecting-8-5m-people/",
+   "source": "City AM",
+   "time": "2026-12-18T15:13:43Z",
+   "summary": "HMRC has been hit with a reprimand from the Information Commission’s Office for breaching data protection law following a cyberattack that led to approximately 8.5m people’s personal data being stolen. The UK’s data watchdog said on Friday that it sent a notice about issuing a…",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 49",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 10"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
