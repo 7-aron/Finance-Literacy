@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T12:43:39Z",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T15:55:20Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -21,23 +21,23 @@
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-19",
-   "value": 1.2772,
-   "change": -0.002,
-   "change_pct": -0.16
+   "date": "2026-12-18",
+   "value": 1.2792,
+   "change": 0.0032,
+   "change_pct": 0.25
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
    "date": "2026-12-18",
-   "value": 87.8,
-   "change": -1.86,
-   "change_pct": -2.07
+   "value": 90.02,
+   "change": 0.36,
+   "change_pct": 0.4
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,165 +45,163 @@
  },
  "headlines": [
   {
-   "title": "Is the tech sell-off over?",
-   "link": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-20T12:00:01Z",
-   "summary": "Market Questions is the FT’s guide to the week ahead",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "source": "BBC",
+   "time": "2026-12-21T15:54:41Z",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "tags": []
   },
   {
-   "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-   "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-20T11:00:01Z",
-   "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+   "title": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+   "source": "Bloomberg",
+   "time": "2026-12-21T15:37:08Z",
+   "summary": "The UK and European Union agreed to postpone post-Brexit tariffs on electric vehicles for a second time, providing relief to the region’s under-pressure carmakers.",
    "tags": []
   },
   {
-   "title": "Jim Ratcliffe hits out at Burnham’s 10-year plan",
-   "link": "https://www.cityam.com/jim-ratcliffe-hits-out-at-burnhams-10-year-plan/",
+   "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+   "source": "Bloomberg",
+   "time": "2026-12-21T15:30:52Z",
+   "summary": "Anthropic PBC shares fell sharply Monday, with the artificial intelligence lab retreating in its first session as a member of the Nasdaq 100 Index. The drop follows a six-day rally for the stock.",
+   "tags": []
+  },
+  {
+   "title": "EU and UK approve plan to delay EV tariffs",
+   "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-21T15:29:39Z",
+   "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
+   "tags": []
+  },
+  {
+   "title": "DJ Cedric Gervais on Opening Guest House Aspen",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/dj-cedric-gervais-on-opening-guest-house-aspen-video",
+   "source": "Bloomberg",
+   "time": "2026-12-21T15:26:35Z",
+   "summary": "Cedric Gervais, grammy-award winning producer & DJ and partner of Guest House Aspen, joined Bloomberg’s Romaine Bostick to discuss the debut of the fifth location of Guest House Aspen, how they picked that location and what they aim to do with the new lounge spot. (Source:…",
+   "tags": []
+  },
+  {
+   "title": "Saracens cite ‘technical issue’ amid Companies House strike-off threat",
+   "link": "https://www.cityam.com/saracens-cite-technical-issue-amid-companies-house-strike-off-threat/",
    "source": "City AM",
-   "time": "2026-12-20T10:10:14Z",
-   "summary": "Sir Jim Ratcliffe has slammed Andy Burnham’s 10-year plan, claiming that trade unions and soaring energy prices have rendered Britain uninvestable. The billionaire owner of chemicals group Ineos, who also co-owns Manchester United, said the Prime Minister’s plan, which includes…",
+   "time": "2026-12-21T15:00:00Z",
+   "summary": "Saracens have insisted a “technical issue” is to blame for not filing a crucial financial document that could see the club struck off from their listing at Companies House. Saracens Limited, a subsidiary to Saracens Group Holdings Limited and which runs the eponymous Prem Rugby…",
    "tags": []
   },
   {
-   "title": "Embattled South East Water put up for sale",
-   "link": "https://www.cityam.com/embattled-south-east-water-put-up-for-sale/",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "source": "BBC",
+   "time": "2026-12-21T14:53:39Z",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "tags": []
+  },
+  {
+   "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
+   "source": "Bloomberg",
+   "time": "2026-12-21T14:48:17Z",
+   "summary": "Lori Calvasina, RBC Capital Markets head of US equity strategy, says the path for markets is higher in 2027, but the volatility will continue. She also talks about the outlook for AI, dealmaking and Federal Reserve monetary policy on \"Bloomberg Markets.\" (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+   "source": "Bloomberg",
+   "time": "2026-12-21T14:39:22Z",
+   "summary": "USA Rare Earth Inc., a small company that the Trump administration picked for a big role in its drive to boost US production of critical minerals, has warned that it’s at risk of defaulting on the terms of $1.6 billion in government funding.",
+   "tags": []
+  },
+  {
+   "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+   "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-21T13:38:00Z",
+   "summary": "Natural gas futures have fallen by a third since late October",
+   "tags": []
+  },
+  {
+   "title": "This is your last chance to visit iconic London venue Drumsheds",
+   "link": "https://www.cityam.com/this-is-your-last-chance-to-visit-iconic-london-venue-drumsheds/",
    "source": "City AM",
-   "time": "2026-12-20T09:44:00Z",
-   "summary": "The owners of South East Water have put the struggling utility up for sale after it was forced to ditch a £250m fundraising plan last week. Shareholders in the company, which supplies 2.4m customers in Kent, have hired advisers at Macquarie Capital to find a buyer for the…",
+   "time": "2026-12-21T13:15:43Z",
+   "summary": "It doesn’t feel like five minutes ago that Hot Chip frontman Alexis Taylor walked onto the stage at Drumsheds with a blue Ikea bag in his hand, his way of paying homage to the building’s former identity as one of the country’s biggest homeware stores. For three years the north…",
    "tags": []
   },
   {
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-   "source": "BBC",
-   "time": "2026-12-20T09:37:08Z",
-   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "tags": []
-  },
-  {
-   "title": "BBQ was used to heat home, fire service says",
-   "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o",
-   "source": "BBC",
-   "time": "2026-12-20T07:40:58Z",
-   "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-   "tags": []
-  },
-  {
-   "title": "BBC should learn from Ballon d’Or and revamp Sports Personality",
-   "link": "https://www.cityam.com/bbc-should-learn-from-ballon-dor-and-revamp-sports-personality/",
+   "title": "Wimbledon £200m expansion plan gets major boost after court decision",
+   "link": "https://www.cityam.com/wimbledon-200m-expansion-plan-gets-major-boost-after-court-decision/",
    "source": "City AM",
-   "time": "2026-12-20T07:00:00Z",
-   "summary": "It’s been a good couple of months for Harry Kane; the first English Ballon d’Or winner for 25 years, and now voted BBC Sports Personality of the Year. These awards were once quite comparable. They were both created by national media outlets in the 1950s. The BBC devised SPOTY in…",
+   "time": "2026-12-21T12:44:03Z",
+   "summary": "The All England Club’s plans to expand Wimbledon received a major green light this week with the Court of Appeal ruling in the tennis tournament’s favour. In a judgment, the Court of Appeal ruled that City Hall’s Greater London Authority was within its rights to grand planning…",
    "tags": []
   },
   {
-   "title": "The food banks relieving Christmas anxiety",
-   "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
+   "title": "Kering chief backtracks on criticism of ‘depressed’ Gucci staff",
+   "link": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-21T12:35:20Z",
+   "summary": "Luca de Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash",
+   "tags": []
+  },
+  {
+   "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
+   "link": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-21T11:20:25Z",
+   "summary": "Member states unable to agree on local content and emissions rules",
+   "tags": []
+  },
+  {
+   "title": "South East Water shareholders exploring possible sale",
+   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo",
    "source": "BBC",
-   "time": "2026-12-20T06:47:12Z",
-   "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+   "time": "2026-12-21T10:50:14Z",
+   "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
    "tags": []
   },
   {
-   "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
-   "source": "Bloomberg",
-   "time": "2026-12-20T05:00:38Z",
-   "summary": "China will adopt a more proactive fiscal policy in 2027, China Central Television reported, citing senior official Han Wenxiu, who also said moderate price increases and orderly yuan appreciation would benefit the economy.",
-   "tags": []
-  },
-  {
-   "title": "National Theatre should try on Wall Street’s methods as well as its money",
-   "link": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
+   "title": "FirstFT: OpenAI’s credit challenges",
+   "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-20T05:00:11Z",
-   "summary": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
+   "time": "2026-12-21T10:40:09Z",
+   "summary": "Also in today’s newsletter: The new age of every nation for itself",
    "tags": []
   },
   {
-   "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
-   "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-20T05:00:11Z",
-   "summary": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
-   "tags": []
-  },
-  {
-   "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-   "link": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-20T05:00:11Z",
-   "summary": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
-   "tags": []
-  },
-  {
-   "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
-   "link": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-20T05:00:02Z",
-   "summary": "Labels win over Chinese consumers with local designs and lower prices",
-   "tags": []
-  },
-  {
-   "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-   "source": "Bloomberg",
-   "time": "2026-12-20T01:00:00Z",
-   "summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
-   "tags": []
-  },
-  {
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-   "source": "BBC",
-   "time": "2026-12-20T00:40:33Z",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "tags": []
-  },
-  {
-   "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-   "source": "Bloomberg",
-   "time": "2026-12-20T00:00:00Z",
-   "summary": "Efforts to boost Japan’s tiny listed options market could finally start paying off.",
-   "tags": []
-  },
-  {
-   "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
-   "source": "Bloomberg",
-   "time": "2026-12-19T21:00:00Z",
-   "summary": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
-   "tags": [
-    "interest-rates"
-   ]
-  },
-  {
-   "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-   "source": "Bloomberg",
-   "time": "2026-12-19T20:00:00Z",
-   "summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
-   "tags": []
-  },
-  {
-   "title": "Late Christmas shopping surge 'essential' says retail association",
-   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo",
-   "source": "BBC",
-   "time": "2026-12-19T09:01:46Z",
-   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-   "tags": []
-  },
-  {
-   "title": "Why the future of sports investment is minority stake transactions",
-   "link": "https://www.cityam.com/why-the-future-of-sports-investment-is-minority-stake-transactions/",
+   "title": "Formula 1 added 28 commercial partners in 2026 as fandom surge continued",
+   "link": "https://www.cityam.com/formula-1-added-28-commercial-partners-in-2026-as-fandom-surge-continued/",
    "source": "City AM",
-   "time": "2026-12-19T05:00:00Z",
-   "summary": "Are we entering a world of minority stake sport investment transactions after an era of full buy-outs, ask Simon Evers and Stephen Bowman. In 2022, a consortium including Clearlake Capital, Mark Walter and Todd Boehly acquired Chelsea FC from Roman Abramovich in a transaction…",
+   "time": "2026-12-21T10:32:59Z",
+   "summary": "Formula 1’s impressive growth continued in 2026 with over 7m fans going to Grands Prix across the season and 28 new commercial partners and products added to the sport’s wider portfolio. The six per cent increase in attendance came despite the cancellation of the Saudi Arabia…",
+   "tags": []
+  },
+  {
+   "title": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal",
+   "link": "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/",
+   "source": "City AM",
+   "time": "2026-12-21T09:55:44Z",
+   "summary": "The US Senate has unanimously passed export control legislation aimed at curbing China’s access to high-powered US chip-making technology in the wake of the Nvidia scandal. The bill, known as the Export Controls Modernisation Act, once signed into law, will give Congress powers…",
+   "tags": []
+  },
+  {
+   "title": "Controversial park homes fee could be scrapped",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo",
+   "source": "BBC",
+   "time": "2026-12-21T05:59:06Z",
+   "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+   "tags": []
+  },
+  {
+   "title": "Hundreds given free meals at Christmas event",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
+   "source": "BBC",
+   "time": "2026-12-21T05:49:49Z",
+   "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
    "tags": []
   }
  ],
@@ -213,13 +211,13 @@
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
-   "https://feeds.bloomberg.com/markets/news.rss": "ok: 18",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 2"
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 16"
   },
   "markets": {
    "ftse100": "ok: 257 points from yfinance ^FTSE",
    "sp500": "ok: 255 points from yfinance ^GSPC",
-   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
    "brent": "ok: 255 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"
   }
