@@ -1,43 +1,43 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T15:55:20Z",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T14:27:37Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-18",
-   "value": 10684.8,
-   "change": 88.5,
-   "change_pct": 0.84
+   "date": "2026-12-21",
+   "value": 10753.5,
+   "change": 68.7,
+   "change_pct": 0.64
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-18",
-   "value": 7301.33,
-   "change": 104.73,
-   "change_pct": 1.46
+   "date": "2026-12-21",
+   "value": 7349.16,
+   "change": 47.83,
+   "change_pct": 0.66
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-18",
-   "value": 1.2792,
-   "change": 0.0032,
-   "change_pct": 0.25
+   "date": "2026-12-21",
+   "value": 1.2783,
+   "change": -0.0009,
+   "change_pct": -0.07
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-18",
-   "value": 90.02,
-   "change": 0.36,
-   "change_pct": 0.4
+   "date": "2026-12-21",
+   "value": 90.61,
+   "change": 0.59,
+   "change_pct": 0.66
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,180 +45,180 @@
  },
  "headlines": [
   {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-   "source": "BBC",
-   "time": "2026-12-21T15:54:41Z",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "tags": []
-  },
-  {
-   "title": "UK and EU Agree Post-Brexit EV Deal Delaying Tariffs Again",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/uk-and-eu-agree-post-brexit-ev-deal-delaying-tariffs-again",
+   "title": "Paraguay Plans $2 Billion Global Bond Sale in Post-Crisis Test",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/paraguay-plans-2-billion-global-bond-sale-in-post-crisis-test",
    "source": "Bloomberg",
-   "time": "2026-12-21T15:37:08Z",
-   "summary": "The UK and European Union agreed to postpone post-Brexit tariffs on electric vehicles for a second time, providing relief to the region’s under-pressure carmakers.",
+   "time": "2026-12-22T14:19:16Z",
+   "summary": "Paraguay’s government is preparing to sell about $2 billion in global bonds within the next two months in its first major test of foreign investor appetite after a bank scandal brought down the president in November.",
    "tags": []
   },
   {
-   "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-   "source": "Bloomberg",
-   "time": "2026-12-21T15:30:52Z",
-   "summary": "Anthropic PBC shares fell sharply Monday, with the artificial intelligence lab retreating in its first session as a member of the Nasdaq 100 Index. The drop follows a six-day rally for the stock.",
-   "tags": []
-  },
-  {
-   "title": "EU and UK approve plan to delay EV tariffs",
-   "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-21T15:29:39Z",
-   "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
-   "tags": []
-  },
-  {
-   "title": "DJ Cedric Gervais on Opening Guest House Aspen",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/dj-cedric-gervais-on-opening-guest-house-aspen-video",
-   "source": "Bloomberg",
-   "time": "2026-12-21T15:26:35Z",
-   "summary": "Cedric Gervais, grammy-award winning producer & DJ and partner of Guest House Aspen, joined Bloomberg’s Romaine Bostick to discuss the debut of the fifth location of Guest House Aspen, how they picked that location and what they aim to do with the new lounge spot. (Source:…",
-   "tags": []
-  },
-  {
-   "title": "Saracens cite ‘technical issue’ amid Companies House strike-off threat",
-   "link": "https://www.cityam.com/saracens-cite-technical-issue-amid-companies-house-strike-off-threat/",
-   "source": "City AM",
-   "time": "2026-12-21T15:00:00Z",
-   "summary": "Saracens have insisted a “technical issue” is to blame for not filing a crucial financial document that could see the club struck off from their listing at Companies House. Saracens Limited, a subsidiary to Saracens Group Holdings Limited and which runs the eponymous Prem Rugby…",
-   "tags": []
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
    "source": "BBC",
-   "time": "2026-12-21T14:53:39Z",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "time": "2026-12-22T14:04:29Z",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "tags": []
   },
   {
-   "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
+   "title": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt",
    "source": "Bloomberg",
-   "time": "2026-12-21T14:48:17Z",
-   "summary": "Lori Calvasina, RBC Capital Markets head of US equity strategy, says the path for markets is higher in 2027, but the volatility will continue. She also talks about the outlook for AI, dealmaking and Federal Reserve monetary policy on \"Bloomberg Markets.\" (Source: Bloomberg)",
+   "time": "2026-12-22T14:02:33Z",
+   "summary": "Two more software firms have priced new US leveraged loans at higher rates than the debt they’re replacing, highlighting costlier maturity extensions for junk-rated borrowers.",
    "tags": []
   },
   {
-   "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+   "title": "The major changes Labour made to pensions in 2026",
+   "link": "https://www.cityam.com/the-major-changes-labour-made-to-pensions-in-2026/",
+   "source": "City AM",
+   "time": "2026-12-22T13:30:00Z",
+   "summary": "From a Westminster standoff to an overhaul of a polarising state benefit, Labour made sure 2026 was anything but a quiet year for the pensions industry. Financial advisers, wealth managers, pensioners and workers have all been sent reeling by the relentless wave of regulatory…",
+   "tags": []
+  },
+  {
+   "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+   "link": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-22T13:18:48Z",
+   "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
+   "tags": []
+  },
+  {
+   "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
    "source": "Bloomberg",
-   "time": "2026-12-21T14:39:22Z",
-   "summary": "USA Rare Earth Inc., a small company that the Trump administration picked for a big role in its drive to boost US production of critical minerals, has warned that it’s at risk of defaulting on the terms of $1.6 billion in government funding.",
+   "time": "2026-12-22T13:10:38Z",
+   "summary": "Wall Street investors are bracing for year-end pressures to push funding costs higher in coming days without significantly disrupting trading.",
    "tags": []
   },
   {
-   "title": "European gas prices tumble as mild weather eases fears of supply crunch",
-   "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-21T13:38:00Z",
-   "summary": "Natural gas futures have fallen by a third since late October",
+   "title": "More Australians Selling Homes at Loss as Property Prices Tumble",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/more-australians-selling-homes-at-loss-as-property-prices-tumble",
+   "source": "Bloomberg",
+   "time": "2026-12-22T13:01:00Z",
+   "summary": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments.",
    "tags": []
   },
   {
-   "title": "This is your last chance to visit iconic London venue Drumsheds",
-   "link": "https://www.cityam.com/this-is-your-last-chance-to-visit-iconic-london-venue-drumsheds/",
+   "title": "Biggest Year of Deals Since 2007 Lures Private Capital to Canada",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-year-of-deals-since-2007-lures-private-capital-to-canada",
+   "source": "Bloomberg",
+   "time": "2026-12-22T13:00:00Z",
+   "summary": "Canada is on track for its biggest year of dealmaking in nearly 20 years, and the momentum could extend into 2027 as pension funds and global asset managers join forces to buy assets being shed by companies and governments.",
+   "tags": []
+  },
+  {
+   "title": "What’s going on with The Shard’s Christmas lights this year?",
+   "link": "https://www.cityam.com/whats-going-on-with-the-shards-christmas-lights-this-year/",
    "source": "City AM",
-   "time": "2026-12-21T13:15:43Z",
-   "summary": "It doesn’t feel like five minutes ago that Hot Chip frontman Alexis Taylor walked onto the stage at Drumsheds with a blue Ikea bag in his hand, his way of paying homage to the building’s former identity as one of the country’s biggest homeware stores. For three years the north…",
+   "time": "2026-12-22T12:40:26Z",
+   "summary": "Have you been struck by The Shard's extra manic Christmas display this year? This is what's been lighting up the London skies.",
    "tags": []
   },
   {
-   "title": "Wimbledon £200m expansion plan gets major boost after court decision",
-   "link": "https://www.cityam.com/wimbledon-200m-expansion-plan-gets-major-boost-after-court-decision/",
+   "title": "Chip stocks fall on US export curbs",
+   "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-22T12:34:06Z",
+   "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "tags": []
+  },
+  {
+   "title": "Here’s how to maximise your annual leave in the UK in 2027",
+   "link": "https://www.cityam.com/heres-how-to-maximise-your-annual-leave-in-the-uk-2027/",
    "source": "City AM",
-   "time": "2026-12-21T12:44:03Z",
-   "summary": "The All England Club’s plans to expand Wimbledon received a major green light this week with the Court of Appeal ruling in the tennis tournament’s favour. In a judgment, the Court of Appeal ruled that City Hall’s Greater London Authority was within its rights to grand planning…",
+   "time": "2026-12-22T12:31:02Z",
+   "summary": "As workers burn through the last of their annual leave for 2026, conversation is turning towards strategic ways to maximise days off for the next working year. Skyscanner has crunched the numbers to reveal the best days to book off to ensure the longest periods of annual leave…",
    "tags": []
   },
   {
-   "title": "Kering chief backtracks on criticism of ‘depressed’ Gucci staff",
-   "link": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7?syn-25a6b1a6=1",
+   "title": "The genius of being human",
+   "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-21T12:35:20Z",
-   "summary": "Luca de Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash",
+   "time": "2026-12-22T12:13:57Z",
+   "summary": "AI can outcompute us, but it cannot match our moral wisdom",
    "tags": []
   },
   {
-   "title": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
-   "link": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-21T11:20:25Z",
-   "summary": "Member states unable to agree on local content and emissions rules",
+   "title": "Heathrow and WPP chair Jansen takes on major new sport executive role",
+   "link": "https://www.cityam.com/heathrow-and-wpp-chair-jansen-takes-on-major-new-sport-executive-role/",
+   "source": "City AM",
+   "time": "2026-12-22T12:01:41Z",
+   "summary": "Philip Jansen, the Heathrow Airport bigwig, has been appointed independent chairman of the British and Irish Lions rugby team. The Brit, who was formerly chief executive of BT and Worldpay, is also chair of both advertising firm WPP and global payments giant Xplor Technologies,…",
    "tags": []
   },
   {
-   "title": "South East Water shareholders exploring possible sale",
-   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo",
+   "title": "Roblox sued for 'empty promises' over child safety",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
    "source": "BBC",
-   "time": "2026-12-21T10:50:14Z",
-   "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+   "time": "2026-12-22T11:56:42Z",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
    "tags": []
   },
   {
-   "title": "FirstFT: OpenAI’s credit challenges",
-   "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+   "title": "Gucci staff vent anger over Demna’s Los Angeles move",
+   "link": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-21T10:40:09Z",
-   "summary": "Also in today’s newsletter: The new age of every nation for itself",
+   "time": "2026-12-22T11:44:16Z",
+   "summary": "Employees hit out at creative director’s expensive relocation as struggling Italian fashion house slashes costs at home",
    "tags": []
   },
   {
-   "title": "Formula 1 added 28 commercial partners in 2026 as fandom surge continued",
-   "link": "https://www.cityam.com/formula-1-added-28-commercial-partners-in-2026-as-fandom-surge-continued/",
+   "title": "SAP targets French AI start-up in biggest deal for 8 years",
+   "link": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-22T11:26:30Z",
+   "summary": "Proposed acquisition of Pigment comes as German software giant works to defend its central role in clients’ operations",
+   "tags": []
+  },
+  {
+   "title": "Could a Premier League club use a Prem Rugby club to bypass financial constraints?",
+   "link": "https://www.cityam.com/could-a-premier-league-club-use-a-prem-rugby-club-to-bypass-financial-constraints/",
    "source": "City AM",
-   "time": "2026-12-21T10:32:59Z",
-   "summary": "Formula 1’s impressive growth continued in 2026 with over 7m fans going to Grands Prix across the season and 28 new commercial partners and products added to the sport’s wider portfolio. The six per cent increase in attendance came despite the cancellation of the Saudi Arabia…",
+   "time": "2026-12-22T11:00:00Z",
+   "summary": "It is “conceivable” but “muddy” for a multi-sport organisation to use a Premier League club to load debt onto a Prem Rugby side, lawyers have said. The number of multi-sport organisations have surged in recent years, with multi-club models being expanded beyond one single sport.…",
    "tags": []
   },
   {
-   "title": "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal",
-   "link": "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/",
-   "source": "City AM",
-   "time": "2026-12-21T09:55:44Z",
-   "summary": "The US Senate has unanimously passed export control legislation aimed at curbing China’s access to high-powered US chip-making technology in the wake of the Nvidia scandal. The bill, known as the Export Controls Modernisation Act, once signed into law, will give Congress powers…",
-   "tags": []
-  },
-  {
-   "title": "Controversial park homes fee could be scrapped",
-   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo",
+   "title": "UK government borrows less than expected in November",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
    "source": "BBC",
-   "time": "2026-12-21T05:59:06Z",
-   "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+   "time": "2026-12-22T10:32:49Z",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
    "tags": []
   },
   {
-   "title": "Hundreds given free meals at Christmas event",
-   "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
    "source": "BBC",
-   "time": "2026-12-21T05:49:49Z",
-   "summary": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+   "time": "2026-12-22T10:12:07Z",
+   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "tags": []
+  },
+  {
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
+   "source": "BBC",
+   "time": "2026-12-22T07:28:17Z",
+   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 49",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 50",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 16"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
   },
   "markets": {
-   "ftse100": "ok: 257 points from yfinance ^FTSE",
-   "sp500": "ok: 255 points from yfinance ^GSPC",
-   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
-   "brent": "ok: 255 points from yfinance BZ=F",
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"
   }
  }
