@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T14:27:37Z",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T14:10:33Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -21,23 +21,23 @@
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-21",
-   "value": 1.2783,
-   "change": -0.0009,
-   "change_pct": -0.07
+   "date": "2026-12-22",
+   "value": 1.2778,
+   "change": -0.0005,
+   "change_pct": -0.04
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-21",
-   "value": 90.61,
-   "change": 0.59,
-   "change_pct": 0.66
+   "date": "2026-12-22",
+   "value": 93.9,
+   "change": 3.29,
+   "change_pct": 3.63
   },
   "bank_rate": {
    "name": "Bank Rate",
    "unit": "%",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "value": 4.0,
    "change": 0.0,
    "change_pct": 0.0
@@ -45,163 +45,163 @@
  },
  "headlines": [
   {
-   "title": "Paraguay Plans $2 Billion Global Bond Sale in Post-Crisis Test",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/paraguay-plans-2-billion-global-bond-sale-in-post-crisis-test",
-   "source": "Bloomberg",
-   "time": "2026-12-22T14:19:16Z",
-   "summary": "Paraguay’s government is preparing to sell about $2 billion in global bonds within the next two months in its first major test of foreign investor appetite after a bank scandal brought down the president in November.",
-   "tags": []
-  },
-  {
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "source": "BBC",
-   "time": "2026-12-22T14:04:29Z",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "tags": []
-  },
-  {
-   "title": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt",
-   "source": "Bloomberg",
-   "time": "2026-12-22T14:02:33Z",
-   "summary": "Two more software firms have priced new US leveraged loans at higher rates than the debt they’re replacing, highlighting costlier maturity extensions for junk-rated borrowers.",
-   "tags": []
-  },
-  {
-   "title": "The major changes Labour made to pensions in 2026",
-   "link": "https://www.cityam.com/the-major-changes-labour-made-to-pensions-in-2026/",
+   "title": "Cyberattack on Fidelity breaches customer data as hacking epidemic deepens",
+   "link": "https://www.cityam.com/cyberattack-on-fidelity-breaches-customer-data-as-hacking-epidemic-deepens/",
    "source": "City AM",
-   "time": "2026-12-22T13:30:00Z",
-   "summary": "From a Westminster standoff to an overhaul of a polarising state benefit, Labour made sure 2026 was anything but a quiet year for the pensions industry. Financial advisers, wealth managers, pensioners and workers have all been sent reeling by the relentless wave of regulatory…",
+   "time": "2026-12-23T13:43:57Z",
+   "summary": "Pension provider Fidelity International has become the latest big-name City firm to fall victim to the wave of AI-powered cybercrime sweeping the UK. Customer data was taken in the raid, the company confirmed, including names, email addresses and dates of birth. Postcodes were…",
    "tags": []
   },
   {
-   "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
-   "link": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-22T13:18:48Z",
-   "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
-   "tags": []
-  },
-  {
-   "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
+   "title": "Abu Dhabi’s IRH to Invest $1.25 Billion in Essar Energy Business",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-energy-business",
    "source": "Bloomberg",
-   "time": "2026-12-22T13:10:38Z",
-   "summary": "Wall Street investors are bracing for year-end pressures to push funding costs higher in coming days without significantly disrupting trading.",
+   "time": "2026-12-23T13:41:37Z",
+   "summary": "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group’s energy businesses, which include the UK’s Stanlow oil refinery.",
    "tags": []
   },
   {
-   "title": "More Australians Selling Homes at Loss as Property Prices Tumble",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/more-australians-selling-homes-at-loss-as-property-prices-tumble",
+   "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
    "source": "Bloomberg",
-   "time": "2026-12-22T13:01:00Z",
-   "summary": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments.",
+   "time": "2026-12-23T13:32:15Z",
+   "summary": "US consumer spending picked up in November and a gauge of underlying inflation cooled, suggesting a solid holiday shopping season helped the economy maintain momentum into the final weeks of the year.",
    "tags": []
   },
   {
-   "title": "Biggest Year of Deals Since 2007 Lures Private Capital to Canada",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-year-of-deals-since-2007-lures-private-capital-to-canada",
+   "title": "Altria, Japan Tobacco Offer £30 Billion in ‘Final’ Imperial Bid",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
    "source": "Bloomberg",
-   "time": "2026-12-22T13:00:00Z",
-   "summary": "Canada is on track for its biggest year of dealmaking in nearly 20 years, and the momentum could extend into 2027 as pension funds and global asset managers join forces to buy assets being shed by companies and governments.",
+   "time": "2026-12-23T13:31:43Z",
+   "summary": "Altria Group Inc. and Japan Tobacco Inc. made a final offer of £30 billion ($38.3 billion) to buy British tobacco company Imperial Brands Plc in what could be the biggest deal in the industry for a decade.",
    "tags": []
   },
   {
-   "title": "What’s going on with The Shard’s Christmas lights this year?",
-   "link": "https://www.cityam.com/whats-going-on-with-the-shards-christmas-lights-this-year/",
-   "source": "City AM",
-   "time": "2026-12-22T12:40:26Z",
-   "summary": "Have you been struck by The Shard's extra manic Christmas display this year? This is what's been lighting up the London skies.",
+   "title": "Canada Economy Tracking Decline After October Expansion",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/canada-economy-tracking-decline-after-october-expansion",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:30:01Z",
+   "summary": "The Canadian economy is on track to decline by 0.1% in November, following 0.2% growth the previous month driven by mining, quarrying and oil and gas extraction.",
    "tags": []
   },
   {
-   "title": "Chip stocks fall on US export curbs",
-   "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+   "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:22:28Z",
+   "summary": "US equity futures edged higher on Wednesday, as shares in Nvidia Corp. and other chipmakers steadied from the previous day’s losses and traders awaited a key inflation print.",
+   "tags": []
+  },
+  {
+   "title": "The art of being the right kind of horrible boss",
+   "link": "https://www.ft.com/content/bd5849a1-5339-449a-9f50-1ee3e31c20b0?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-22T12:34:06Z",
-   "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "time": "2026-12-23T13:19:57Z",
+   "summary": "Bluntness can be a virtue, but only when delivered with civility",
    "tags": []
   },
   {
-   "title": "Here’s how to maximise your annual leave in the UK in 2027",
-   "link": "https://www.cityam.com/heres-how-to-maximise-your-annual-leave-in-the-uk-2027/",
+   "title": "Manchester United £2bn new stadium may need to ditch tent structure",
+   "link": "https://www.cityam.com/manchester-uniteds-2bn-new-stadium-may-need-to-ditch-tent-structure/",
    "source": "City AM",
-   "time": "2026-12-22T12:31:02Z",
-   "summary": "As workers burn through the last of their annual leave for 2026, conversation is turning towards strategic ways to maximise days off for the next working year. Skyscanner has crunched the numbers to reveal the best days to book off to ensure the longest periods of annual leave…",
+   "time": "2026-12-23T13:00:00Z",
+   "summary": "Plans to build a circus tent structure above a new Old Trafford home for Manchester United took a blow this week amid reports that a local airport could veto plans for the towers. The £2bn stadium, which would see Old Trafford demolished and a new 100,000-capacity structure…",
    "tags": []
   },
   {
-   "title": "The genius of being human",
-   "link": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-22T12:13:57Z",
-   "summary": "AI can outcompute us, but it cannot match our moral wisdom",
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "source": "BBC",
+   "time": "2026-12-23T12:36:17Z",
+   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
    "tags": []
   },
   {
-   "title": "Heathrow and WPP chair Jansen takes on major new sport executive role",
-   "link": "https://www.cityam.com/heathrow-and-wpp-chair-jansen-takes-on-major-new-sport-executive-role/",
+   "title": "Navigating India’s post-deal roadblocks on Scotch whisky",
+   "link": "https://www.cityam.com/navigating-indias-post-deal-roadblocks-on-scotch-whisky/",
    "source": "City AM",
-   "time": "2026-12-22T12:01:41Z",
-   "summary": "Philip Jansen, the Heathrow Airport bigwig, has been appointed independent chairman of the British and Irish Lions rugby team. The Brit, who was formerly chief executive of BT and Worldpay, is also chair of both advertising firm WPP and global payments giant Xplor Technologies,…",
+   "time": "2026-12-23T12:07:38Z",
+   "summary": "After the long-awaited trade deal with India took effect this July, halving import tariffs on Scotch, it hasn’t been plain sailing. The Indian authorities had a few tricks up their sleeve to frustrate the industry. Doubtless there’ll be more to come, reports Tom Bruce-Gardyne.…",
    "tags": []
   },
   {
-   "title": "Roblox sued for 'empty promises' over child safety",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-   "source": "BBC",
-   "time": "2026-12-22T11:56:42Z",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "tags": []
-  },
-  {
-   "title": "Gucci staff vent anger over Demna’s Los Angeles move",
-   "link": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
+   "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+   "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-22T11:44:16Z",
-   "summary": "Employees hit out at creative director’s expensive relocation as struggling Italian fashion house slashes costs at home",
+   "time": "2026-12-23T12:00:07Z",
+   "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
    "tags": []
   },
   {
-   "title": "SAP targets French AI start-up in biggest deal for 8 years",
-   "link": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-22T11:26:30Z",
-   "summary": "Proposed acquisition of Pigment comes as German software giant works to defend its central role in clients’ operations",
-   "tags": []
-  },
-  {
-   "title": "Could a Premier League club use a Prem Rugby club to bypass financial constraints?",
-   "link": "https://www.cityam.com/could-a-premier-league-club-use-a-prem-rugby-club-to-bypass-financial-constraints/",
+   "title": "Why we should be working harder than ever at Christmas",
+   "link": "https://www.cityam.com/why-we-should-be-working-harder-than-ever-at-christmas/",
    "source": "City AM",
-   "time": "2026-12-22T11:00:00Z",
-   "summary": "It is “conceivable” but “muddy” for a multi-sport organisation to use a Premier League club to load debt onto a Prem Rugby side, lawyers have said. The number of multi-sport organisations have surged in recent years, with multi-club models being expanded beyond one single sport.…",
+   "time": "2026-12-23T11:51:34Z",
+   "summary": "It’s 10.42AM on 23 December, and I’m writing this while overlooking the seas of empty desks in the offices that surround City AM Towers. Desks are littered with wine bottles and the sad remnants of the Christmas party. Like the rest of the world, most of the other offices in my…",
    "tags": []
   },
   {
-   "title": "UK government borrows less than expected in November",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
-   "source": "BBC",
-   "time": "2026-12-22T10:32:49Z",
-   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "title": "The ‘insane’ rules holding back Aston Villa’s rise",
+   "link": "https://www.ft.com/content/e6b6a5c3-5e9d-4ac0-b242-a747df3b9c3e?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T11:00:02Z",
+   "summary": "Financial regulations are enshrining power of rivals that the club regularly outshines on the pitch, say executives",
    "tags": []
   },
   {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
-   "source": "BBC",
-   "time": "2026-12-22T10:12:07Z",
-   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+   "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T11:00:02Z",
+   "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
    "tags": []
   },
   {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
    "source": "BBC",
-   "time": "2026-12-22T07:28:17Z",
-   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "time": "2026-12-23T10:39:00Z",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "tags": []
+  },
+  {
+   "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+   "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T10:38:42Z",
+   "summary": "Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026",
+   "tags": []
+  },
+  {
+   "title": "Grand National most bet on sport event in 2026, smashing World Cup wagers",
+   "link": "https://www.cityam.com/grand-national-most-bet-on-sport-event-in-2026-smashing-world-cup-wagers/",
+   "source": "City AM",
+   "time": "2026-12-23T10:31:00Z",
+   "summary": "The Grand National was yet again the largest global betting event, receiving twice as many wagers as the 2026 Fifa World Cup final. The Aintree showpiece beat the Super Bowl – between Seattle Seahawks and New England Patriots – and World Cup final – between Argentina and Spain –…",
+   "tags": []
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "source": "BBC",
+   "time": "2026-12-23T09:57:01Z",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "tags": []
+  },
+  {
+   "title": "Cost of living squeeze hitting foodbank donations",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
+   "source": "BBC",
+   "time": "2026-12-23T06:09:08Z",
+   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "tags": []
+  },
+  {
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+   "source": "BBC",
+   "time": "2026-12-23T03:03:02Z",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
    "tags": []
   }
  ],
@@ -215,8 +215,8 @@
    "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
   },
   "markets": {
-   "ftse100": "ok: 258 points from yfinance ^FTSE",
-   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
    "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
    "brent": "ok: 256 points from yfinance BZ=F",
    "bank_rate": "ok: 4 change points"

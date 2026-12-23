@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T14:10:33Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-21",
+   "value": 10753.5,
+   "change": 68.7,
+   "change_pct": 0.64
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-21",
+   "value": 7349.16,
+   "change": 47.83,
+   "change_pct": 0.66
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-22",
+   "value": 1.2778,
+   "change": -0.0005,
+   "change_pct": -0.04
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-22",
+   "value": 93.9,
+   "change": 3.29,
+   "change_pct": 3.63
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-22",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Cyberattack on Fidelity breaches customer data as hacking epidemic deepens",
+   "link": "https://www.cityam.com/cyberattack-on-fidelity-breaches-customer-data-as-hacking-epidemic-deepens/",
+   "source": "City AM",
+   "time": "2026-12-23T13:43:57Z",
+   "summary": "Pension provider Fidelity International has become the latest big-name City firm to fall victim to the wave of AI-powered cybercrime sweeping the UK. Customer data was taken in the raid, the company confirmed, including names, email addresses and dates of birth. Postcodes were…",
+   "tags": []
+  },
+  {
+   "title": "Abu Dhabi’s IRH to Invest $1.25 Billion in Essar Energy Business",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-energy-business",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:41:37Z",
+   "summary": "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group’s energy businesses, which include the UK’s Stanlow oil refinery.",
+   "tags": []
+  },
+  {
+   "title": "US Consumer Spending Picks Up as Key Inflation Gauge Slows",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:32:15Z",
+   "summary": "US consumer spending picked up in November and a gauge of underlying inflation cooled, suggesting a solid holiday shopping season helped the economy maintain momentum into the final weeks of the year.",
+   "tags": []
+  },
+  {
+   "title": "Altria, Japan Tobacco Offer £30 Billion in ‘Final’ Imperial Bid",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:31:43Z",
+   "summary": "Altria Group Inc. and Japan Tobacco Inc. made a final offer of £30 billion ($38.3 billion) to buy British tobacco company Imperial Brands Plc in what could be the biggest deal in the industry for a decade.",
+   "tags": []
+  },
+  {
+   "title": "Canada Economy Tracking Decline After October Expansion",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/canada-economy-tracking-decline-after-october-expansion",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:30:01Z",
+   "summary": "The Canadian economy is on track to decline by 0.1% in November, following 0.2% growth the previous month driven by mining, quarrying and oil and gas extraction.",
+   "tags": []
+  },
+  {
+   "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+   "source": "Bloomberg",
+   "time": "2026-12-23T13:22:28Z",
+   "summary": "US equity futures edged higher on Wednesday, as shares in Nvidia Corp. and other chipmakers steadied from the previous day’s losses and traders awaited a key inflation print.",
+   "tags": []
+  },
+  {
+   "title": "The art of being the right kind of horrible boss",
+   "link": "https://www.ft.com/content/bd5849a1-5339-449a-9f50-1ee3e31c20b0?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T13:19:57Z",
+   "summary": "Bluntness can be a virtue, but only when delivered with civility",
+   "tags": []
+  },
+  {
+   "title": "Manchester United £2bn new stadium may need to ditch tent structure",
+   "link": "https://www.cityam.com/manchester-uniteds-2bn-new-stadium-may-need-to-ditch-tent-structure/",
+   "source": "City AM",
+   "time": "2026-12-23T13:00:00Z",
+   "summary": "Plans to build a circus tent structure above a new Old Trafford home for Manchester United took a blow this week amid reports that a local airport could veto plans for the towers. The £2bn stadium, which would see Old Trafford demolished and a new 100,000-capacity structure…",
+   "tags": []
+  },
+  {
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "source": "BBC",
+   "time": "2026-12-23T12:36:17Z",
+   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+   "tags": []
+  },
+  {
+   "title": "Navigating India’s post-deal roadblocks on Scotch whisky",
+   "link": "https://www.cityam.com/navigating-indias-post-deal-roadblocks-on-scotch-whisky/",
+   "source": "City AM",
+   "time": "2026-12-23T12:07:38Z",
+   "summary": "After the long-awaited trade deal with India took effect this July, halving import tariffs on Scotch, it hasn’t been plain sailing. The Indian authorities had a few tricks up their sleeve to frustrate the industry. Doubtless there’ll be more to come, reports Tom Bruce-Gardyne.…",
+   "tags": []
+  },
+  {
+   "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+   "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T12:00:07Z",
+   "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+   "tags": []
+  },
+  {
+   "title": "Why we should be working harder than ever at Christmas",
+   "link": "https://www.cityam.com/why-we-should-be-working-harder-than-ever-at-christmas/",
+   "source": "City AM",
+   "time": "2026-12-23T11:51:34Z",
+   "summary": "It’s 10.42AM on 23 December, and I’m writing this while overlooking the seas of empty desks in the offices that surround City AM Towers. Desks are littered with wine bottles and the sad remnants of the Christmas party. Like the rest of the world, most of the other offices in my…",
+   "tags": []
+  },
+  {
+   "title": "The ‘insane’ rules holding back Aston Villa’s rise",
+   "link": "https://www.ft.com/content/e6b6a5c3-5e9d-4ac0-b242-a747df3b9c3e?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T11:00:02Z",
+   "summary": "Financial regulations are enshrining power of rivals that the club regularly outshines on the pitch, say executives",
+   "tags": []
+  },
+  {
+   "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+   "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T11:00:02Z",
+   "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+   "tags": []
+  },
+  {
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+   "source": "BBC",
+   "time": "2026-12-23T10:39:00Z",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "tags": []
+  },
+  {
+   "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+   "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-23T10:38:42Z",
+   "summary": "Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026",
+   "tags": []
+  },
+  {
+   "title": "Grand National most bet on sport event in 2026, smashing World Cup wagers",
+   "link": "https://www.cityam.com/grand-national-most-bet-on-sport-event-in-2026-smashing-world-cup-wagers/",
+   "source": "City AM",
+   "time": "2026-12-23T10:31:00Z",
+   "summary": "The Grand National was yet again the largest global betting event, receiving twice as many wagers as the 2026 Fifa World Cup final. The Aintree showpiece beat the Super Bowl – between Seattle Seahawks and New England Patriots – and World Cup final – between Argentina and Spain –…",
+   "tags": []
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+   "source": "BBC",
+   "time": "2026-12-23T09:57:01Z",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "tags": []
+  },
+  {
+   "title": "Cost of living squeeze hitting foodbank donations",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
+   "source": "BBC",
+   "time": "2026-12-23T06:09:08Z",
+   "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "tags": []
+  },
+  {
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+   "source": "BBC",
+   "time": "2026-12-23T03:03:02Z",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 50",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 20"
+  },
+  "markets": {
+   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
