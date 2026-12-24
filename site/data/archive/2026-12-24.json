@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T14:12:02Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-23",
+   "value": 10907.4,
+   "change": 105.1,
+   "change_pct": 0.97
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-23",
+   "value": 7378.44,
+   "change": 60.37,
+   "change_pct": 0.82
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-23",
+   "value": 1.2798,
+   "change": 0.002,
+   "change_pct": 0.16
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-23",
+   "value": 90.65,
+   "change": -3.25,
+   "change_pct": -3.46
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-23",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
+   "source": "Bloomberg",
+   "time": "2026-12-24T14:00:32Z",
+   "summary": "What’s the best way to get a stain out of a shirt? Is it really seltzer water? Zachary Pozniak, Vice President of operations of Jeeves New York, a professional dry cleaner, debunks a common household remedy for stains (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Giant airship company goes into administration",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+   "source": "BBC",
+   "time": "2026-12-24T13:34:28Z",
+   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "tags": []
+  },
+  {
+   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+   "source": "Bloomberg",
+   "time": "2026-12-24T13:23:26Z",
+   "summary": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to…",
+   "tags": []
+  },
+  {
+   "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+   "source": "Bloomberg",
+   "time": "2026-12-24T13:04:22Z",
+   "summary": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
+   "tags": []
+  },
+  {
+   "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
+   "source": "Bloomberg",
+   "time": "2026-12-24T13:03:23Z",
+   "summary": "China agreed to extend a trade truce with the US, steadying ties for now even as its stern warnings over chip controls leave open the risk of a renewed showdown. Imperial Brands says it's inclined to agree to a £30 billion takeover by rivals Altria and Japan Tobacco, in what…",
+   "tags": []
+  },
+  {
+   "title": "Embattled asset managers notch up record dealmaking streak",
+   "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-24T13:00:08Z",
+   "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
+   "tags": []
+  },
+  {
+   "title": "London’s legal poaching slows in sign of market peak",
+   "link": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-24T13:00:07Z",
+   "summary": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
+   "tags": []
+  },
+  {
+   "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
+   "source": "Bloomberg",
+   "time": "2026-12-24T13:00:00Z",
+   "summary": "The recession signal that’s flaring in one of the riskiest corners of the US corporate-bond market is likely sending a false alarm on the economy, say analysts at firms including Boston Consulting Group.",
+   "tags": []
+  },
+  {
+   "title": "Poundland bidder Xyra joins race for Poundstretcher",
+   "link": "https://www.cityam.com/poundland-bidder-xyra-joins-race-for-poundstretcher/",
+   "source": "City AM",
+   "time": "2026-12-24T12:49:08Z",
+   "summary": "Former Poundland suitor Xyra Group has entered the race to buy Poundstretcher, City AM can reveal, as its US owner eyes a rush sale of the discount retailer. Xyra, a little-known investment firm, has submitted a bid to buy the entirety of Poundstretcher from current owners…",
+   "tags": []
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+   "source": "BBC",
+   "time": "2026-12-24T12:32:00Z",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "tags": []
+  },
+  {
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+   "source": "BBC",
+   "time": "2026-12-24T11:59:46Z",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "tags": []
+  },
+  {
+   "title": "Mary Berry reveals her secrets for a perfect Christmas dinner",
+   "link": "https://www.cityam.com/mary-berry-reveals-her-secrets-for-a-perfect-christmas-dinner/",
+   "source": "City AM",
+   "time": "2026-12-24T11:27:19Z",
+   "summary": "Television cook and all-round culinary legend Mary Berry has revealed her secrets for making the perfect Christmas dinner, ideal in case you’re in need of any tips of tricks ahead of tomorrow’s big day. Let your guests help by bringing dessert, don’t bother with starters, and…",
+   "tags": []
+  },
+  {
+   "title": "Jeremy Clarkson’s Hawkstone doubles profit",
+   "link": "https://www.cityam.com/jeremy-clarksons-hawkstone-doubles-profit/",
+   "source": "City AM",
+   "time": "2026-12-24T11:09:19Z",
+   "summary": "Jeremy Clarkson’s Hawkstone brewery more-than doubled its profit last year, as the celebrity farmer eyes further expansion of his brewing empire. Pre-tax profit at Cotswold Brewing Company, which trades as Hawkstone, soared from £1m to £2.5m in the year to the end of March.…",
+   "tags": []
+  },
+  {
+   "title": "Buying a castle — the ultimate ‘Irish dream’",
+   "link": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-24T10:59:47Z",
+   "summary": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+   "tags": []
+  },
+  {
+   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+   "source": "BBC",
+   "time": "2026-12-24T10:01:04Z",
+   "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "tags": []
+  },
+  {
+   "title": "Seller revolt threatens turnaround at Not On The High Street",
+   "link": "https://www.cityam.com/seller-revolt-threatens-turnaround-at-not-on-the-high-street/",
+   "source": "City AM",
+   "time": "2026-12-24T08:38:48Z",
+   "summary": "Sellers are quitting e-commerce platform Not On The High Street in a row over new payment terms, threatening a turnaround that had been bolstered by the arrival of a Dragons’ Den star. Not On The High Street, which is undergoing an ambitious plan to reverse its fortunes, has…",
+   "tags": []
+  },
+  {
+   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo",
+   "source": "BBC",
+   "time": "2026-12-24T07:51:44Z",
+   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+   "tags": []
+  },
+  {
+   "title": "Imperial to back sweetened £30bn Altria and Japan Tobacco offer",
+   "link": "https://www.cityam.com/imperial-to-accept-sweetened-30bn-altria-and-japan-tobacco-offer/",
+   "source": "City AM",
+   "time": "2026-12-24T07:24:21Z",
+   "summary": "Imperial Brands is poised to accept a £30bn offer from Japan Tobacco and Marlboro-maker Altria, in a deal that will send the cigarette giant into foreign ownership for the first time in its 126-year history. The owner of Rizla rolling papers and Golden Virgina said it was…",
+   "tags": []
+  },
+  {
+   "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+   "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-24T07:17:24Z",
+   "summary": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
+   "tags": []
+  },
+  {
+   "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+   "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-24T06:07:06Z",
+   "summary": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 50",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 19"
+  },
+  "markets": {
+   "ftse100": "ok: 258 points from yfinance ^FTSE",
+   "sp500": "ok: 256 points from yfinance ^GSPC",
+   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
+   "brent": "ok: 256 points from yfinance BZ=F",
+   "bank_rate": "ok: 4 change points"
+  }
+ }
+}
