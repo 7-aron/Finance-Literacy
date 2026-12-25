@@ -1,38 +1,38 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T14:12:02Z",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T14:09:27Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-23",
-   "value": 10907.4,
-   "change": 105.1,
-   "change_pct": 0.97
+   "date": "2026-12-24",
+   "value": 10938.0,
+   "change": 30.6,
+   "change_pct": 0.28
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-23",
-   "value": 7378.44,
-   "change": 60.37,
-   "change_pct": 0.82
+   "date": "2026-12-24",
+   "value": 7430.93,
+   "change": 52.49,
+   "change_pct": 0.71
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-23",
-   "value": 1.2798,
-   "change": 0.002,
-   "change_pct": 0.16
+   "date": "2026-12-24",
+   "value": 1.275,
+   "change": -0.0048,
+   "change_pct": -0.38
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-23",
-   "value": 90.65,
-   "change": -3.25,
-   "change_pct": -3.46
+   "date": "2026-12-24",
+   "value": 90.8,
+   "change": 0.15,
+   "change_pct": 0.17
   },
   "bank_rate": {
    "name": "Bank Rate",
@@ -45,163 +45,165 @@
  },
  "headlines": [
   {
-   "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
+   "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
    "source": "Bloomberg",
-   "time": "2026-12-24T14:00:32Z",
-   "summary": "What’s the best way to get a stain out of a shirt? Is it really seltzer water? Zachary Pozniak, Vice President of operations of Jeeves New York, a professional dry cleaner, debunks a common household remedy for stains (Source: Bloomberg)",
+   "time": "2026-12-25T11:10:06Z",
+   "summary": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss…",
    "tags": []
   },
   {
-   "title": "Giant airship company goes into administration",
-   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+   "source": "Bloomberg",
+   "time": "2026-12-25T11:06:16Z",
+   "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
+   "tags": [
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+   "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-25T11:00:08Z",
+   "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+   "tags": []
+  },
+  {
+   "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+   "source": "Bloomberg",
+   "time": "2026-12-25T10:41:03Z",
+   "summary": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+   "source": "Bloomberg",
+   "time": "2026-12-25T10:26:54Z",
+   "summary": "How is McDonald’s restaurant decor “brilliantly designed for fast food”? On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everything from color choices to furniture…",
+   "tags": []
+  },
+  {
+   "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+   "source": "Bloomberg",
+   "time": "2026-12-25T09:00:27Z",
+   "summary": "A conversation with the founder of Union Square Hospitality Group.",
+   "tags": []
+  },
+  {
+   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
    "source": "BBC",
-   "time": "2026-12-24T13:34:28Z",
-   "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "time": "2026-12-25T08:19:46Z",
+   "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
    "tags": []
   },
   {
-   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-   "source": "Bloomberg",
-   "time": "2026-12-24T13:23:26Z",
-   "summary": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to…",
+   "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
+   "source": "BBC",
+   "time": "2026-12-25T07:52:16Z",
+   "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
    "tags": []
   },
   {
-   "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-   "source": "Bloomberg",
-   "time": "2026-12-24T13:04:22Z",
-   "summary": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-   "tags": []
-  },
-  {
-   "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
-   "source": "Bloomberg",
-   "time": "2026-12-24T13:03:23Z",
-   "summary": "China agreed to extend a trade truce with the US, steadying ties for now even as its stern warnings over chip controls leave open the risk of a renewed showdown. Imperial Brands says it's inclined to agree to a £30 billion takeover by rivals Altria and Japan Tobacco, in what…",
-   "tags": []
-  },
-  {
-   "title": "Embattled asset managers notch up record dealmaking streak",
-   "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-24T13:00:08Z",
-   "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
-   "tags": []
-  },
-  {
-   "title": "London’s legal poaching slows in sign of market peak",
-   "link": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-24T13:00:07Z",
-   "summary": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
-   "tags": []
-  },
-  {
-   "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-   "source": "Bloomberg",
-   "time": "2026-12-24T13:00:00Z",
-   "summary": "The recession signal that’s flaring in one of the riskiest corners of the US corporate-bond market is likely sending a false alarm on the economy, say analysts at firms including Boston Consulting Group.",
-   "tags": []
-  },
-  {
-   "title": "Poundland bidder Xyra joins race for Poundstretcher",
-   "link": "https://www.cityam.com/poundland-bidder-xyra-joins-race-for-poundstretcher/",
+   "title": "Consulting outlook 2027: Rising AI demand, a return to client offices, and a peak for PE-backed spin-outs",
+   "link": "https://www.cityam.com/consulting-outlook-2027-rising-ai-demand-a-return-to-client-offices-and-a-peak-for-pe-backed-spin-outs/",
    "source": "City AM",
-   "time": "2026-12-24T12:49:08Z",
-   "summary": "Former Poundland suitor Xyra Group has entered the race to buy Poundstretcher, City AM can reveal, as its US owner eyes a rush sale of the discount retailer. Xyra, a little-known investment firm, has submitted a bid to buy the entirety of Poundstretcher from current owners…",
+   "time": "2026-12-25T06:30:00Z",
+   "summary": "For the UK’s consulting sector, 2026 has been nothing short of a whirlwind. Firms have scrambled to keep up with changes caused by AI, growing-and-heated competition from the challenger market, while the traditional consultancy business model itself began to be uprooted. All…",
+   "tags": []
+  },
+  {
+   "title": "I’m a food writer. Here’s why I’ll always defend Sexy Fish",
+   "link": "https://www.cityam.com/im-a-food-writer-heres-why-ill-always-defend-sexy-fish/",
+   "source": "City AM",
+   "time": "2026-12-25T06:11:00Z",
+   "summary": "My Sexy Fishmas experience began not with a warm welcome, but a rather brisk telling-off for wearing a baseball cap. I suppose if you’re going to be reprimanded for wearing headwear then Mayfair is the place to receive the scolding. Mention Sexy Fish to the food cognoscenti and…",
+   "tags": []
+  },
+  {
+   "title": "Wine investors toast gains after three years in the red",
+   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-25T05:00:18Z",
+   "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+   "tags": []
+  },
+  {
+   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-25T05:00:18Z",
+   "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+   "tags": []
+  },
+  {
+   "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+   "link": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-25T05:00:18Z",
+   "summary": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
+   "tags": []
+  },
+  {
+   "title": "Small businesses fuel rise in AI slop on the high street",
+   "link": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-25T05:00:18Z",
+   "summary": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+   "tags": []
+  },
+  {
+   "title": "Rugby business in 2026: Prem Rugby, Nations Championship and Springboks",
+   "link": "https://www.cityam.com/rugby-business-in-2026-prem-rugby-nations-championship-and-springboks/",
+   "source": "City AM",
+   "time": "2026-12-25T05:00:00Z",
+   "summary": "It is fair to say that 2026 has been an interesting year for rugby union off the field. The sport has cleared a number of obstacles in recent years and the last 12 months has felt somewhat stable once again. It is not all sunshine and rainbows, however, with the year seeing some…",
+   "tags": []
+  },
+  {
+   "title": "From Schroders to Natwest – the biggest financial services deals in 2026",
+   "link": "https://www.cityam.com/from-schroders-to-natwest-the-biggest-financial-services-deals-in-2026/",
+   "source": "City AM",
+   "time": "2026-12-25T03:13:00Z",
+   "summary": "The pace of consolidation across the financial services sector picked up this year with blockbuster deals across insurance, banking and asset management. Financial services deals rose eightfold in the first six months of the year, led by megadeals that picked off some of the…",
+   "tags": []
+  },
+  {
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+   "source": "BBC",
+   "time": "2026-12-24T19:16:27Z",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "tags": []
   },
   {
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
    "source": "BBC",
-   "time": "2026-12-24T12:32:00Z",
+   "time": "2026-12-24T16:40:54Z",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "tags": []
   },
   {
-   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+   "title": "Council seeks to reassure people over bank details request",
+   "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
    "source": "BBC",
-   "time": "2026-12-24T11:59:46Z",
-   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "time": "2026-12-24T15:44:29Z",
+   "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
    "tags": []
   },
   {
-   "title": "Mary Berry reveals her secrets for a perfect Christmas dinner",
-   "link": "https://www.cityam.com/mary-berry-reveals-her-secrets-for-a-perfect-christmas-dinner/",
+   "title": "The history of Christmas dinner, from steamed sheep’s head to traditional turkey",
+   "link": "https://www.cityam.com/the-history-of-your-christmas-dinner-from-steamed-sheeps-head-to-traditional-turkey/",
    "source": "City AM",
-   "time": "2026-12-24T11:27:19Z",
-   "summary": "Television cook and all-round culinary legend Mary Berry has revealed her secrets for making the perfect Christmas dinner, ideal in case you’re in need of any tips of tricks ahead of tomorrow’s big day. Let your guests help by bringing dessert, don’t bother with starters, and…",
-   "tags": []
-  },
-  {
-   "title": "Jeremy Clarkson’s Hawkstone doubles profit",
-   "link": "https://www.cityam.com/jeremy-clarksons-hawkstone-doubles-profit/",
-   "source": "City AM",
-   "time": "2026-12-24T11:09:19Z",
-   "summary": "Jeremy Clarkson’s Hawkstone brewery more-than doubled its profit last year, as the celebrity farmer eyes further expansion of his brewing empire. Pre-tax profit at Cotswold Brewing Company, which trades as Hawkstone, soared from £1m to £2.5m in the year to the end of March.…",
-   "tags": []
-  },
-  {
-   "title": "Buying a castle — the ultimate ‘Irish dream’",
-   "link": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-24T10:59:47Z",
-   "summary": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
-   "tags": []
-  },
-  {
-   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
-   "source": "BBC",
-   "time": "2026-12-24T10:01:04Z",
-   "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-   "tags": []
-  },
-  {
-   "title": "Seller revolt threatens turnaround at Not On The High Street",
-   "link": "https://www.cityam.com/seller-revolt-threatens-turnaround-at-not-on-the-high-street/",
-   "source": "City AM",
-   "time": "2026-12-24T08:38:48Z",
-   "summary": "Sellers are quitting e-commerce platform Not On The High Street in a row over new payment terms, threatening a turnaround that had been bolstered by the arrival of a Dragons’ Den star. Not On The High Street, which is undergoing an ambitious plan to reverse its fortunes, has…",
-   "tags": []
-  },
-  {
-   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo",
-   "source": "BBC",
-   "time": "2026-12-24T07:51:44Z",
-   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
-   "tags": []
-  },
-  {
-   "title": "Imperial to back sweetened £30bn Altria and Japan Tobacco offer",
-   "link": "https://www.cityam.com/imperial-to-accept-sweetened-30bn-altria-and-japan-tobacco-offer/",
-   "source": "City AM",
-   "time": "2026-12-24T07:24:21Z",
-   "summary": "Imperial Brands is poised to accept a £30bn offer from Japan Tobacco and Marlboro-maker Altria, in a deal that will send the cigarette giant into foreign ownership for the first time in its 126-year history. The owner of Rizla rolling papers and Golden Virgina said it was…",
-   "tags": []
-  },
-  {
-   "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-   "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-24T07:17:24Z",
-   "summary": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
-   "tags": []
-  },
-  {
-   "title": "Carlsberg and Pernod chase growth in India with stock market listings",
-   "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-24T06:07:06Z",
-   "summary": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+   "time": "2026-12-24T15:33:20Z",
+   "summary": "For me, Christmas is always about indulging, with a slap-up dinner at the heart of things. When most people think Christmas dinner, they think turkey, roast potatoes, Brussel sprouts, parsnips, pigs in blankets, stuffing, gravy, and cranberry sauce. For many, turkey is the…",
    "tags": []
   }
  ],
@@ -212,14 +214,14 @@
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 19"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 5"
   },
   "markets": {
    "ftse100": "ok: 258 points from yfinance ^FTSE",
    "sp500": "ok: 256 points from yfinance ^GSPC",
    "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
    "brent": "ok: 256 points from yfinance BZ=F",
-   "bank_rate": "ok: 4 change points"
+   "bank_rate": "ok: 3 change points"
   }
  }
 }
