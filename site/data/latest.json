@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T14:09:27Z",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T13:33:48Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -45,53 +45,131 @@
  },
  "headlines": [
   {
-   "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-   "source": "Bloomberg",
-   "time": "2026-12-25T11:10:06Z",
-   "summary": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss…",
-   "tags": []
-  },
-  {
-   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-   "source": "Bloomberg",
-   "time": "2026-12-25T11:06:16Z",
-   "summary": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-   "tags": [
-    "bond-yields"
-   ]
-  },
-  {
-   "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-   "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "title": "The evolution of music mogul Lyor Cohen",
+   "link": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-25T11:00:08Z",
-   "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+   "time": "2026-12-26T11:00:09Z",
+   "summary": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
    "tags": []
   },
   {
-   "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
-   "source": "Bloomberg",
-   "time": "2026-12-25T10:41:03Z",
-   "summary": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+   "source": "BBC",
+   "time": "2026-12-26T09:50:53Z",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
    "tags": []
   },
   {
-   "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+   "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
    "source": "Bloomberg",
-   "time": "2026-12-25T10:26:54Z",
-   "summary": "How is McDonald’s restaurant decor “brilliantly designed for fast food”? On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everything from color choices to furniture…",
+   "time": "2026-12-26T08:46:02Z",
+   "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
    "tags": []
   },
   {
-   "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+   "title": "Are influencers changing the way we see car boot sales?",
+   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
+   "source": "BBC",
+   "time": "2026-12-26T07:11:56Z",
+   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+   "tags": []
+  },
+  {
+   "title": "Firms face fresh tax tripwires in 2027",
+   "link": "https://www.cityam.com/firms-face-fresh-tax-tripwires-in-2027/",
+   "source": "City AM",
+   "time": "2026-12-26T06:30:00Z",
+   "summary": "This year, businesses across Britain faced the brunt of tightening tax expectations, shifting tax policy in John Healey’s maiden Autumn Budget, as well as HMRC growing teeth and bolstering its enforcement, while throughout, there was the deepening impact of AI. Speaking to City…",
+   "tags": []
+  },
+  {
+   "title": "Long waits for UK travellers at German airports spark claims of treaty breach",
+   "link": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-26T05:00:29Z",
+   "summary": "Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before",
+   "tags": []
+  },
+  {
+   "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+   "link": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-26T05:00:20Z",
+   "summary": "Fintechs have been battling to combat financial crime after winning millions of customers",
+   "tags": []
+  },
+  {
+   "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+   "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-26T05:00:20Z",
+   "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+   "tags": []
+  },
+  {
+   "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+   "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-26T05:00:20Z",
+   "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+   "tags": []
+  },
+  {
+   "title": "China dominates DR Congo mining despite US drive for share of spoils",
+   "link": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-26T05:00:19Z",
+   "summary": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+   "tags": []
+  },
+  {
+   "title": "2027 will be the year of Gianni Infantino’s revenge on football",
+   "link": "https://www.cityam.com/2027-will-be-the-year-of-gianni-infantinos-revenge-on-football/",
+   "source": "City AM",
+   "time": "2026-12-26T05:00:00Z",
+   "summary": "2027 will be the year of Gianni Infantino’s revenge. Having likely faced down the threat of being beaten to a third full term as president of Fifa Infantino will be unleashed, and he’ll likely have a vendetta against the European football body that’s spent precious time trying…",
+   "tags": []
+  },
+  {
+   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
    "source": "Bloomberg",
-   "time": "2026-12-25T09:00:27Z",
-   "summary": "A conversation with the founder of Union Square Hospitality Group.",
+   "time": "2026-12-26T04:13:19Z",
+   "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
+   "tags": []
+  },
+  {
+   "title": "Everton risk breaking law unless they ditch unlicensed sponsor Stake",
+   "link": "https://www.cityam.com/everton-risk-breaking-law-unless-they-ditch-unlicensed-sponsor-stake/",
+   "source": "City AM",
+   "time": "2026-12-26T00:02:00Z",
+   "summary": "Everton will be forced to replace Stake as its kit sleeve sponsor or face criminal proceedings after the government announced plans to ban unlicensed gambling firms from sport sponsorship ahead of next season. The firm had been front-of-shirt on the Toffees’ iconic blue kits but…",
+   "tags": []
+  },
+  {
+   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+   "source": "Bloomberg",
+   "time": "2026-12-25T22:13:06Z",
+   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people…",
+   "tags": []
+  },
+  {
+   "title": "Charley Ellis on the Power of Compounding",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+   "source": "Bloomberg",
+   "time": "2026-12-25T22:01:32Z",
+   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people…",
+   "tags": []
+  },
+  {
+   "title": "China warns of global economic chaos over US chip law",
+   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "source": "BBC",
+   "time": "2026-12-25T14:01:20Z",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "tags": []
   },
   {
@@ -125,86 +203,6 @@
    "time": "2026-12-25T06:11:00Z",
    "summary": "My Sexy Fishmas experience began not with a warm welcome, but a rather brisk telling-off for wearing a baseball cap. I suppose if you’re going to be reprimanded for wearing headwear then Mayfair is the place to receive the scolding. Mention Sexy Fish to the food cognoscenti and…",
    "tags": []
-  },
-  {
-   "title": "Wine investors toast gains after three years in the red",
-   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-25T05:00:18Z",
-   "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
-   "tags": []
-  },
-  {
-   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-25T05:00:18Z",
-   "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
-   "tags": []
-  },
-  {
-   "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
-   "link": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-25T05:00:18Z",
-   "summary": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
-   "tags": []
-  },
-  {
-   "title": "Small businesses fuel rise in AI slop on the high street",
-   "link": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-25T05:00:18Z",
-   "summary": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
-   "tags": []
-  },
-  {
-   "title": "Rugby business in 2026: Prem Rugby, Nations Championship and Springboks",
-   "link": "https://www.cityam.com/rugby-business-in-2026-prem-rugby-nations-championship-and-springboks/",
-   "source": "City AM",
-   "time": "2026-12-25T05:00:00Z",
-   "summary": "It is fair to say that 2026 has been an interesting year for rugby union off the field. The sport has cleared a number of obstacles in recent years and the last 12 months has felt somewhat stable once again. It is not all sunshine and rainbows, however, with the year seeing some…",
-   "tags": []
-  },
-  {
-   "title": "From Schroders to Natwest – the biggest financial services deals in 2026",
-   "link": "https://www.cityam.com/from-schroders-to-natwest-the-biggest-financial-services-deals-in-2026/",
-   "source": "City AM",
-   "time": "2026-12-25T03:13:00Z",
-   "summary": "The pace of consolidation across the financial services sector picked up this year with blockbuster deals across insurance, banking and asset management. Financial services deals rose eightfold in the first six months of the year, led by megadeals that picked off some of the…",
-   "tags": []
-  },
-  {
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-   "source": "BBC",
-   "time": "2026-12-24T19:16:27Z",
-   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "tags": []
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-   "source": "BBC",
-   "time": "2026-12-24T16:40:54Z",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "tags": []
-  },
-  {
-   "title": "Council seeks to reassure people over bank details request",
-   "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
-   "source": "BBC",
-   "time": "2026-12-24T15:44:29Z",
-   "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
-   "tags": []
-  },
-  {
-   "title": "The history of Christmas dinner, from steamed sheep’s head to traditional turkey",
-   "link": "https://www.cityam.com/the-history-of-your-christmas-dinner-from-steamed-sheeps-head-to-traditional-turkey/",
-   "source": "City AM",
-   "time": "2026-12-24T15:33:20Z",
-   "summary": "For me, Christmas is always about indulging, with a slap-up dinner at the heart of things. When most people think Christmas dinner, they think turkey, roast potatoes, Brussel sprouts, parsnips, pigs in blankets, stuffing, gravy, and cranberry sauce. For many, turkey is the…",
-   "tags": []
   }
  ],
  "status": {
@@ -213,14 +211,14 @@
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
-   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 5"
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 4",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 0"
   },
   "markets": {
-   "ftse100": "ok: 258 points from yfinance ^FTSE",
-   "sp500": "ok: 256 points from yfinance ^GSPC",
-   "gbpusd": "ok: 264 points from yfinance GBPUSD=X",
-   "brent": "ok: 256 points from yfinance BZ=F",
+   "ftse100": "ok: 257 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
+   "brent": "ok: 255 points from yfinance BZ=F",
    "bank_rate": "ok: 3 change points"
   }
  }
