@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T13:47:03Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-24",
+   "value": 10938.0,
+   "change": 30.6,
+   "change_pct": 0.28
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-24",
+   "value": 7430.93,
+   "change": 52.49,
+   "change_pct": 0.71
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-24",
+   "value": 1.275,
+   "change": -0.0048,
+   "change_pct": -0.38
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-24",
+   "value": 87.94,
+   "change": -2.71,
+   "change_pct": -2.99
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-23",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Bank of Israel Governor Yaron to Step Down by March",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
+   "source": "Bloomberg",
+   "time": "2026-12-27T13:18:09Z",
+   "summary": "Bank of Israel Governor Amir Yaron said he’ll step down by March, ending an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and an ongoing multi-front war.",
+   "tags": []
+  },
+  {
+   "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+   "source": "BBC",
+   "time": "2026-12-27T11:17:00Z",
+   "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+   "tags": []
+  },
+  {
+   "title": "Hydropower crunch opens new faultline in US-Canada relations",
+   "link": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T11:00:00Z",
+   "summary": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity",
+   "tags": []
+  },
+  {
+   "title": "What if we all lived to 120?",
+   "link": "https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T11:00:00Z",
+   "summary": "Four extra decades would reshape work, wealth — and the family Christmas",
+   "tags": []
+  },
+  {
+   "title": "China Completes Its US Trade-Barrier Investigations",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+   "source": "Bloomberg",
+   "time": "2026-12-27T09:31:17Z",
+   "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+   "tags": []
+  },
+  {
+   "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+   "source": "Bloomberg",
+   "time": "2026-12-27T08:19:36Z",
+   "summary": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
+   "tags": []
+  },
+  {
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
+   "source": "BBC",
+   "time": "2026-12-27T07:22:19Z",
+   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "tags": []
+  },
+  {
+   "title": "The parkour coach helping children find their courage",
+   "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o",
+   "source": "BBC",
+   "time": "2026-12-27T07:20:53Z",
+   "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+   "tags": []
+  },
+  {
+   "title": "The American Armada – activists are laying siege to London’s stock market",
+   "link": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+   "source": "City AM",
+   "time": "2026-12-27T06:00:00Z",
+   "summary": "American activist investors shook up London’s public markets throughout 2026. Expect more next year, leading industry figures tell Ali Lyon. As he stepped on stage for his headline slot at the Sohn Conference in London, notorious activist investor Boaz Weinstein chose to do away…",
+   "tags": []
+  },
+  {
+   "title": "Botswana Minister on De Beers and Diamond Outlook",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+   "source": "Bloomberg",
+   "time": "2026-12-27T05:00:32Z",
+   "summary": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market…",
+   "tags": []
+  },
+  {
+   "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+   "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T05:00:20Z",
+   "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+   "tags": []
+  },
+  {
+   "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+   "link": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+   "source": "FT",
+   "time": "2026-12-27T05:00:20Z",
+   "summary": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
+   "tags": []
+  },
+  {
+   "title": "Puddles, pucks and a probe at Britain’s biggest ice rink chain",
+   "link": "https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T05:00:20Z",
+   "summary": "Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies",
+   "tags": []
+  },
+  {
+   "title": "Sport in 2027: Subscription costs, AI, World Cups and Hyrox",
+   "link": "https://www.cityam.com/sport-in-2027-subscription-costs-ai-world-cups-and-hyrox/",
+   "source": "City AM",
+   "time": "2026-12-27T05:00:00Z",
+   "summary": "The last 12 months has been a bumper year for sport – the biggest ever Fifa World Cup, the most watched ICC Women’s Cricket World Cup and a record breaking Winter Olympics in Milan. If 2026 was about the biggest, what can we expect from 2027? A year packed with promise from the…",
+   "tags": []
+  },
+  {
+   "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+   "source": "Bloomberg",
+   "time": "2026-12-27T04:15:02Z",
+   "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+   "tags": []
+  },
+  {
+   "title": "BOK Drops Reference to Rate Direction in Annual Statement",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
+   "source": "Bloomberg",
+   "time": "2026-12-27T03:00:00Z",
+   "summary": "South Korea’s central bank said it will determine the rate path for next year based on inflation, economic growth and financial stability, while dropping a reference to possible further hikes.",
+   "tags": []
+  },
+  {
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+   "source": "BBC",
+   "time": "2026-12-26T18:08:04Z",
+   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "tags": []
+  },
+  {
+   "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo",
+   "source": "BBC",
+   "time": "2026-12-26T16:45:35Z",
+   "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+   "tags": []
+  },
+  {
+   "title": "Firms face fresh tax tripwires in 2027",
+   "link": "https://www.cityam.com/firms-face-fresh-tax-tripwires-in-2027/",
+   "source": "City AM",
+   "time": "2026-12-26T06:30:00Z",
+   "summary": "This year, businesses across Britain faced the brunt of tightening tax expectations, shifting tax policy in John Healey’s maiden Autumn Budget, as well as HMRC growing teeth and bolstering its enforcement, while throughout, there was the deepening impact of AI. Speaking to City…",
+   "tags": []
+  },
+  {
+   "title": "2027 will be the year of Gianni Infantino’s revenge on football",
+   "link": "https://www.cityam.com/2027-will-be-the-year-of-gianni-infantinos-revenge-on-football/",
+   "source": "City AM",
+   "time": "2026-12-26T05:00:00Z",
+   "summary": "2027 will be the year of Gianni Infantino’s revenge. Having likely faced down the threat of being beaten to a third full term as president of Fifa Infantino will be unleashed, and he’ll likely have a vendetta against the European football body that’s spent precious time trying…",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 50",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 6",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 7"
+  },
+  "markets": {
+   "ftse100": "ok: 256 points from yfinance ^FTSE",
+   "sp500": "ok: 254 points from yfinance ^GSPC",
+   "gbpusd": "ok: 262 points from yfinance GBPUSD=X",
+   "brent": "ok: 254 points from yfinance BZ=F",
+   "bank_rate": "ok: 3 change points"
+  }
+ }
+}

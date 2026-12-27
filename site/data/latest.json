@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T13:33:48Z",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T13:47:03Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
@@ -30,9 +30,9 @@
    "name": "Brent crude",
    "unit": "USD per barrel",
    "date": "2026-12-24",
-   "value": 90.8,
-   "change": 0.15,
-   "change_pct": 0.17
+   "value": 87.94,
+   "change": -2.71,
+   "change_pct": -2.99
   },
   "bank_rate": {
    "name": "Bank Rate",
@@ -45,35 +45,147 @@
  },
  "headlines": [
   {
-   "title": "The evolution of music mogul Lyor Cohen",
-   "link": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-26T11:00:09Z",
-   "summary": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
-   "tags": []
-  },
-  {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
-   "source": "BBC",
-   "time": "2026-12-26T09:50:53Z",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "tags": []
-  },
-  {
-   "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+   "title": "Bank of Israel Governor Yaron to Step Down by March",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
    "source": "Bloomberg",
-   "time": "2026-12-26T08:46:02Z",
-   "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+   "time": "2026-12-27T13:18:09Z",
+   "summary": "Bank of Israel Governor Amir Yaron said he’ll step down by March, ending an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and an ongoing multi-front war.",
    "tags": []
   },
   {
-   "title": "Are influencers changing the way we see car boot sales?",
-   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo",
+   "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
    "source": "BBC",
-   "time": "2026-12-26T07:11:56Z",
-   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+   "time": "2026-12-27T11:17:00Z",
+   "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+   "tags": []
+  },
+  {
+   "title": "Hydropower crunch opens new faultline in US-Canada relations",
+   "link": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T11:00:00Z",
+   "summary": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity",
+   "tags": []
+  },
+  {
+   "title": "What if we all lived to 120?",
+   "link": "https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T11:00:00Z",
+   "summary": "Four extra decades would reshape work, wealth — and the family Christmas",
+   "tags": []
+  },
+  {
+   "title": "China Completes Its US Trade-Barrier Investigations",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+   "source": "Bloomberg",
+   "time": "2026-12-27T09:31:17Z",
+   "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+   "tags": []
+  },
+  {
+   "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+   "source": "Bloomberg",
+   "time": "2026-12-27T08:19:36Z",
+   "summary": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
+   "tags": []
+  },
+  {
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o",
+   "source": "BBC",
+   "time": "2026-12-27T07:22:19Z",
+   "summary": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "tags": []
+  },
+  {
+   "title": "The parkour coach helping children find their courage",
+   "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o",
+   "source": "BBC",
+   "time": "2026-12-27T07:20:53Z",
+   "summary": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+   "tags": []
+  },
+  {
+   "title": "The American Armada – activists are laying siege to London’s stock market",
+   "link": "https://www.cityam.com/the-american-armada-activists-are-laying-siege-to-londons-stock-market/",
+   "source": "City AM",
+   "time": "2026-12-27T06:00:00Z",
+   "summary": "American activist investors shook up London’s public markets throughout 2026. Expect more next year, leading industry figures tell Ali Lyon. As he stepped on stage for his headline slot at the Sohn Conference in London, notorious activist investor Boaz Weinstein chose to do away…",
+   "tags": []
+  },
+  {
+   "title": "Botswana Minister on De Beers and Diamond Outlook",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+   "source": "Bloomberg",
+   "time": "2026-12-27T05:00:32Z",
+   "summary": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market…",
+   "tags": []
+  },
+  {
+   "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+   "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T05:00:20Z",
+   "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+   "tags": []
+  },
+  {
+   "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+   "link": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+   "source": "FT",
+   "time": "2026-12-27T05:00:20Z",
+   "summary": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
+   "tags": []
+  },
+  {
+   "title": "Puddles, pucks and a probe at Britain’s biggest ice rink chain",
+   "link": "https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-27T05:00:20Z",
+   "summary": "Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies",
+   "tags": []
+  },
+  {
+   "title": "Sport in 2027: Subscription costs, AI, World Cups and Hyrox",
+   "link": "https://www.cityam.com/sport-in-2027-subscription-costs-ai-world-cups-and-hyrox/",
+   "source": "City AM",
+   "time": "2026-12-27T05:00:00Z",
+   "summary": "The last 12 months has been a bumper year for sport – the biggest ever Fifa World Cup, the most watched ICC Women’s Cricket World Cup and a record breaking Winter Olympics in Milan. If 2026 was about the biggest, what can we expect from 2027? A year packed with promise from the…",
+   "tags": []
+  },
+  {
+   "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+   "source": "Bloomberg",
+   "time": "2026-12-27T04:15:02Z",
+   "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+   "tags": []
+  },
+  {
+   "title": "BOK Drops Reference to Rate Direction in Annual Statement",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
+   "source": "Bloomberg",
+   "time": "2026-12-27T03:00:00Z",
+   "summary": "South Korea’s central bank said it will determine the rate path for next year based on inflation, economic growth and financial stability, while dropping a reference to possible further hikes.",
+   "tags": []
+  },
+  {
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+   "source": "BBC",
+   "time": "2026-12-26T18:08:04Z",
+   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "tags": []
+  },
+  {
+   "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo",
+   "source": "BBC",
+   "time": "2026-12-26T16:45:35Z",
+   "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
    "tags": []
   },
   {
@@ -85,123 +197,11 @@
    "tags": []
   },
   {
-   "title": "Long waits for UK travellers at German airports spark claims of treaty breach",
-   "link": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-26T05:00:29Z",
-   "summary": "Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before",
-   "tags": []
-  },
-  {
-   "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
-   "link": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-26T05:00:20Z",
-   "summary": "Fintechs have been battling to combat financial crime after winning millions of customers",
-   "tags": []
-  },
-  {
-   "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-   "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-26T05:00:20Z",
-   "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-   "tags": []
-  },
-  {
-   "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-   "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-26T05:00:20Z",
-   "summary": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
-   "tags": []
-  },
-  {
-   "title": "China dominates DR Congo mining despite US drive for share of spoils",
-   "link": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-26T05:00:19Z",
-   "summary": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
-   "tags": []
-  },
-  {
    "title": "2027 will be the year of Gianni Infantino’s revenge on football",
    "link": "https://www.cityam.com/2027-will-be-the-year-of-gianni-infantinos-revenge-on-football/",
    "source": "City AM",
    "time": "2026-12-26T05:00:00Z",
    "summary": "2027 will be the year of Gianni Infantino’s revenge. Having likely faced down the threat of being beaten to a third full term as president of Fifa Infantino will be unleashed, and he’ll likely have a vendetta against the European football body that’s spent precious time trying…",
-   "tags": []
-  },
-  {
-   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-   "source": "Bloomberg",
-   "time": "2026-12-26T04:13:19Z",
-   "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
-   "tags": []
-  },
-  {
-   "title": "Everton risk breaking law unless they ditch unlicensed sponsor Stake",
-   "link": "https://www.cityam.com/everton-risk-breaking-law-unless-they-ditch-unlicensed-sponsor-stake/",
-   "source": "City AM",
-   "time": "2026-12-26T00:02:00Z",
-   "summary": "Everton will be forced to replace Stake as its kit sleeve sponsor or face criminal proceedings after the government announced plans to ban unlicensed gambling firms from sport sponsorship ahead of next season. The firm had been front-of-shirt on the Toffees’ iconic blue kits but…",
-   "tags": []
-  },
-  {
-   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-   "source": "Bloomberg",
-   "time": "2026-12-25T22:13:06Z",
-   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people…",
-   "tags": []
-  },
-  {
-   "title": "Charley Ellis on the Power of Compounding",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-   "source": "Bloomberg",
-   "time": "2026-12-25T22:01:32Z",
-   "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people…",
-   "tags": []
-  },
-  {
-   "title": "China warns of global economic chaos over US chip law",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-   "source": "BBC",
-   "time": "2026-12-25T14:01:20Z",
-   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "tags": []
-  },
-  {
-   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
-   "source": "BBC",
-   "time": "2026-12-25T08:19:46Z",
-   "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-   "tags": []
-  },
-  {
-   "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-   "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
-   "source": "BBC",
-   "time": "2026-12-25T07:52:16Z",
-   "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-   "tags": []
-  },
-  {
-   "title": "Consulting outlook 2027: Rising AI demand, a return to client offices, and a peak for PE-backed spin-outs",
-   "link": "https://www.cityam.com/consulting-outlook-2027-rising-ai-demand-a-return-to-client-offices-and-a-peak-for-pe-backed-spin-outs/",
-   "source": "City AM",
-   "time": "2026-12-25T06:30:00Z",
-   "summary": "For the UK’s consulting sector, 2026 has been nothing short of a whirlwind. Firms have scrambled to keep up with changes caused by AI, growing-and-heated competition from the challenger market, while the traditional consultancy business model itself began to be uprooted. All…",
-   "tags": []
-  },
-  {
-   "title": "I’m a food writer. Here’s why I’ll always defend Sexy Fish",
-   "link": "https://www.cityam.com/im-a-food-writer-heres-why-ill-always-defend-sexy-fish/",
-   "source": "City AM",
-   "time": "2026-12-25T06:11:00Z",
-   "summary": "My Sexy Fishmas experience began not with a warm welcome, but a rather brisk telling-off for wearing a baseball cap. I suppose if you’re going to be reprimanded for wearing headwear then Mayfair is the place to receive the scolding. Mention Sexy Fish to the food cognoscenti and…",
    "tags": []
   }
  ],
@@ -211,14 +211,14 @@
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
-   "https://feeds.bloomberg.com/markets/news.rss": "ok: 4",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 0"
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 6",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 7"
   },
   "markets": {
-   "ftse100": "ok: 257 points from yfinance ^FTSE",
-   "sp500": "ok: 255 points from yfinance ^GSPC",
-   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
-   "brent": "ok: 255 points from yfinance BZ=F",
+   "ftse100": "ok: 256 points from yfinance ^FTSE",
+   "sp500": "ok: 254 points from yfinance ^GSPC",
+   "gbpusd": "ok: 262 points from yfinance GBPUSD=X",
+   "brent": "ok: 254 points from yfinance BZ=F",
    "bank_rate": "ok: 3 change points"
   }
  }
