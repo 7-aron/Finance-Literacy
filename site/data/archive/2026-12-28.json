@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T17:03:47Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-24",
+   "value": 10938.0,
+   "change": 30.6,
+   "change_pct": 0.28
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-24",
+   "value": 7430.93,
+   "change": 52.49,
+   "change_pct": 0.71
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-24",
+   "value": 1.275,
+   "change": -0.0048,
+   "change_pct": -0.38
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-24",
+   "value": 90.8,
+   "change": 0.15,
+   "change_pct": 0.17
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-23",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "source": "Bloomberg",
+   "time": "2026-12-28T16:47:16Z",
+   "summary": "Crop futures tumbled as the prospect of new restrictions on China’s ability to access artificial intelligence chips raised concerns over American exports, and as US strikes on Cuba risked retaliation from other trade partners.",
+   "tags": []
+  },
+  {
+   "title": "Gauging the Threat of Cuba’s Military Capabilities",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-28/gauging-the-threat-of-cuba-s-military-capabilities-video",
+   "source": "Bloomberg",
+   "time": "2026-12-28T16:13:58Z",
+   "summary": "President Donald Trump defended his attack on a Cuban naval shipyard Monday with claims that the government in Havana had been secretly building a weapons program he called a “direct threat to our homeland.” Col. Wayne Sanders (Ret.) of Bloomberg Intelligence examines the…",
+   "tags": []
+  },
+  {
+   "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
+   "source": "Bloomberg",
+   "time": "2026-12-28T16:11:51Z",
+   "summary": "Preferred equity shareholder Empyrean Investments, LLC filed a lawsuit against Optimum CSC LLC, saying it should be paid more by the bankrupt telecommunication company in relation to its Chapter 11 filing.",
+   "tags": []
+  },
+  {
+   "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-calls-cuba-a-strike-success-video",
+   "source": "Bloomberg",
+   "time": "2026-12-28T15:52:36Z",
+   "summary": "President Donald Trump said the US had destroyed a facility in Havana where the military had been building air and sea attack drones that could threaten the US. He warned of a more severe attack if Cuba retaliates against the US. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "The Cuban drones that Trump claims threatened the US",
+   "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-28T15:46:07Z",
+   "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+   "tags": []
+  },
+  {
+   "title": "Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
+   "source": "Bloomberg",
+   "time": "2026-12-28T15:29:00Z",
+   "summary": "Secretary of State Marco Rubio says it is “unacceptable” for Cuba to possess “sophisticated offensive drone capabilities” as he addresses the United States’ airstrike on a Cuban naval shipyard. (Source: Bloomberg)",
+   "tags": []
+  },
+  {
+   "title": "The winners and losers behind the FTSE 100’s record year",
+   "link": "https://www.cityam.com/the-winners-and-losers-behind-the-ftse-100s-record-year/",
+   "source": "City AM",
+   "time": "2026-12-28T14:56:52Z",
+   "summary": "The FTSE 100 reached 11,000 points for the first time in its history in 2026 after global investors raced for shelter in London’s defensive stocks amid tech volatility and geopolitical shocks. But the best performing stocks which allowed the Square Mile’s blue-chip index to hit…",
+   "tags": []
+  },
+  {
+   "title": "Thousand of jobs at risk as Poundstretcher on the brink of collapse",
+   "link": "https://www.cityam.com/thousand-of-jobs-at-risk-as-poundstretcher-on-the-brink-of-collapse/",
+   "source": "City AM",
+   "time": "2026-12-28T12:56:45Z",
+   "summary": "Thousands of high street jobs at Poundstretcher are at risk as the bargain retailer braces for collapse. Directors of the private equity backed retailer are expected to file a notice of intention to appoint administrators as early as Tuesday, according to reports in Sky News.…",
+   "tags": []
+  },
+  {
+   "title": "What the UK’s gin distillers can learn from Scotch",
+   "link": "https://www.ft.com/content/36cc2f04-02ce-429a-a26c-c89f18b24462?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-28T12:00:01Z",
+   "summary": "Reinvention is a time-honoured trick for alcoholic drinks makers",
+   "tags": []
+  },
+  {
+   "title": "Vodafone hit by cyberattack days before Christmas",
+   "link": "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/",
+   "source": "City AM",
+   "time": "2026-12-28T10:04:46Z",
+   "summary": "Vodafone was hit by a cyberattack days before Christmas which could have compromised the personal information of thousands of customers. The telecoms giant wrote to customers on Sunday warning of a breach of its systems on 22 December, five days after it discovered the hack. The…",
+   "tags": []
+  },
+  {
+   "title": "Trump launches ‘precision strike’ against Cuba",
+   "link": "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/",
+   "source": "City AM",
+   "time": "2026-12-28T09:29:51Z",
+   "summary": "US President Donald Trump has said the US military launched an air strike on Cuba to eliminate its offensive drones and missile programme. Trump announced the “precision strike” in the early hours of Monday morning around the Cuban capital of Havana, giving the orders from…",
+   "tags": []
+  },
+  {
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+   "source": "BBC",
+   "time": "2026-12-28T09:25:52Z",
+   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "tags": []
+  },
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "source": "BBC",
+   "time": "2026-12-28T08:29:23Z",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "tags": []
+  },
+  {
+   "title": "Can Asda turn itself around – and should it take over a rival?",
+   "link": "https://www.cityam.com/can-asda-turn-itself-around-and-should-it-take-over-a-rival/",
+   "source": "City AM",
+   "time": "2026-12-28T08:00:00Z",
+   "summary": "Asda has been failing at the basics. Those are the words of David Potts, the discount supermarket chain’s new chief executive. A former boss of Morrisons and Tesco, Potts is the man tasked with turning around the retailer which is creaking under billions in debt, suffering…",
+   "tags": []
+  },
+  {
+   "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+   "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-28T05:54:20Z",
+   "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+   "tags": []
+  },
+  {
+   "title": "Private equity is coming for your pension pot",
+   "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-28T05:46:01Z",
+   "summary": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+   "tags": []
+  },
+  {
+   "title": "Liquidity is not everything in markets",
+   "link": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+   "source": "FT",
+   "time": "2026-12-28T05:00:21Z",
+   "summary": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+   "tags": []
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "source": "BBC",
+   "time": "2026-12-28T03:37:58Z",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "tags": []
+  },
+  {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+   "source": "BBC",
+   "time": "2026-12-27T19:16:26Z",
+   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "tags": []
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+   "source": "BBC",
+   "time": "2026-12-27T16:09:39Z",
+   "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 50",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 9"
+  },
+  "markets": {
+   "ftse100": "ok: 256 points from yfinance ^FTSE",
+   "sp500": "ok: 254 points from yfinance ^GSPC",
+   "gbpusd": "ok: 262 points from yfinance GBPUSD=X",
+   "brent": "ok: 254 points from yfinance BZ=F",
+   "bank_rate": "ok: 3 change points"
+  }
+ }
+}
