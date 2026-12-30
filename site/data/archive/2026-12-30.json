@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T14:37:00Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-29",
+   "value": 10945.5,
+   "change": 7.5,
+   "change_pct": 0.07
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-29",
+   "value": 7393.4,
+   "change": -25.57,
+   "change_pct": -0.34
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-29",
+   "value": 1.2778,
+   "change": -0.0008,
+   "change_pct": -0.06
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-29",
+   "value": 89.37,
+   "change": -0.78,
+   "change_pct": -0.87
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-29",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
+   "source": "Bloomberg",
+   "time": "2026-12-30T14:19:10Z",
+   "summary": "The leaders of Canada, Brazil and Mexico issued a joint statement calling for restraint and an end to further US military action against Cuba. The move comes just two weeks after the creation of their new regional partnership of middle powers, aimed largely at countering…",
+   "tags": []
+  },
+  {
+   "title": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/nigeria-central-bank-sees-lower-yields-firmer-naira-in-2027",
+   "source": "Bloomberg",
+   "time": "2026-12-30T14:17:14Z",
+   "summary": "Nigeria’s central bank expects yields on government bonds to fall and the naira to strengthen in 2027, as slowing inflation and rising foreign-exchange reserves create room for monetary policy to ease further.",
+   "tags": [
+    "bond-yields"
+   ]
+  },
+  {
+   "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
+   "source": "Bloomberg",
+   "time": "2026-12-30T14:16:54Z",
+   "summary": "Intercontinental Exchange Inc. is starting up a new futures market tied to the world’s most important economic data releases, joining the race to attract institutional investors who want to bet directly on US inflation and jobs reports.",
+   "tags": []
+  },
+  {
+   "title": "Brazil’s Economy Unexpectedly Sheds Jobs in Challenge for Lula",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/brazil-s-economy-unexpectedly-sheds-jobs-in-challenge-for-lula",
+   "source": "Bloomberg",
+   "time": "2026-12-30T14:11:13Z",
+   "summary": "Brazil’s economy unexpectedly lost thousands of formal jobs last month, underscoring a top challenge facing President Luiz Inácio Lula da Silva as he prepares to begin his final term next week.",
+   "tags": []
+  },
+  {
+   "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
+   "source": "Bloomberg",
+   "time": "2026-12-30T14:01:28Z",
+   "summary": "Mozambique’s defense ministry pledged to bolster security in the north of the country after jihadist militants carried out a spate of attacks, including one targeting a Catholic community in Niassa province that Vatican News reported left at least 34 people dead.",
+   "tags": []
+  },
+  {
+   "title": "George Soros gives Open Society Foundations control of family office",
+   "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-30T14:00:03Z",
+   "summary": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+   "tags": []
+  },
+  {
+   "title": "Wall Street’s elite investment banks leave rivals in the dust",
+   "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-30T14:00:03Z",
+   "summary": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking",
+   "tags": []
+  },
+  {
+   "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+   "source": "BBC",
+   "time": "2026-12-30T13:27:36Z",
+   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "tags": []
+  },
+  {
+   "title": "Investor pardoned by Trump cleared for Bolton role by football regulator",
+   "link": "https://www.cityam.com/investor-pardoned-by-trump-cleared-for-bolton-role-by-football-regulator/",
+   "source": "City AM",
+   "time": "2026-12-30T13:00:00Z",
+   "summary": "An investor who received a presidential pardon from Donald Trump has been cleared to hold a key club role in English football by the sport’s regulator. Tim Leiweke has been cleared by the Independent Football Regulator to join Bolton Wanderers’ board in the new year, despite…",
+   "tags": []
+  },
+  {
+   "title": "Five ideas for a killer London New Year’s Eve night out",
+   "link": "https://www.cityam.com/five-ideas-for-a-killer-london-new-years-eve-night-out/",
+   "source": "City AM",
+   "time": "2026-12-30T12:52:23Z",
+   "summary": "Whether you’re looking for dining, dancing or just generally an outrageous time, we’ve got you covered. Here is our pick of London New Year’s Eve 2026 events – all with tickets still available. The Bonkers Bingo: HijingoA sort of bingo game set in some far dystopian future,…",
+   "tags": []
+  },
+  {
+   "title": "Reckitt settles majority of baby formula claims for $425mn",
+   "link": "https://www.ft.com/content/cbaea65d-0888-4ee0-a5b6-5f30a07244d9?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-30T12:42:45Z",
+   "summary": "Consumer group paves way for sale of division after clearing 15,000 US claims over allegations formula caused potentially life-threatening intestinal disease",
+   "tags": []
+  },
+  {
+   "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+   "link": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-30T12:36:22Z",
+   "summary": "Move aims to end years-long source of friction with Washington over S-400 missile system",
+   "tags": []
+  },
+  {
+   "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+   "link": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2026-12-30T12:21:46Z",
+   "summary": "Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%",
+   "tags": []
+  },
+  {
+   "title": "How a ‘catastrophic’ AI cyberattack on the City might unfold",
+   "link": "https://www.cityam.com/how-a-catastrophic-ai-cyberattack-on-the-city-might-unfold/",
+   "source": "City AM",
+   "time": "2026-12-30T12:14:11Z",
+   "summary": "After a spate of AI-enabled cyberattacks in December, regulators and financial firms are braced for an unprecedented wave of threats in the New Year. Andy Burnham has warned the country could be weeks away from a “catastrophic” hack. But how might it unfold? What would happen if…",
+   "tags": []
+  },
+  {
+   "title": "Bill Ackman calls for united effort to tackle ‘massive’ cyber threat",
+   "link": "https://www.cityam.com/bill-ackman-calls-for-united-effort-to-tackle-massive-cyber-threat/",
+   "source": "City AM",
+   "time": "2026-12-30T11:38:40Z",
+   "summary": "Hedge fund billionaire Bill Ackman has called for a united effort to tackle the “massive cyber security problem” facing the global economy. The chief executive of investment giant Pershing Square Capital Management said in a post on X that new AI capabilities “have given every…",
+   "tags": []
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "source": "BBC",
+   "time": "2026-12-30T10:47:35Z",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "tags": []
+  },
+  {
+   "title": "Bellingham and Gordon set for weekly Disney+ appearance",
+   "link": "https://www.cityam.com/bellingham-and-gordon-set-for-weekly-disney-appearance/",
+   "source": "City AM",
+   "time": "2026-12-30T10:46:52Z",
+   "summary": "Jude Bellingham and Anthony Gordon are set for weekly Disney+ appearances after the streamer announced a broadcast deal that will see them and Premier Sports show all LaLiga matches. Beginning in the new year both broadcasters will show every match of the Spanish top flight,…",
+   "tags": []
+  },
+  {
+   "title": "Young people have 'important part' in politics",
+   "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko",
+   "source": "BBC",
+   "time": "2026-12-30T06:38:21Z",
+   "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+   "tags": []
+  },
+  {
+   "title": "India's biggest corporate feuds that went public in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+   "source": "BBC",
+   "time": "2026-12-30T01:40:10Z",
+   "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+   "tags": []
+  },
+  {
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+   "source": "BBC",
+   "time": "2026-12-30T01:03:49Z",
+   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 49",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 11"
+  },
+  "markets": {
+   "ftse100": "ok: 256 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
+   "brent": "ok: 255 points from yfinance BZ=F",
+   "bank_rate": "ok: 3 change points"
+  }
+ }
+}
