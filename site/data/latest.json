@@ -1,38 +1,38 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T14:47:29Z",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T15:13:33Z",
  "markets": {
   "ftse100": {
    "name": "FTSE 100",
    "unit": "points",
-   "date": "2026-12-30",
-   "value": 10948.6,
-   "change": 3.1,
-   "change_pct": 0.03
+   "date": "2026-12-31",
+   "value": 10960.3,
+   "change": 11.7,
+   "change_pct": 0.11
   },
   "sp500": {
    "name": "S&P 500",
    "unit": "points",
-   "date": "2026-12-30",
-   "value": 7331.44,
-   "change": -61.96,
-   "change_pct": -0.84
+   "date": "2026-12-31",
+   "value": 7265.61,
+   "change": -65.83,
+   "change_pct": -0.9
   },
   "gbpusd": {
    "name": "GBP/USD",
    "unit": "USD per GBP",
-   "date": "2026-12-30",
-   "value": 1.2732,
-   "change": -0.0046,
-   "change_pct": -0.36
+   "date": "2026-12-31",
+   "value": 1.2701,
+   "change": -0.0031,
+   "change_pct": -0.24
   },
   "brent": {
    "name": "Brent crude",
    "unit": "USD per barrel",
-   "date": "2026-12-30",
-   "value": 87.03,
-   "change": -2.34,
-   "change_pct": -2.62
+   "date": "2026-12-31",
+   "value": 90.33,
+   "change": 3.3,
+   "change_pct": 3.79
   },
   "bank_rate": {
    "name": "Bank Rate",
@@ -45,174 +45,174 @@
  },
  "headlines": [
   {
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-31T14:44:10Z",
-   "summary": "US president is weighing military action but has yet to make a final decision",
-   "tags": []
-  },
-  {
-   "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
+   "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/peru-inflation-exceeds-all-forecasts-after-surprise-rate-hold",
    "source": "Bloomberg",
-   "time": "2026-12-31T14:43:00Z",
-   "summary": "US stock futures and Treasuries fell as crude oil climbed on the last day of the year, with escalating tensions in the Middle East, doubts over the technology sector and Federal Reserve interest-rate hikes clouding the outlook for 2027. Cam Dawson, CIO at NewEdge Wealth,…",
+   "time": "2027-01-01T14:10:18Z",
+   "summary": "Inflation in Peru’s capital accelerated more than expected in December, reaching its fastest pace since 2023 and stepping up pressure on the central bank to tighten monetary policy after last month’s dovish hold.",
    "tags": []
   },
   {
-   "title": "'Still in Early Innings for AI,' Says Maria Llerena",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-31/-still-in-early-innings-for-ai-says-maria-llerena-video",
+   "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
    "source": "Bloomberg",
-   "time": "2026-12-31T14:41:16Z",
-   "summary": "Maria Llerena, Director of Research at Domini Impact Investments, discusses the AI trade in 2026 and where traders should look as they head into 2027. (Source: Bloomberg)",
+   "time": "2027-01-01T14:00:17Z",
+   "summary": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen wherever you get your podcasts (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "Clash of the ETF Titans: BlackRock and Vanguard",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/clash-of-the-etf-titans-blackrock-and-vanguard",
+   "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
    "source": "Bloomberg",
-   "time": "2026-12-31T14:16:43Z",
-   "summary": "On this episode, we revisit our live conversation in June with Vanguard’s Jonathan Cleborne and BlackRock’s Manuela Sperandeo.",
+   "time": "2027-01-01T13:44:10Z",
+   "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.",
    "tags": []
   },
   {
-   "title": "Corporate Profitability at a Discount to Start 2027, Jablonski Says",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-31/profitability-at-a-discount-to-start-2027-jablonski-video",
+   "title": "How new Employment Rights Act will hit Premier League from today",
+   "link": "https://www.cityam.com/how-new-employment-rights-act-will-hit-premier-league-from-today/",
+   "source": "City AM",
+   "time": "2027-01-01T13:00:00Z",
+   "summary": "The Employment Rights Act will fundamentally change how Premier League teams will go about sacking managers, Jonathan Goldsworthy writes. In any business, performance is important but perhaps none more so than in professional sport where the prizes for on-field success are…",
+   "tags": []
+  },
+  {
+   "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
    "source": "Bloomberg",
-   "time": "2026-12-31T13:51:39Z",
-   "summary": "Sylvia Jablonski, CIO at Defiance ETFs, says investors are finding compelling secular growth at more reasonable valuations as she still sees a bull case for equities into the new year. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+   "time": "2027-01-01T12:04:56Z",
+   "summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.",
    "tags": []
   },
   {
-   "title": "Trump Signs 15-Year Ban on Chinese Cars in US Market",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video",
+   "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
    "source": "Bloomberg",
-   "time": "2026-12-31T13:50:23Z",
-   "summary": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday prohibiting Chinese automobiles from being imported, sold and manufactured in the US for 15 years, according to people familiar with the matter. David Welch reports on Bloomberg Television. (Source:…",
+   "time": "2027-01-01T11:32:47Z",
+   "summary": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
    "tags": []
   },
   {
-   "title": "Can AI predict the January transfer window? TransferFit is banking on it",
-   "link": "https://www.cityam.com/can-ai-predict-the-january-transfer-window-transferfit-is-banking-on-it/",
-   "source": "City AM",
-   "time": "2026-12-31T13:00:00Z",
-   "summary": "Big data has transformed professional football’s transfer market, allowing forward-thinking challenger clubs like Brighton and Brentford to punch above their weight through smart recruitment. But can it also predict what signings will be made? That’s the belief of the people…",
-   "tags": []
-  },
-  {
-   "title": "Did the AI bubble burst in 2026? We ask the experts",
-   "link": "https://www.cityam.com/did-the-ai-bubble-burst-in-2026-we-ask-the-experts/",
-   "source": "City AM",
-   "time": "2026-12-31T12:39:26Z",
-   "summary": "In the second half of this year, many AI stocks have lost as much as half their value. We ask market experts if the sell-off constituted the bursting of a bubble or a healthy correction. For much of the past four years, betting on AI – and the sprawling infrastructure needed to…",
-   "tags": []
-  },
-  {
-   "title": "Hotel Chocolat and Richer Sounds founders named in New Year Honours list",
-   "link": "https://www.cityam.com/hotel-chocolat-and-richer-sounds-founders-named-in-new-year-honours-list/",
-   "source": "City AM",
-   "time": "2026-12-31T12:18:52Z",
-   "summary": "The founders of Hotel Chocolat and Richer Sounds are among the business execs named in the 2027 New Year Honours list. Hotel Chocolat founders Peter Harris and Angus Thirlwell were each awarded Commanders of the Order of the British Empire for services to business,…",
-   "tags": []
-  },
-  {
-   "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
-   "link": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-31T12:09:40Z",
-   "summary": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+   "time": "2027-01-01T11:17:08Z",
+   "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
    "tags": []
   },
   {
-   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do",
-   "source": "BBC",
-   "time": "2026-12-31T12:06:55Z",
-   "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-   "tags": []
-  },
-  {
-   "title": "Happy families make better businesses",
-   "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+   "title": "Fiji to turn cemeteries into solar farms",
+   "link": "https://www.ft.com/content/aa8f8209-6896-411e-b60c-175417ec71b2?syn-25a6b1a6=1",
    "source": "FT",
-   "time": "2026-12-31T12:00:08Z",
-   "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+   "time": "2027-01-01T11:00:09Z",
+   "summary": "City graveyards offer promising sites for power generation for industry, says minister",
    "tags": []
   },
   {
-   "title": "Former Formula 1 champion £58m estate deal the biggest country house sale of 2026",
-   "link": "https://www.cityam.com/former-formula-1-champion-58m-estate-deal-the-biggest-country-house-sale-of-2026/",
+   "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+   "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-01T11:00:09Z",
+   "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+   "tags": []
+  },
+  {
+   "title": "The promise of AI in 2027",
+   "link": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-01T11:00:09Z",
+   "summary": "Frontier models are transforming science, if we can manage the risks",
+   "tags": []
+  },
+  {
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "source": "BBC",
+   "time": "2027-01-01T10:43:50Z",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "tags": []
+  },
+  {
+   "title": "China calls on AI developers to ‘control extreme risks’",
+   "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-01T09:18:00Z",
+   "summary": "Beijing publishes draft of its first comprehensive law governing the technology",
+   "tags": []
+  },
+  {
+   "title": "Energy bills are soaring - here are four things you can do",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "source": "BBC",
+   "time": "2027-01-01T09:15:44Z",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "tags": []
+  },
+  {
+   "title": "It's now easier to end a subscription - here's how to do it",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+   "source": "BBC",
+   "time": "2027-01-01T08:59:50Z",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "tags": []
+  },
+  {
+   "title": "Greene King boss: Pubs are being hammered but we’re excited for the future",
+   "link": "https://www.cityam.com/greene-king-boss-pubs-are-being-hammered-but-were-excited-for-the-future/",
    "source": "City AM",
-   "time": "2026-12-31T11:25:15Z",
-   "summary": "The sale of former Formula 1 world champion Jody Scheckter’s estate, which went on the market for £58m, was the largest country house sale of the year following his HMRC battle. The 1979 Formula 1 title-winner was this year forced to stump up £1.4m in unpaid tax after an appeal…",
+   "time": "2027-01-01T08:00:00Z",
+   "summary": "While many of the UK’s centuries-old breweries are in retreat, Greene King is splashing £40m on its own. Marston’s and Sharp’s are among the heritage British breweries to have shut their doors under the ownership of American beer giants. But Greene King, the Chinese-owned pub…",
    "tags": []
   },
   {
-   "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
-   "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
-   "source": "FT",
-   "time": "2026-12-31T11:00:07Z",
-   "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+   "title": "Why it's getting easier to end your subscriptions",
+   "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo",
+   "source": "BBC",
+   "time": "2027-01-01T06:41:47Z",
+   "summary": "Why it's getting easier to end your subscriptions",
    "tags": []
   },
   {
-   "title": "Q&A: What happens next if you’re in line for car finance compensation?",
-   "link": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
-   "source": "FT",
-   "time": "2026-12-31T10:59:42Z",
-   "summary": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
+   "title": "Could you be entitled to a £100 energy payment?",
+   "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo",
+   "source": "BBC",
+   "time": "2027-01-01T06:18:08Z",
+   "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
    "tags": []
   },
   {
-   "title": "Microsoft boss warns AI is humanity’s ‘greatest challenge’ yet",
-   "link": "https://www.cityam.com/microsoft-boss-warns-ai-is-humanitys-greatest-challenge-yet/",
+   "title": "I’m a Millennial – my New Year’s wish is that my generation stop being so cringe",
+   "link": "https://www.cityam.com/im-a-millennial-my-new-years-wish-is-that-we-all-stop-being-so-cringe/",
    "source": "City AM",
-   "time": "2026-12-31T09:51:25Z",
-   "summary": "The chief executive of Microsoft AI has warned that artificial intelligence “really is the greatest challenge our species has ever faced”. In a social media post outlining his predictions for AI in 2027, Mustafa Suleyman said the threats posed by rapidly-developing AI technology…",
+   "time": "2027-01-01T06:00:00Z",
+   "summary": "Reels on social media are wondering what Millennial nursing homes might look like. Littered with aging influencers, ring lights, and groups playing Mario Kart, it is a troubling scene. But I’m not sure that’s the most pressing issue. As a 37-year-old Millennial clinging on to a…",
    "tags": []
   },
   {
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
-   "source": "BBC",
-   "time": "2026-12-31T09:21:59Z",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "title": "Rugby business in 2027: Lions, World Cup, Barrett, Wales and Twickenham",
+   "link": "https://www.cityam.com/rugby-business-in-2027-lions-world-cup-barrett-wales-and-twickenham/",
+   "source": "City AM",
+   "time": "2027-01-01T05:00:00Z",
+   "summary": "There’s a lot going on this year across rugby, with a World Cup and a British and Irish Lions tour. But after a stabilising year in 2026, what can we look forward to in 2027? British and Irish Lions Women’s The women’s game in 2027 will be defined by the first ever female…",
    "tags": []
   },
   {
-   "title": "Bet365 boss gets £276m payout but profits fall",
-   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-   "source": "BBC",
-   "time": "2026-12-31T08:11:04Z",
-   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-   "tags": []
-  },
-  {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-   "source": "BBC",
-   "time": "2026-12-31T07:20:23Z",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "tags": []
-  },
-  {
-   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "source": "BBC",
-   "time": "2026-12-31T01:52:39Z",
-   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "title": "FTSE 100 ends the year on a high as London outpaces Wall Street",
+   "link": "https://www.cityam.com/ftse-100-ends-the-year-on-a-high-as-london-outpaces-wall-street/",
+   "source": "City AM",
+   "time": "2026-12-31T16:02:42Z",
+   "summary": "The FTSE 100 closed in the green on the last trading day of 2026, as investors once more flocked to defensive stocks. London’s blue-chip index closed at 10,954.1 points on Thursday, gaining just 0.05 per cent over the course of the day’s session. Despite the muted finish, the…",
    "tags": []
   }
  ],
  "status": {
   "news": {
-   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 49",
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 51",
    "https://www.cityam.com/feed/": "ok: 30",
    "https://www.ft.com/markets?format=rss": "ok: 25",
    "https://www.ft.com/companies?format=rss": "ok: 25",
    "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
-   "https://feeds.bloomberg.com/economics/news.rss": "ok: 9"
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 11"
   },
   "markets": {
    "ftse100": "ok: 256 points from yfinance ^FTSE",
