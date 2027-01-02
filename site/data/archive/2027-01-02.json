@@ -1,0 +1,225 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T13:57:23Z",
+ "markets": {
+  "ftse100": {
+   "name": "FTSE 100",
+   "unit": "points",
+   "date": "2026-12-31",
+   "value": 10960.3,
+   "change": 11.7,
+   "change_pct": 0.11
+  },
+  "sp500": {
+   "name": "S&P 500",
+   "unit": "points",
+   "date": "2026-12-31",
+   "value": 7265.61,
+   "change": -65.83,
+   "change_pct": -0.9
+  },
+  "gbpusd": {
+   "name": "GBP/USD",
+   "unit": "USD per GBP",
+   "date": "2026-12-31",
+   "value": 1.2701,
+   "change": -0.0031,
+   "change_pct": -0.24
+  },
+  "brent": {
+   "name": "Brent crude",
+   "unit": "USD per barrel",
+   "date": "2026-12-31",
+   "value": 90.33,
+   "change": 3.3,
+   "change_pct": 3.79
+  },
+  "bank_rate": {
+   "name": "Bank Rate",
+   "unit": "%",
+   "date": "2026-12-30",
+   "value": 4.0,
+   "change": 0.0,
+   "change_pct": 0.0
+  }
+ },
+ "headlines": [
+  {
+   "title": "Israel and US Face Questions Over Iran War Objectives",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-02/israel-and-us-face-questions-over-iran-war-objectives-video",
+   "source": "Bloomberg",
+   "time": "2027-01-02T13:28:24Z",
+   "summary": "Bloomberg News Middle East reporter Dan Williams joins Bloomberg This Weekend hosts Carol Massar and Nathan Hager from Israel to discuss renewed US and Israeli strikes on Iran and the disruption to daily life across the region. He examines the uncertainty surrounding the fate of…",
+   "tags": []
+  },
+  {
+   "title": "Middle East Hubs (Saudi Arabia, UAE) Face Fresh Shock as Iran War Resumes",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-02/middle-east-hubs-saudi-arabia-uae-face-fresh-shock-as-iran-war-resumes",
+   "source": "Bloomberg",
+   "time": "2027-01-02T13:17:21Z",
+   "summary": "The United Arab Emirates emerged from last year’s war with Iran having absorbed the brunt of Tehran’s attacks, demonstrating an ability to withstand a major security and economic shock. Saudi Arabia initially appeared to come through the conflict in better shape, only to face a…",
+   "tags": []
+  },
+  {
+   "title": "Escalation in Iran Puts 20% of Global Oil Supply at Risk",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-02/escalation-in-iran-puts-20-of-global-oil-supply-at-risk-video",
+   "source": "Bloomberg",
+   "time": "2027-01-02T13:14:25Z",
+   "summary": "Bloomberg Economics Chief Emerging Markets Economist Ziad Daoud tells Bloomberg This Weekend hosts Carol Massar and Nathan Hager that renewed US and Israeli strikes on Iran could push oil prices above $100 a barrel, with about 20% of global oil supplies at risk. He discusses how…",
+   "tags": []
+  },
+  {
+   "title": "Iran’s Leadership Proves Resilient Amid US Strikes",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-leadership-proves-resilient-amid-us-strikes-video",
+   "source": "Bloomberg",
+   "time": "2027-01-02T13:07:57Z",
+   "summary": "Middle East Institute Senior Fellow Alex Vatanka joins Bloomberg This Weekend hosts Carol Massar and Nathan Hager to discuss why renewed US and Israeli strikes are unlikely to topple Iran’s regime. He examines Tehran’s efforts to exert economic pressure through higher energy…",
+   "tags": []
+  },
+  {
+   "title": "US Drops ‘Mother of All Bombs’ as Iran War Escalates",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-drops-mother-of-all-bombs-as-iran-war-escalates-video",
+   "source": "Bloomberg",
+   "time": "2027-01-02T12:51:50Z",
+   "summary": "US forces dropped a GBU-43/B MOAB bomb on a tiny Iranian island as part of its renewed campaign against Iran, resorting to one of just a few of the aging weapons left in the US arsenal that military experts say likely had little military effect. Becca Wasser and Chris Kennedy of…",
+   "tags": []
+  },
+  {
+   "title": "Submit your questions to FT Editor Roula Khalaf: How does the FT choose its news?",
+   "link": "https://www.ft.com/content/53e139d4-2a0f-4c46-b105-cc9059520556?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-02T12:07:27Z",
+   "summary": "Take part in a live Ask an Expert Q&A with the FT’s Editor on Thursday January 14, at 1pm GMT",
+   "tags": []
+  },
+  {
+   "title": "Trump: Iran war ‘not finished by a long shot’ – as economic fears mount",
+   "link": "https://www.cityam.com/trump-iran-war-not-finished-by-a-long-shot-as-economic-fears-mount/",
+   "source": "City AM",
+   "time": "2027-01-02T11:24:32Z",
+   "summary": "Donald Trump has warned renewed military action against Iran was “not finished by a long shot” as Prime Minister Andy Burnham called for “restraint on all sides” amid Iranian retaliation across the region. As fears grow over the price of oil and its impact on inflation, Burnham…",
+   "tags": []
+  },
+  {
+   "title": "Attacks severely disrupt Gulf air travel",
+   "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-02T11:06:48Z",
+   "summary": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+   "tags": []
+  },
+  {
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+   "source": "BBC",
+   "time": "2027-01-02T10:51:56Z",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+   "tags": []
+  },
+  {
+   "title": "Tour de France, Ashes and World Cups: Where brands will spend in sport in 2027",
+   "link": "https://www.cityam.com/tour-de-france-ashes-and-world-cups-where-brands-will-spend-in-sport-in-2027/",
+   "source": "City AM",
+   "time": "2027-01-02T07:00:00Z",
+   "summary": "Brands should look to the Grands Departs, Fifa Womens’s World Cup, home Ashes series, the Ryder Cup and a Rugby World Cup for sponsorship value in sport in 2027, says Simon Dent. If I were spending a marketing budget in sport in 2027, one of the first things I’d look at is the…",
+   "tags": []
+  },
+  {
+   "title": "Lessons from the manager of a giant active mutual fund",
+   "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+   "source": "FT",
+   "time": "2027-01-02T05:00:39Z",
+   "summary": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity",
+   "tags": []
+  },
+  {
+   "title": "Science is showing us a way out of the darkness of dementia",
+   "link": "https://www.ft.com/content/170c0b84-b097-4795-90c6-e1dff05cde42?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-02T05:00:39Z",
+   "summary": "Although the global burden of dementia is rising, our own individual risk of getting it is nudging down",
+   "tags": []
+  },
+  {
+   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+   "link": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
+   "source": "FT",
+   "time": "2027-01-02T05:00:30Z",
+   "summary": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund",
+   "tags": []
+  },
+  {
+   "title": "All roads in 2027 lead to John Healey’s Spending Review",
+   "link": "https://www.cityam.com/all-roads-in-2027-lead-to-john-healeys-spending-review/",
+   "source": "City AM",
+   "time": "2027-01-02T05:00:00Z",
+   "summary": "Hours after Andy Burnham published his 10-year plan, John Healey moved to quash uncertainty, confirming the Spending Review will take place in autumn 2027. Defence, welfare spending and the government’s hopes of reducing the level of debt interest will come into sharper focus as…",
+   "tags": []
+  },
+  {
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o",
+   "source": "BBC",
+   "time": "2027-01-02T01:07:52Z",
+   "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+   "tags": []
+  },
+  {
+   "title": "Will there be a general election in 2027?",
+   "link": "https://www.cityam.com/will-there-be-a-general-election-in-2027/",
+   "source": "City AM",
+   "time": "2027-01-01T17:15:00Z",
+   "summary": "Will there be a general election in 2027? Paul Ormerod evaluates the likelihood of Andy Burnham sending the country to the polls this year",
+   "tags": []
+  },
+  {
+   "title": "How new Employment Rights Act will hit Premier League from today",
+   "link": "https://www.cityam.com/how-new-employment-rights-act-will-hit-premier-league-from-today/",
+   "source": "City AM",
+   "time": "2027-01-01T13:00:00Z",
+   "summary": "The Employment Rights Act will fundamentally change how Premier League teams will go about sacking managers, Jonathan Goldsworthy writes. In any business, performance is important but perhaps none more so than in professional sport where the prizes for on-field success are…",
+   "tags": []
+  },
+  {
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+   "source": "BBC",
+   "time": "2027-01-01T10:43:50Z",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "tags": []
+  },
+  {
+   "title": "Energy bills are soaring - here are four things you can do",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "source": "BBC",
+   "time": "2027-01-01T09:15:44Z",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "tags": []
+  },
+  {
+   "title": "It's now easier to end a subscription - here's how to do it",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+   "source": "BBC",
+   "time": "2027-01-01T08:59:50Z",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "tags": []
+  }
+ ],
+ "status": {
+  "news": {
+   "https://feeds.bbci.co.uk/news/business/rss.xml": "ok: 51",
+   "https://www.cityam.com/feed/": "ok: 30",
+   "https://www.ft.com/markets?format=rss": "ok: 25",
+   "https://www.ft.com/companies?format=rss": "ok: 25",
+   "https://feeds.bloomberg.com/markets/news.rss": "ok: 20",
+   "https://feeds.bloomberg.com/economics/news.rss": "ok: 3"
+  },
+  "markets": {
+   "ftse100": "ok: 256 points from yfinance ^FTSE",
+   "sp500": "ok: 255 points from yfinance ^GSPC",
+   "gbpusd": "ok: 263 points from yfinance GBPUSD=X",
+   "brent": "ok: 255 points from yfinance BZ=F",
+   "bank_rate": "ok: 3 change points"
+  }
+ }
+}
